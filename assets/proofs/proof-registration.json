@@ -1,0 +1,26 @@
+{
+  "canvas_px": [
+    1920,
+    1080
+  ],
+  "logical_px": [
+    1600,
+    900
+  ],
+  "star_ratio": 0.358625,
+  "finale_star_1920": {
+    "cx": 512.0,
+    "cy": 562.0,
+    "R": 128.0
+  },
+  "finale_star_1600": {
+    "cx": 426.67,
+    "cy": 468.33,
+    "R": 106.67
+  },
+  "funnel_bounds_1920": {
+    "x_min": 310,
+    "x_max": 798
+  },
+  "star_uncropped_verified": true
+}

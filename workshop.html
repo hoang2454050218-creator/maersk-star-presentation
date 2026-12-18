@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CIF Slides Workshop Reference Studio — The Story Behind the Maersk Star</title>
+  <style>
+    :root {
+      --bg: #07111C;
+      --panel: #0D1A28;
+      --panel-2: #122336;
+      --border: rgba(226, 198, 143, 0.22);
+      --ivory: #F5F2EA;
+      --muted: rgba(235, 242, 248, 0.72);
+      --brass: #E6C78A;
+      --cerulean: #5CC3E8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ivory);
+      font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 24px;
+      background: rgba(5, 12, 20, 0.94);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .star-mark { width: 28px; height: 28px; flex: 0 0 28px; }
+    .brand h1 { font-family: "Newsreader", "Source Serif 4", Georgia, serif; font-size: 20px; font-weight: 400; letter-spacing: 0.01em; }
+    .brand span { display: block; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--brass); }
+    nav.tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab-btn, .ext-link {
+      appearance: none; text-decoration: none;
+      background: rgba(255,255,255,0.05); color: var(--ivory);
+      border: 1px solid rgba(255,255,255,0.14); border-radius: 999px;
+      padding: 7px 14px; font-size: 13px; cursor: pointer; transition: 0.2s ease;
+    }
+    .tab-btn.is-active { background: rgba(92,195,232,0.22); border-color: var(--cerulean); color: #fff; font-weight: 600; }
+    .tab-btn:hover, .ext-link:hover { border-color: var(--brass); background: rgba(255,255,255,0.11); }
+    .ext-link.is-primary { background: #1D6E96; border-color: var(--cerulean); font-weight: 600; }
+
+    main { flex: 1; padding: 20px 24px 36px; max-width: 1560px; width: 100%; margin: 0 auto; }
+    .panel-view { display: none; }
+    .panel-view.is-active { display: block; }
+
+    /* View 1: Live Stage + 24-Beat Breakdown */
+    .studio-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(340px, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+    @media (max-width: 1100px) { .studio-grid { grid-template-columns: 1fr; } }
+    .stage-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    }
+    .stage-frame-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #040B14; }
+    .stage-frame-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .stage-toolbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      padding: 12px 16px; background: rgba(4,10,18,0.85); border-top: 1px solid var(--border);
+    }
+    .stage-toolbar .grp { display: flex; gap: 8px; align-items: center; }
+    .ctrl-btn {
+      background: rgba(255,255,255,0.07); color: var(--ivory); border: 1px solid rgba(255,255,255,0.16);
+      padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer;
+    }
+    .ctrl-btn:hover { border-color: var(--brass); }
+
+    .beat-ribbon {
+      margin-top: 14px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+    }
+    .beat-ribbon h3 { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass); margin-bottom: 10px; }
+    .beat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 6px; }
+    .beat-chip {
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); color: var(--ivory);
+      border-radius: 6px; padding: 7px 4px; font-family: "JetBrains Mono", monospace; font-size: 12px;
+      cursor: pointer; text-align: center;
+    }
+    .beat-chip.is-active { background: #1E6D96; border-color: var(--cerulean); font-weight: 700; }
+
+    .inspector {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px;
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .ins-kicker { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--brass); }
+    .ins-title { font-family: "Newsreader", Georgia, serif; font-size: 28px; font-weight: 400; line-height: 1.15; }
+    .ins-block { background: var(--panel-2); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 12px 14px; }
+    .ins-block label { display: block; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cerulean); margin-bottom: 5px; }
+    .ins-block p { font-size: 14px; line-height: 1.5; color: var(--ivory); }
+    .ins-block p.quote { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 17px; color: #FBF9F4; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .tag { font-family: "JetBrains Mono", monospace; font-size: 11px; padding: 3px 8px; border-radius: 4px; background: rgba(230,199,138,0.12); color: var(--brass); border: 1px solid rgba(230,199,138,0.28); }
+
+    /* View 2: Finale Concept Competition Lab */
+    .comp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 18px; margin-top: 16px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .card.is-winner { border-color: var(--cerulean); box-shadow: 0 0 0 1px rgba(92,195,232,0.35); }
+    .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+    .card-body { padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+    .badge { display: inline-block; width: fit-content; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; background: rgba(230,199,138,0.16); color: var(--brass); }
+    .badge.win { background: rgba(92,195,232,0.24); color: #A8EAFF; }
+    .card h3 { font-family: "Newsreader", Georgia, serif; font-size: 22px; font-weight: 400; }
+    .card p { font-size: 14px; line-height: 1.5; color: var(--muted); }
+
+    /* View 3: Modules & Ethics */
+    .mod-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 16px; }
+    .mod-card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+    .mod-card code { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--cerulean); }
+    .mod-card h3 { font-size: 17px; color: var(--ivory); }
+    .mod-card p { font-size: 13.5px; line-height: 1.5; color: var(--muted); }
+    table.ledger { width: 100%; border-collapse: collapse; margin-top: 14px; background: var(--panel); border-radius: 10px; overflow: hidden; }
+    table.ledger th, table.ledger td { text-align: left; padding: 11px 14px; border-bottom: 1px solid rgba(255,255,255,0.08); font-size: 13.5px; line-height: 1.45; }
+    table.ledger th { background: rgba(230,199,138,0.10); color: var(--brass); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; }
+    .sec-lead { color: var(--muted); font-size: 15px; line-height: 1.55; max-width: 920px; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg class="star-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <polygon fill="#F5F2EA" points="50,6 57.6,34.2 84.4,22.5 67.2,46.1 92.9,59.8 63.8,61 69.1,89.6 50,67.6 30.9,89.6 36.2,61 7.1,59.8 32.8,46.1 15.6,22.5 42.4,34.2"/>
+      </svg>
+      <div>
+        <span>CIF SLIDES · DEFINITIVE CINEMATIC CRAFT · WORKSHOP REFERENCE MODE</span>
+        <h1>The Story Behind the Maersk Star — Visual Causality &amp; Editorial Cinema</h1>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Workshop Views">
+      <button class="tab-btn is-active" data-view="stage">1. 25-Beat Stage Inspector</button>
+      <button class="tab-btn" data-view="competition">2. Finale Competition Lab</button>
+      <button class="tab-btn" data-view="modules">3. Reusable Modules (01–06)</button>
+      <button class="tab-btn" data-view="ethics">4. Provenance &amp; Honesty</button>
+      <a class="ext-link is-primary" href="index.html" target="_blank" rel="noopener">Open Clean Audience Stage ↗</a>
+      <a class="ext-link" href="index.html?role=presenter-console" target="_blank" rel="noopener">Presenter Console ↗</a>
+      <a class="ext-link" href="modules/demo-minimal.html" target="_blank" rel="noopener">Module Sandbox ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- VIEW 1: LIVE STAGE + 24-BEAT DIRECTOR INSPECTOR -->
+    <section class="panel-view is-active" id="view-stage">
+      <div class="studio-grid">
+        <div>
+          <div class="stage-card">
+            <div class="stage-frame-wrap">
+              <iframe id="liveDeckFrame" src="index.html" title="Live Flagship Audience Stage"></iframe>
+            </div>
+            <div class="stage-toolbar">
+              <div class="grp">
+                <button class="ctrl-btn" id="btnPrev">← Prev Beat</button>
+                <button class="ctrl-btn" id="btnReplay">↺ Replay Beat</button>
+                <button class="ctrl-btn" id="btnNext">Next Beat →</button>
+              </div>
+              <div class="grp">
+                <span style="font-size:12px;color:var(--muted);">Audience stage remains 100% free of workshop chrome.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="beat-ribbon">
+            <h3>Jump Direct to Any Presenter Beat (25 Beats · 6 Chapters · 1 Click = 1 Idea)</h3>
+            <div class="beat-grid" id="beatGrid"></div>
+          </div>
+        </div>
+
+        <aside class="inspector" id="beatInspector">
+          <div>
+            <div class="ins-kicker" id="insChapter">CHAPTER I · BEAT 01 / 25</div>
+            <h2 class="ins-title" id="insTitle">Beat 01 — Modern Sunlit Maersk Container Star</h2>
+          </div>
+          <div class="ins-block">
+            <label>Spoken Narration (Approved Version A)</label>
+            <p class="quote" id="insQuote">"Good morning, everyone."</p>
+          </div>
+          <div class="ins-block">
+            <label>Visual Storytelling Mechanism &amp; Semantic Proof</label>
+            <p id="insVisual">Opens in tactile macro intimacy on weathered corrugated cerulean freight steel painted with the uncropped 7-point white star under raking Nordic morning sunlight—breaking the predictable logo-first cliché.</p>
+          </div>
+          <div class="ins-block">
+            <label>Motion, Transition &amp; Sound Cue Architecture</label>
+            <p id="insMotion">WebGL2 normal-mapped grazing daylight sweep across corrugated ribs; restrained marine hull resonance (Speaker mode ducked beneath human voice).</p>
+          </div>
+          <div class="ins-block">
+            <label>Active Creative Modules &amp; Assets</label>
+            <div class="tag-row" id="insTags"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VIEW 2: FINALE 3-CONCEPT COMPETITION -->
+    <section class="panel-view" id="view-competition">
+      <h2 style="font-family:'Newsreader',Georgia,serif;font-size:32px;font-weight:400;">Ultra-Premium Craft — Non-Monument Grand Finale 3-Way Study</h2>
+      <p class="sec-lead">
+        Both earlier freestanding monuments and generic left-image / right-text corporate layouts were explicitly rejected. Three genuinely original, non-monument, story-driven closing compositions competed side-by-side:
+      </p>
+      <div class="comp-grid">
+        <article class="card">
+          <img src="assets/ultra/comp-ultra-finale-1-pier.jpg" alt="Study I Twilight Pier Container Star" />
+          <div class="card-body">
+            <span class="badge">Runner-Up · Logistics Invariance Callback</span>
+            <h3>Study I — Twilight Pier Container Star</h3>
+            <p>Weathered cerulean corrugated Corten steel container resting on wet Nordic concrete flagstones beside a warm pier bollard and distant cranes. Exceptional wet-surface realism and Beat 01 material callback, though a solitary box on a quay still echoes a standing object by the sea.</p>
+          </div>
+        </article>
+        <article class="card is-winner">
+          <img src="assets/ultra/ultra-b24-vertical-axis-hero.jpg" alt="Study II Vertical Axis Evening Star & Bow Steel Star" />
+          <div class="card-body">
+            <span class="badge win">Selected Winner · Ultra-Premium Craft Finale</span>
+            <h3>Study II — Vertical Axis: Evening Star ↔ Bow Steel Star</h3>
+            <p>Looking straight forward from a modern ship's working steel deck at blue-hour twilight: ONE real evening star high in the sky (echoing Anna's Star of Hope, Beat 09) aligns vertically directly above ONE uncropped matte-white 7-point star painted on the weathered bow steel below, framing centered cathedral typography with zero monument or left/right corporate split.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/ultra/comp-ultra-finale-3-bridge.jpg" alt="Study III Bridge Window Callback" />
+          <div class="card-body">
+            <span class="badge">Explored · Cabin Window Callback</span>
+            <h3>Study III — Rain-Beaded Bridge Window</h3>
+            <p>Poetic interior-to-exterior twilight view through modern rain-beaded bridge glass echoing Beat 07's 1880s captain's cabin, overlooking lit cranes and an exterior painted steel star. Atmospheric and intimate, while Study II delivers greater cathedral scale and direct sky-to-steel optical alignment.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- VIEW 3: REUSABLE CREATIVE MODULES -->
+    <section class="panel-view" id="view-modules">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;">
+        <div>
+          <h2 style="font-family:'Newsreader',Georgia,serif;font-size:32px;font-weight:400;">Six Zero-Dependency Reusable Creative Modules</h2>
+          <p class="sec-lead">Loaded cleanly via <code>deck.manifest.json → local_modules</code> in web builds and automatically inlined verbatim into single-file offline bundles by <code>tools/cif.mjs</code>.</p>
+        </div>
+        <a class="ext-link is-primary" href="modules/demo-minimal.html" target="_blank" rel="noopener">Launch Standalone Module Sandbox ↗</a>
+      </div>
+      <div class="mod-grid">
+        <div class="mod-card"><code>modules/cif-multiplane-gl.js</code><h3>01 · CIFMultiplaneGL</h3><p>WebGL2 compositor for normal-mapped grazing daylight, rigid-object-masked FBM ocean shimmer, 3D cylindrical rag-paper peel, copperplate ink bloom, shared-horizon meridian expansion, and physical wind-curtain cloth sweep.</p></div>
+        <div class="mod-card"><code>modules/cif-385-scale-engine.js</code><h3>02 · CIF385ScaleEngine</h3><p>Information Cinema engine escalating 1 → 11 → 55 → 385 exact corrugated steel isometric units (7 bays × 11 wide × 5 high = 385) over an architectural hull footprint into archival <em>Adrian Mærsk</em> (1975).</p></div>
+        <div class="mod-card"><code>modules/cif-steam-causality.js</code><h3>03 · CIFSteamCausality</h3><p>Shaded dual-cylinder compound steam engine overlay (HP + LP pistons, connecting rods, cast-brass flywheels, stern shaft &amp; 4-blade bronze screw) demonstrating causal propulsion without paragraphs.</p></div>
+        <div class="mod-card"><code>modules/cif-intermodal-object-lock.js</code><h3>04 · CIFIntermodalEngine</h3><p>Persistent-object transfer tracking ONE sealed container (<code>MSKU 1975</code>) through 4 tensioned STS hoist cables and sequentially onward via Road Semi-Truck or Coupled Freight Rail.</p></div>
+        <div class="mod-card"><code>modules/cif-optical-star-bridge.js</code><h3>05 · CIFOpticalStarBridge</h3><p>Canonical 7-point Maersk star geometry (<code>rInner/rOuter = 0.358625</code>), brass-bound tear-off calendar rail with perforated pinholes, rag-paper chronicle leaf builder, and volumetric coastal mist.</p></div>
+        <div class="mod-card"><code>modules/cif-beat-audio.js</code><h3>06 · CIFBeatAudio</h3><p>Speech-safe 48 kHz WebAudio cue controller supporting Speaker (ducked default), Cinema, and Silent modes with strict single-beat timer isolation (zero cross-beat audio leakage).</p></div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: PROVENANCE & HISTORICAL HONESTY -->
+    <section class="panel-view" id="view-ethics">
+      <h2 style="font-family:'Newsreader',Georgia,serif;font-size:32px;font-weight:400;">Historical Honesty, Asset Provenance &amp; Evaluation Transparency</h2>
+      <p class="sec-lead">Every frame distinguishes authentic archival photographs from artistic reconstructions, preserves verified Maersk historical facts, and clearly separates AI technical checks from human Owner acceptance.</p>
+      <table class="ledger">
+        <thead>
+          <tr><th>Category</th><th>Verified Standard Applied in Flagship Showcase</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Authentic Archival Photographs</strong></td><td><em>Bogø Navigation School (c. 1908)</em>, <em>Danish Admiralty Chart (1862)</em>, <em>Svendborg Harbour (c. 1900)</em>, <em>Capt. Peter Mærsk Møller (c. 1914)</em>, <em>Anna Mærsk (1932)</em>, <em>Adrian Mærsk (5 September 1975)</em>, modern Maersk container stacks &amp; <em>Emma Mærsk</em>.</td></tr>
+          <tr><td><strong>Disclosed Artistic Reconstructions</strong></td><td>Corrugated container steel macro, 1883 barque &amp; Scottish storm, dual-cylinder steam cutaway, 1880s plain-funnel steamship (pre-star era), undated cabin &amp; natural star, 1886 riveted iron &amp; 1904 marine-wool flag, twilight Nordic headland, connected dawn port, and Captain's Bridge-Wing Lookout. Zero invented portraits, fake diplomas, or undocumented dates.</td></tr>
+          <tr><td><strong>Hard Historical Locks</strong></td><td>Strictly cites <strong>385 containers</strong> (never "385 TEU"); credits 1975 as Maersk's first fully containerised service (never claims Maersk invented the container); Beat 09 shows a single natural astronomical star (never prematurely turned into the 7-point emblem).</td></tr>
+          <tr><td><strong>Evaluation Honesty</strong></td><td>All automated telemetry and independent cold-critic passes remain marked <code>AI_ESTIMATED_REVIEW / UNVALIDATED_BY_HUMANS</code>. Final artistic acceptance belongs solely to the human Owner.</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var BEATS = [
+        { n: 1, code: '01', s: 0, st: 0, ch: 'Chapter I · A Familiar Symbol', t: 'Modern Sunlit Maersk Container Star', q: 'Good morning, everyone.', v: 'Crisp modern sunlit Maersk cerulean corrugated container wall with uncropped white 7-point star & MAERSK wordmark under Nordic morning daylight (zero rusty/vintage plate).', m: 'Native HiDPI WebGL2 framing + gentle Nordic morning light sweep; restrained hull resonance.', tags: ['CIFMultiplaneGL', 'v7_s01_modern_stack_master.jpg', 'Beat 01'] },
+        { n: 2, code: '02', s: 0, st: 1, ch: 'Chapter I · A Familiar Symbol', t: 'Continuous Container Pullback & Vessel Title', q: 'This white seven-pointed star appears on Maersk ships and containers around the world. But its story began long before Maersk became a global logistics company.', v: 'Unbroken single-world spatial pullback straight from Beat 01 container revealing stacked box below, towering terminal stacks, blue gantry cranes & sunlit berth -> coastal sea-horizon dissolve onto panoramic 2400x1350 Emma Mærsk & clean monumental title (zero divider rule).', m: '0.00px spatial pullback continuity + coastal horizon dissolve + living North Atlantic sea.', tags: ['CIFMultiplaneGL', 'WP1 Continuous Opening', 'Beat 02'] },
+        { n: 3, s: 1, st: 0, ch: 'Chapter II · The Courage to Change', t: '1883 Physical Stacked Tear-Off Calendar', q: 'In 1883, Danish captain Peter Mærsk Møller...', v: 'Studio-photographed thick deckled cotton-rag wall calendar under a hammered cast-iron & brass bolt clamp with real torn paper stubs mounted on weathered shipboard oak; eras tear off (2026->1975->1928) and STOP HARD at 1883 before copperplate ink blooms into the living 1883 sailing barque.', m: 'Rigidly bolted oak/iron wall + physical rag-paper peel below perforation seam + ink-to-sea bloom.', tags: ['CIFMultiplaneGL', 'ultra-b03-cal-1883.jpg', 'Beat 03'] },
+        { n: 4, s: 1, st: 1, ch: 'Chapter II · The Courage to Change', t: 'Storm Off Scotland (Valkyrien)', q: '...lost his sailing ship, Valkyrien, in a storm off Scotland.', v: 'Presenter-triggered North Sea gale squall surges across the 1883 barque horizon.', m: 'Foreground wave crest parallax + storm wind bed.', tags: ['scn-02', 's04-v3-storm-barque-master.jpg', 'Beat 04'] },
+        { n: 5, s: 1, st: 2, ch: 'Chapter II · The Courage to Change', t: 'Forged-Metal Victorian Steam Engine', q: 'Instead of giving up, he studied steam engineering...', v: 'Museum-grade studio cutouts of forged-steel pistons with bronze rings, bolted antique-brass marine connecting rods, sand-cast gunmetal crank webs & 4-blade weathered bronze screw articulating inside the cutaway housing (zero flat Canvas2D bars!).', m: 'Deliberate heavy marine RPM kinematics & sequential causal focus.', tags: ['CIFSteamCausality v4', 'ultra-b05-*.png', 'Beat 05'] },
+        { n: 6, s: 1, st: 3, ch: 'Chapter II · The Courage to Change', t: 'Steamship Captain at Age 50', q: '...and qualified as a steamship captain at the age of fifty.', v: 'Pressurized steam sweep reveals an 1880s plain-funnel iron steamship underway with monumental AGE 50 / From Sail to Steam. anchored below the stern wake.', m: 'Masked sea refraction + Bogø Navigation School archival nuance.', tags: ['CIFMultiplaneGL', 's05-steamship-1880s-sea.jpg', 'Beat 06'] },
+        { n: 7, s: 2, st: 0, ch: 'Chapter III · A Star of Hope', t: 'An Earlier Voyage & Anna (Sanctuary)', q: 'Yet the story of the star came from an earlier voyage. Peter\'s wife, Anna, had joined him at sea when she became seriously ill.', v: 'Bespoke Roger-Deakins-lit 1880s oak captain\'s cabin: warm 2400K gimbaled brass lamp beside open logbook & brass dividers overlooking rain-beaded dark North Sea stern windows (zero invented year or AI portraits).', m: 'Live calibrated flickering 2400K oil lamp + rain streaks on leaded glass.', tags: ['scn-03', 'final-b07-cabin-lamp-rain.jpg', 'Beat 07'] },
+        { n: 8, s: 2, st: 1, ch: 'Chapter III · A Star of Hope', t: 'Prayer Under Closed Clouds', q: 'According to Maersk\'s published family history, Peter prayed for her recovery...', v: 'Slow quiet push straight through the rain-beaded stern window pane into brooding closed night storm clouds—strictly zero star revealed until Beat 09.', m: 'Window-to-storm push + still atmospheric hush (zero premature chime).', tags: ['scn-03', 'Restraint Discipline', 'Beat 08'] },
+        { n: 9, s: 2, st: 2, ch: 'Chapter III · A Star of Hope', t: 'A Single Natural Star', q: '...and saw a single star break through the dark clouds. Anna later recovered, and that star became a lasting memory of hope.', v: 'Feathered cloud rift reveals ONE natural astronomical pinpoint star casting delicate silver reflections across dark swells—distinct from the later 7-point logo.', m: 'Luminous starlight water shimmer + delicate 4-note harmonic swell.', tags: ['scn-03', 'Natural Pinpoint Star', 'Beat 09'] },
+        { n: 10, s: 3, st: 0, ch: 'Chapter IV · From Memory to Identity', t: '1886 Steamship Laura', q: 'In 1886, Peter placed a white seven-pointed star on the blue funnel band of his steamship, Laura, in Anna\'s honour.', v: 'Seven canonical rays register onto riveted funnel iron before optical pullback reveals full-profile Steamship LAURA with foreground hull depth occlusion.', m: 'Canonical 0.358625 geometry lock + full hull reveal.', tags: ['scn-04', '7630426 Restored', 'Beat 10'] },
+        { n: 11, s: 3, st: 1, ch: 'Chapter IV · From Memory to Identity', t: '1904 Svendborg Founding (Archival)', q: 'Then in 1904, Peter and his son, A.P. Møller, established Steamship Company Svendborg...', v: 'Restored Museum Silver-Gelatin documentary plate uniting archival Svendborg Harbour (c. 1900) and authentic portrait of Captain Peter Mærsk Møller (c. 1914); flag withheld until Beat 12.', m: 'Authentic museum archival pacing.', tags: ['scn-04', 'peter-maersk-moller-archival-1914.jpg', 'Beat 11'] },
+        { n: 12, s: 3, st: 2, ch: 'Chapter IV · From Memory to Identity', t: '1904 Timber Masthead & Marine-Wool Flag', q: '...turning a personal memory into a company identity.', v: 'Unified 35mm medium-format documentary plate of weathered Baltic oak ship masthead, wrought-iron collar, oxidized bronze halyard sheave, knotted natural hemp rope, and thick matte cerulean woven marine-wool bunting with stitched 7-point star over misty Svendborg harbour (zero plastic pole or CGI sphere!).', m: 'Macro-weave pullback + strictly cloth-masked WebGL2 coastal breathing (0% warp on mast/rope/harbour).', tags: ['CIFMultiplaneGL', 'ultra-b12-flag-hero.jpg', 'Beat 12'] },
+        { n: 13, s: 4, st: 0, ch: 'Chapter V · Changing with the World', t: 'Demand-Driven Tramp Shipping (Cause → Action)', q: 'As global trade grew, shipping had to evolve.', v: 'Luminous Pacific hydrographic documentary chart with real coastal ports (zero open-ocean nodes, zero black veil). Amber cargo offers with miniature physical cargo glyphs appear progressively; the vessel turns smoothly along water-verified legs in cream while completed history settles into muted slate-blue.', m: 'Progressive Cause -> Action -> Consequence voyage simulation.', tags: ['scn-05', 'WP-01 Workshop Benchmark', 'Beat 13'] },
+        { n: 14, s: 4, st: 1, ch: 'Chapter V · Changing with the World', t: '1928 Scheduled Liner Transformation', q: 'In 1928, a Ford agreement moved Maersk from demand-driven tramp voyages to scheduled liner shipping.', v: 'Exact same spatial coordinate chart: irregular tramp history recedes into subordinate traces as 1928 establishes the water-verified Baltimore -> Atlantic -> Windward Passage -> Panama Canal -> Pacific -> Yokohama scheduled corridor with recurring service rhythm & archival cotton-rag Anna Mærsk (1932) mount.', m: 'Operating-model transformation on one continuous chart.', tags: ['scn-05', 'WP-02 Workshop Benchmark', 'Beat 14'] },
+        { n: 15, s: 4, st: 2, ch: 'Chapter V · Changing with the World', t: 'Predictable Timetables (Physical Brick Harbour)', q: 'Planned routes and timetables helped customers plan shipments reliably.', v: 'Matched 35mm Danish brick-harbour photographic pair with physically displaced 1928 Maersk steamship (canonical 7-pt funnel star, zero floating cutout, zero dark blotches): Stage 1 staged cargo at quay -> Stage 2 motivated departure underway with stern wake -> Stage 3 unboxed sky cadence strip.', m: 'Cause -> Action -> Benefit match-on-action harbour edit.', tags: ['scn-05', 'def-b15a/b15b', 'WP-03 Workshop Benchmark'] },
+        { n: 16, code: '16A', s: 4, st: 3, ch: 'Chapter V · Changing with the World', t: 'Break-Bulk Cargo — Independent Presenter Hold', q: 'Before containers, cargo was handled piece by piece.', v: 'Independent presenter beat: historical wet-cobblestone harbour cargo sling hoisted by ship derrick and held indefinitely until the speaker advances to Beat 16B.', m: 'Controlled heavy hoist -> calm harbour hold (zero auto-advance).', tags: ['CIFBeat16RevolutionEngine v6', 'WP3 Split 16A', 'Beat 16A'] },
+        { n: 17, code: '16B', s: 4, st: 4, ch: 'Chapter V · Changing with the World', t: '1975 Containerisation — Assembly to Adrian Mærsk', q: 'In 1975, Maersk introduced its first fully containerised service aboard Adrian Mærsk...', v: 'Break-bulk correspondence into HERO A -> 3 cargo convergence layers (MANY PACKAGES. exits before frame rises) -> multi-axis steel assembly (ONE STANDARDISED UNIT.) -> HERO B -> HERO C -> direct arrival onto archival 1975 Adrian Mærsk (redundant 18-container stack removed).', m: 'Material-distinct V6 assembly choreography + direct 1975 Adrian arrival.', tags: ['CIFBeat16RevolutionEngine v6', 'WP3 Split 16B', 'Beat 16B'] },
+        { n: 18, code: '17', s: 4, st: 5, ch: 'Chapter V · Changing with the World', t: '385 Containers — Immediate 3D Spatial Transformation', q: '...departing with 385 containers.', v: 'Starts immediately at t=0.00s inside the live HiDPI Three.js 3D world: close PBR container in Bay 4 -> cutaway cellular holds -> 385 containers (203 below + 182 above) -> zero-ghosting archival match into 1975 Adrian Mærsk (never TEU).', m: 'Pre-warmed immediate Three.js 3D single-take pullback (zero 2D photo intro, zero init stall).', tags: ['CIF385ScaleEngine v8', 'WP4 Immediate 3D', 'Beat 17'] },
+        { n: 19, code: '18', s: 4, st: 6, ch: 'Chapter V · Changing with the World', t: 'Sealed Standardised Steel Unit', q: 'Goods stayed sealed inside standardised steel units.', v: 'Technical cutaway locking cargo cleanly inside a standardized corrugated ISO steel shell.', m: 'Precision steel latch close.', tags: ['scn-05', 'ISO Standardisation', 'Beat 18'] },
+        { n: 20, code: '19', s: 4, st: 7, ch: 'Chapter V · Changing with the World', t: 'Overcast Bromma Spreader & STS Portal', q: 'With intermodal transport, one standard container moves smoothly from ship to port crane...', v: 'Clean overcast-lit studio Bromma telescopic spreader locked physically onto weathered corrugated steel unit MSKU 1975 (exact 7-pt star, steel gantry occluding hoist cables) lowering cleanly inside open STS portal.', m: 'Persistent-object lock + overcast lighting coherence.', tags: ['CIFIntermodalEngine v4', 'ultra-b19-spreader-box.png', 'Beat 19'] },
+        { n: 21, code: '20', s: 4, st: 8, ch: 'Chapter V · Changing with the World', t: 'Documentary Road & Coupled Rail (Clean Overcast Sky)', q: '...truck, and train without repacking the cargo inside—creating the connected logistics networks we depend on today.', v: 'Matched overcast Nordic documentary photography carrying the exact cerulean Maersk container with verified canonical 7-point stars by Road Semi-Truck and Coupled Electric Freight Train — deep Prussian ink directly on natural overcast sky (zero dark top scrim curtain!).', m: 'Clamped horizontal tracking dolly (0px edge void) + Key M optional Q&A toggle.', tags: ['CIFIntermodalEngine v4', 'Zero Sky Scrim', 'Beat 20'] },
+        { n: 21, s: 5, st: 0, ch: 'Chapter VI · The Star That Remained', t: 'Four-Era Match-Cut Recollection', q: 'From wooden sailing ships to steamships, from scheduled liner services to global container transport:', v: 'Four cohesive clause-matched recalls (Sail -> Forged-Metal Victorian Steam -> 1928 Liner -> STS Container) with optional Alt+1..4 Q&A jump.', m: 'Spoken-clause match-cut rhythm (~8.5s).', tags: ['scn-06', 'Alt+1..4 Optional', 'Beat 21'] },
+        { n: 22, s: 5, st: 1, ch: 'Chapter VI · The Star That Remained', t: 'The World Changed. (Paired Harbour)', q: 'The world changed.', v: 'Pixel-locked 0.0px shared-horizon transformation (y=43.33%): 1883 Danish timber wharf & sailing barques dissolve organically into a modern Scandinavian container terminal & rail yard.', m: 'WebGL2 paired harbour meridian sweep + masked twilight water.', tags: ['CIFMultiplaneGL', 'final-b22a -> final-b22b', 'Beat 22'] },
+        { n: 23, s: 5, st: 2, ch: 'Chapter VI · The Star That Remained', t: 'Maersk Changed With It. (Living Port)', q: 'Maersk changed with it.', v: 'Living adapted Nordic dawn intermodal harbour uniting scheduled cerulean vessel, STS crane, freight rail & road corridor with uncluttered dark-scrimmed documentary legend (10:1+ contrast).', m: 'Living harbour water + clean lower-edge documentary synthesis.', tags: ['CIFMultiplaneGL', 'finale-b23-connected-port.jpg', 'Beat 23'] },
+        { n: 24, s: 5, st: 3, ch: 'Chapter VI · The Star That Remained', t: 'But the Star Remained. (Study II Vertical Axis)', q: 'But the star remained. Progress requires the courage to change, while identity gives that change meaning. Thank you for listening.', v: '1:1 optical star-locked invariant (1886 riveted iron -> 1904 woven marine wool -> Study II Winner: forward ship bow steel star aligned vertically beneath mirror twilight sea & ONE natural evening star with centered cathedral typography; zero monument, zero left/right corporate split, zero printed "Thank you").', m: 'Exact 0.0px star-anchor material convergence -> calm twilight water & starlight hold.', tags: ['CIFMultiplaneGL', 'ultra-b24-vertical-axis-hero.jpg', 'Winner Study II'] }
+      ];
+
+      var curIdx = 0;
+      var grid = document.getElementById('beatGrid');
+      var frame = document.getElementById('liveDeckFrame');
+
+      function updateInspector(idx) {
+        curIdx = Math.max(0, Math.min(BEATS.length - 1, idx));
+        var b = BEATS[curIdx];
+        var lbl = b.code || String(b.n).padStart(2, '0');
+        document.getElementById('insChapter').textContent = b.ch.toUpperCase() + ' · BEAT ' + lbl + ' (' + (curIdx + 1) + ' / ' + BEATS.length + ')';
+        document.getElementById('insTitle').textContent = 'Beat ' + lbl + ' — ' + b.t;
+        document.getElementById('insQuote').textContent = '"' + b.q + '"';
+        document.getElementById('insVisual').textContent = b.v;
+        document.getElementById('insMotion').textContent = b.m;
+        var tagsEl = document.getElementById('insTags');
+        tagsEl.innerHTML = '';
+        b.tags.forEach(function (tg) {
+          var s = document.createElement('span'); s.className = 'tag'; s.textContent = tg; tagsEl.appendChild(s);
+        });
+        grid.querySelectorAll('.beat-chip').forEach(function (c, i) {
+          c.classList.toggle('is-active', i === curIdx);
+        });
+      }
+
+      function jumpToBeat(idx) {
+        updateInspector(idx);
+        var b = BEATS[curIdx];
+        try {
+          var w = frame.contentWindow;
+          if (w && w.CIFDeck && typeof w.CIFDeck.goToCue === 'function') {
+            w.CIFDeck.goToCue(b.s, b.st);
+          } else if (w && w.CIFDeck && typeof w.CIFDeck.goTo === 'function') {
+            w.CIFDeck.goTo(b.s, true, b.st);
+          }
+        } catch (e) {}
+      }
+
+      BEATS.forEach(function (b, i) {
+        var btn = document.createElement('button');
+        var lbl = b.code || String(b.n).padStart(2, '0');
+        btn.className = 'beat-chip' + (i === 0 ? ' is-active' : '');
+        btn.textContent = lbl;
+        btn.title = 'Beat ' + lbl + ': ' + b.t;
+        btn.onclick = function () { jumpToBeat(i); };
+        grid.appendChild(btn);
+      });
+
+      document.getElementById('btnPrev').onclick = function () { jumpToBeat(curIdx - 1); };
+      document.getElementById('btnNext').onclick = function () { jumpToBeat(curIdx + 1); };
+      document.getElementById('btnReplay').onclick = function () {
+        try {
+          var w = frame.contentWindow;
+          if (w && w.CIFDeck && typeof w.CIFDeck.replayCue === 'function') w.CIFDeck.replayCue();
+          else jumpToBeat(curIdx);
+        } catch (e) { jumpToBeat(curIdx); }
+      };
+
+      document.querySelectorAll('.tab-btn').forEach(function (btn) {
+        btn.onclick = function () {
+          document.querySelectorAll('.tab-btn').forEach(function (b) { b.classList.remove('is-active'); });
+          document.querySelectorAll('.panel-view').forEach(function (p) { p.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          document.getElementById('view-' + btn.dataset.view).classList.add('is-active');
+        };
+      });
+
+      updateInspector(0);
+    })();
+  </script>
+</body>
+</html>

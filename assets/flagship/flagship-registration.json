@@ -1,0 +1,29 @@
+{
+  "canvas_px": [
+    1920,
+    1080
+  ],
+  "logical_px": [
+    1600,
+    900
+  ],
+  "opening_corrugated_star_1920": {
+    "cx": 692.6,
+    "cy": 464.4
+  },
+  "finale_1886_1904_lock_1920": {
+    "cx": 455.0,
+    "cy": 540.0,
+    "R": 160.0,
+    "zero_shift_IoU": 0.892
+  },
+  "finale_bridge_star_1920": {
+    "cx": 430.5,
+    "cy": 563.5,
+    "R": 393.5,
+    "top_x": 491.4
+  },
+  "winner_concept": "CONCEPT_B_CAPTAINS_BRIDGE_WING_LOOKOUT",
+  "transition_1904_to_bridge": "PHYSICAL_WIND_CURTAIN_CLOTH_SWEEP",
+  "star_uncropped_verified": true
+}

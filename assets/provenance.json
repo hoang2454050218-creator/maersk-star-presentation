@@ -1,0 +1,974 @@
+{
+  "schema_version": "cif-provenance/v0.1",
+  "project_id": "proj-maersk-star-solo",
+  "generated_at": "2026-12-13",
+  "historical_fact_sources": [
+    {
+      "id": "REF-1",
+      "title": "Maersk — A star is born (2022)",
+      "url": "https://www.maersk.com/news/articles/2022/12/22/a-star-is-born"
+    },
+    {
+      "id": "REF-2",
+      "title": "Maersk — Explore our history",
+      "url": "https://www.maersk.com/about/our-history/explore-our-history"
+    },
+    {
+      "id": "REF-3",
+      "title": "Maersk — Navigating change",
+      "url": "https://www.maersk.com/about/our-history/navigating-change"
+    },
+    {
+      "id": "REF-4",
+      "title": "Maersk — The founding family",
+      "url": "https://www.maersk.com/about/our-history/the-founding-family"
+    },
+    {
+      "id": "REF-5",
+      "title": "Maersk — One hundred years in the USA (2019)",
+      "url": "https://www.maersk.com/news/articles/2019/07/10/maersk-one-hundred-years-usa"
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/ch01/munich-maersk-heritage-master.jpg",
+      "classification": "VERIFIED_MODERN_PHOTO",
+      "author": "Wikimedia Commons contributor (cleaned horizon plate)",
+      "license": "CC BY-SA",
+      "scenes": [
+        "scn-01-familiar-symbol"
+      ],
+      "disclosure": "Modern documentary photograph of Munich Mærsk bow and escort tug — Wikimedia Commons (CC BY-SA), left open-sea/sky horizon cleaned for editorial framing."
+    },
+    {
+      "file": "assets/ch01/v91-funnel-natural.jpg",
+      "classification": "VERIFIED_MODERN_PHOTO",
+      "author": "Maersk Line (Wikimedia Commons, horizon plate)",
+      "license": "CC BY-SA 2.0",
+      "scenes": [
+        "scn-01-familiar-symbol",
+        "scn-06-the-star-that-remained"
+      ],
+      "disclosure": "Modern documentary photograph of curved painted Maersk-blue funnel steel against open sea horizon — Maersk Line (CC BY-SA 2.0)."
+    },
+    {
+      "file": "assets/ch01/s01-emma-ocean.jpg",
+      "classification": "VERIFIED_MODERN_PHOTO",
+      "author": "Maersk Line (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "scenes": [
+        "scn-06-the-star-that-remained"
+      ],
+      "disclosure": "Modern documentary photograph of Emma Mærsk crossing the open ocean — Maersk Line (CC BY-SA 2.0)."
+    },
+    {
+      "file": "assets/ch01/s01-emma-hero-master.jpg",
+      "classification": "VERIFIED_MODERN_PHOTO",
+      "author": "Maersk Line (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "scenes": [
+        "scn-01-familiar-symbol",
+        "scn-06-the-star-that-remained"
+      ],
+      "disclosure": "Modern documentary photograph of Emma Mærsk at sea — Maersk Line (CC BY-SA 2.0)."
+    },
+    {
+      "file": "assets/ch01/s01-funnel-macro.jpg",
+      "classification": "VERIFIED_MODERN_PHOTO",
+      "author": "Maersk Line (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "scenes": [
+        "scn-01-familiar-symbol",
+        "scn-06-the-star-that-remained"
+      ],
+      "disclosure": "Modern documentary photograph of Maersk painted blue funnel steel — Maersk Line (CC BY-SA 2.0)."
+    },
+    {
+      "file": "assets/ch01/s01-funnel-port.jpg",
+      "classification": "VERIFIED_MODERN_PHOTO",
+      "author": "Maersk Line (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "scenes": [
+        "scn-06-the-star-that-remained"
+      ],
+      "disclosure": "Modern documentary photograph of Maersk funnel overlooking container terminal — Maersk Line (CC BY-SA 2.0)."
+    },
+    {
+      "file": "assets/ch01/s04-v2-predawn-horizon.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-06-the-star-that-remained"
+      ],
+      "disclosure": "Conceptual Nordic open-sea horizon plate."
+    },
+    {
+      "file": "assets/ch02/s04-v3-storm-barque-master.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-02-courage-to-change"
+      ],
+      "disclosure": "Artistic reconstruction of a 19th-century North Sea sailing barque — not historical photography of Valkyrien."
+    },
+    {
+      "file": "assets/ch02/s05-sailing-barque-wind.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-02-courage-to-change",
+        "scn-06-the-star-that-remained"
+      ],
+      "disclosure": "Artistic reconstruction of 19th-century wind-driven sailing propulsion."
+    },
+    {
+      "file": "assets/ch02/v4-s05-steam-master.jpg",
+      "classification": "HISTORICAL_ILLUSTRATION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-02-courage-to-change"
+      ],
+      "disclosure": "Educational illustration of late-19th-century marine Scotch boiler and compound steam propulsion."
+    },
+    {
+      "file": "assets/ch02/s05-steamship-1880s-sea.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-02-courage-to-change",
+        "scn-06-the-star-that-remained"
+      ],
+      "disclosure": "Artistic reconstruction of an 1880s iron steamship with plain dark funnel (pre-star era)."
+    },
+    {
+      "file": "assets/ch03/s08-overcast-closed.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-03-star-of-hope"
+      ],
+      "disclosure": "Artistic reconstruction of brooding North Sea overcast sky and sea — no invented portraits or dates."
+    },
+    {
+      "file": "assets/ch03/s08-grey-opening.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-03-star-of-hope"
+      ],
+      "disclosure": "Artistic reconstruction of parting North Sea cloud opening around a single natural celestial star."
+    },
+    {
+      "file": "assets/ch03/v9-s08-stratus-drift.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-03-star-of-hope"
+      ],
+      "disclosure": "Wind-drifting North Sea stratocumulus texture plate."
+    },
+    {
+      "file": "assets/ch04/v9-s09-funnel-band-blank.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Artistic reconstruction of riveted 1880s iron funnel band."
+    },
+    {
+      "file": "assets/ch04/s10-laura-funnel-macro.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Artistic reconstruction of the white seven-pointed star on steamship Laura's blue funnel band (1886)."
+    },
+    {
+      "file": "assets/ch04/s10-laura-midship.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Artistic midship reconstruction of 1886 steamship Laura."
+    },
+    {
+      "file": "assets/ch04/s10-laura-1886-master.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Artistic reconstruction of steamship Laura at sea (1886) — not a historical photograph."
+    },
+    {
+      "file": "assets/ch04/s10-laura-fg-matte.png",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Foreground vessel occlusion matte paired with s10-laura-1886-master.jpg."
+    },
+    {
+      "file": "assets/ch04/s10-laura-masks.png",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Water and smoke region mask paired with s10-laura-1886-master.jpg."
+    },
+    {
+      "file": "assets/ch04/s12-svendborg-clean-harbour.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Artistic reconstruction of early-1900s Svendborg harbour atmosphere."
+    },
+    {
+      "file": "assets/ch04/s12-svendborg-house-flag.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Artistic reconstruction of the 1904 Steamship Company Svendborg woven wool-bunting house flag."
+    },
+    {
+      "file": "assets/ch04/svendborg-harbour-1900.jpg",
+      "classification": "VERIFIED_ARCHIVAL_PHOTO",
+      "author": "Peter Elfelt (c. 1900)",
+      "license": "Public Domain",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Archival photograph of Svendborg Harbour circa 1900 — Public Domain."
+    },
+    {
+      "file": "assets/ch05/s14-transpacific-service-atlas.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Illustrative maritime route atlas for explaining 1928 tramp vs. scheduled liner shipping."
+    },
+    {
+      "file": "assets/ch05/anna-maersk-1932.jpg",
+      "classification": "VERIFIED_ARCHIVAL_PHOTO",
+      "author": "Maersk Line Archive",
+      "license": "CC BY-SA 2.0",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Archival photograph of early Maersk Line cargo liner Anna Mærsk (1932) — CC BY-SA 2.0."
+    },
+    {
+      "file": "assets/ch05/s16-breakbulk-clean-sky.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Educational illustration of pre-container conventional breakbulk harbour handling."
+    },
+    {
+      "file": "assets/ch05/s16-cutaway-base-clean.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Educational cutaway diagram of standardized ISO container cargo consolidation."
+    },
+    {
+      "file": "assets/ch05/adrian-maersk-1975.jpg",
+      "classification": "VERIFIED_ARCHIVAL_PHOTO",
+      "author": "Maersk Line Archive",
+      "license": "CC BY-SA 2.0",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Archival photograph of Adrian Mærsk (1975) — Maersk Line Archive (CC BY-SA 2.0)."
+    },
+    {
+      "file": "assets/ch05/s17-intermodal-clean-tracks.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Simplified intermodal terminal diagram illustrating Ship → Port Crane → Truck & Rail transfer."
+    },
+    {
+      "file": "assets/ch05/s16-yellow-spreader-clean.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Crane spreader sprite for educational intermodal transfer."
+    },
+    {
+      "file": "assets/ch05/s16-container-unit.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Standardized Maersk container unit sprite for educational intermodal transfer."
+    },
+    {
+      "file": "assets/ch05/s17-crane-portal-clean.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Quay crane portal occlusion layer for educational intermodal transfer."
+    },
+    {
+      "file": "assets/ch05/s17-truck-3q.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Flatbed container chassis sprite for educational intermodal transfer."
+    },
+    {
+      "file": "assets/ch05/s17-rail-wagon-3q.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Freight rail flatcar sprite for educational intermodal transfer."
+    },
+    {
+      "file": "assets/ch02/s06-steam-engine-blueprint.jpg",
+      "classification": "HISTORICAL_ILLUSTRATION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-02-courage-to-change"
+      ],
+      "disclosure": "Illustrative marine Scotch boiler, compound steam engine, and screw propeller architectural schematic."
+    },
+    {
+      "file": "assets/ch02/s04-v3-storm-masks.png",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-02-courage-to-change"
+      ],
+      "disclosure": "Wave and hull waterline mask paired with s04-v3-storm-barque-master.jpg."
+    },
+    {
+      "file": "assets/ch02/s05-steam-masks.png",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-02-courage-to-change"
+      ],
+      "disclosure": "Ocean swell and funnel coal-smoke region mask paired with s05-steamship-1880s-sea.jpg."
+    },
+    {
+      "file": "assets/ch03/s09-clearing-blue-sky.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-03-star-of-hope"
+      ],
+      "disclosure": "Artistic reconstruction of natural twilight North Sea atmospheric clearing and horizon reflection."
+    },
+    {
+      "file": "assets/ch05/s17-one-unit-on-deck.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Illustrative 1970s full-scale 20ft corrugated steel ISO container seated on ship deck twist-locks."
+    },
+    {
+      "file": "assets/ch05/s17-deck-stack-scale.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Illustrative interlocking deck stacks of standardized steel shipping containers underway."
+    },
+    {
+      "file": "assets/ch05/s17-adrian-maersk-fg.png",
+      "classification": "VERIFIED_ARCHIVAL_PHOTO",
+      "author": "Maersk Line Archive (foreground vessel matte)",
+      "license": "CC BY-SA 2.0",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Foreground hull/mast occlusion matte derived from archival Adrian Mærsk (1975) photograph (CC BY-SA 2.0)."
+    },
+    {
+      "file": "assets/ch01/bridge_horizon_cc.jpg",
+      "classification": "VERIFIED_MODERN_PHOTO",
+      "author": "Maersk Line (Wikimedia Commons)",
+      "license": "CC BY-SA 2.0",
+      "scenes": [
+        "scn-06-the-star-that-remained"
+      ],
+      "disclosure": "Modern documentary photograph from a container vessel bridge overlooking stacked Maersk containers and open ocean horizon (CC BY-SA 2.0)."
+    },
+    {
+      "file": "assets/ch01/munich-maersk-spire-fg.png",
+      "classification": "VERIFIED_MODERN_PHOTO",
+      "author": "Wikimedia Commons contributor (foreground vessel/spire occlusion matte)",
+      "license": "CC BY-SA",
+      "scenes": [
+        "scn-01-familiar-symbol"
+      ],
+      "disclosure": "Foreground bow, container bay, and bridge-spire occlusion matte derived from munich-maersk-heritage-master.jpg (CC BY-SA)."
+    },
+    {
+      "file": "assets/ch02/s04-v2-storm-fg-wave.png",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-02-courage-to-change"
+      ],
+      "disclosure": "Foreground North Sea storm swell overlay layer paired with s04-v3-storm-barque-master.jpg."
+    },
+    {
+      "file": "assets/ch02/s05-sail-masks.png",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-02-courage-to-change"
+      ],
+      "disclosure": "Ocean and wind region mask paired with s05-sailing-barque-wind.jpg."
+    },
+    {
+      "file": "assets/ch03/s07-cabin-foreground.png",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-03-star-of-hope"
+      ],
+      "disclosure": "Artistic reconstruction of an intimate 19th-century wooden shipboard cabin window framing the overcast North Sea (illustrative POV, no invented historical portraits)."
+    },
+    {
+      "file": "assets/ch03/s07-cabin-sea.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-03-star-of-hope"
+      ],
+      "disclosure": "Artistic reconstruction of brooding North Sea swells seen from a 19th-century shipboard vantage."
+    },
+    {
+      "file": "assets/ch04/s11-nav-chart-table.jpg",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Artistic reconstruction of a turn-of-the-century Scandinavian maritime chart desk introducing the 1904 company founding milestone."
+    },
+    {
+      "file": "assets/ch04/s12-svendborg-fg-boat.png",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-04-memory-to-identity"
+      ],
+      "disclosure": "Foreground Svendborg harbour craft parallax layer paired with s12-svendborg-clean-harbour.jpg."
+    },
+    {
+      "file": "assets/ch05/s13-admiralty-vellum-atlas.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Illustrative maritime vellum chart plate supporting 1928 tramp-vs-liner shipping instruction."
+    },
+    {
+      "file": "assets/ch05/s14-engine-tight-fg.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Illustrative 1920s crated automotive powertrain cargo motif referencing the verified 1928 Ford Motor Company agreement."
+    },
+    {
+      "file": "assets/ch05/s15-quay-crates-photo.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Illustrative conventional break-bulk cargo crates and packages handled individually on the quay."
+    },
+    {
+      "file": "assets/ch05/s16-cargo-sling.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Illustrative rope-sling break-bulk hoist demonstrating pre-container piece-by-piece cargo handling."
+    },
+    {
+      "file": "assets/ch05/s16-container-cutaway.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Illustrative spatial cutaway of a standardized corrugated steel ISO container packed with consolidated break-bulk goods."
+    },
+    {
+      "file": "assets/ch05/s16-container-closed-matched.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Pixel-matched closed corrugated steel ISO container with latched locking-rod doors paired with s16-container-cutaway.jpg."
+    },
+    {
+      "file": "assets/ch05/s02-v10-port-base.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Unified oblique intermodal container terminal environment integrating berthed container ship, ship-to-shore gantry crane, semi-truck chassis, and parallel freight rail."
+    },
+    {
+      "file": "assets/ch05/s02-v10-port-settled.jpg",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Settled static fallback frame paired with s02-v10-port-base.jpg for reduced-motion and accessibility modes."
+    },
+    {
+      "file": "assets/ch05/s02-v10-spreader-container.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Perspective-matched crane spreader and standardized Maersk container unit paired with s02-v10-port-base.jpg."
+    },
+    {
+      "file": "assets/ch05/s02-v10-girder-fg.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Foreground gantry crane steel crossbeam occlusion matte paired with s02-v10-port-base.jpg."
+    },
+    {
+      "file": "assets/ch05/s02-v10-port-depth.png",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": [
+        "scn-05-changing-with-the-world"
+      ],
+      "disclosure": "Depth displacement map paired with s02-v10-port-base.jpg for subtle real-time perspective parallax."
+    },
+    {
+      "file": "assets/audio/*.m4a",
+      "classification": "ORIGINAL_EDUCATIONAL_SOUND",
+      "author": "CIF Slides Studio + PD / CC BY 4.0 ambient layers",
+      "license": "Project Original / PD / CC BY 4.0",
+      "scenes": [
+        "scn-01-familiar-symbol",
+        "scn-02-courage-to-change",
+        "scn-03-star-of-hope",
+        "scn-04-memory-to-identity",
+        "scn-05-changing-with-the-world",
+        "scn-06-the-star-that-remained"
+      ],
+      "disclosure": "14 offline 48 kHz WebAudio stems (original D-modal educational motifs, ocean ambience, mechanical/port foley — not an official Maersk sonic logo)."
+    },
+    {
+      "file": "assets/ch03/s07-voyage-window-unified.jpg",
+      "classification": "Artistic reconstruction",
+      "license": "Project Original (CIF Slides Studio — Educational Reconstruction)",
+      "description": "Unified 1880s wooden ship cabin window overlooking overcast North Sea at dusk (no people, no portraits, no dates)."
+    },
+    {
+      "file": "assets/ch05/s17-intermodal-elevation-clean.jpg",
+      "classification": "Illustrative diagram background",
+      "license": "Project Original (CIF Slides Studio — Educational Maritime Logistics)",
+      "description": "Telephoto side-elevation Scandinavian container port backdrop (moored ship, quay apron, truck lane, parallel steel rail track) for coherent 2.5D intermodal crane/container demonstration."
+    },
+    {
+      "file": "assets/ch06/s18-twilight-funnel-horizon.jpg",
+      "classification": "Artistic reconstruction",
+      "license": "Project Original (CIF Slides Studio — Educational Reconstruction)",
+      "description": "Predawn North Atlantic ocean horizon with blank curved pale-blue steel vessel funnel for canonical seven-pointed star registration."
+    },
+    {
+      "file": "assets/ch02/s05-steam-cutaway-vacant.jpg",
+      "classification": "Artistic reconstruction",
+      "source": "CIF Slides Studio (Nano Banana)",
+      "description": "Vacant-bore 1880s marine compound steam engine cutaway plate",
+      "verified": true
+    },
+    {
+      "file": "assets/ch04/s12-wool-bunting-flat.jpg",
+      "classification": "Artistic reconstruction",
+      "source": "CIF Slides Studio (Nano Banana)",
+      "description": "Flat macro Scandinavian cerulean wool bunting fabric texture for continuous WebGL2 cloth shader",
+      "verified": true
+    },
+    {
+      "file": "assets/ch04/s12-svendborg-coastal-mast-bg.jpg",
+      "classification": "Artistic reconstruction",
+      "source": "CIF Slides Studio (Nano Banana)",
+      "description": "Overcast early-1900s Danish coastal harbour vista matched to foreground 1904 woven flag",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s16-iso-exterior-hero.jpg",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (Nano Banana + canonical 0.358625 stencil)",
+      "description": "Weathered 40ft corrugated steel ISO container on wet Scandinavian quay",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s16-iso-interior-racked.jpg",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (Nano Banana)",
+      "description": "Pixel-registered interior cargo cutaway inside corrugated steel container frame",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s16-maersk-hero-container.png",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (cropped from s16-iso-exterior-hero)",
+      "description": "Photorealistic weathered Maersk container layer shared across Cue 09 and Cue 10",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s17-shot1-ship-cellbay.jpg",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (Nano Banana)",
+      "description": "Ship upper deck container stack cell bay for Intermodal Shot 1",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s17-shot2-sts-gantry-quay.jpg",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (Nano Banana)",
+      "description": "Scandinavian STS gantry crane quay elevation for Intermodal Shot 2",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s17-shot2-crane-fg-mask.png",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (extracted from s17-shot2-sts-gantry-quay)",
+      "description": "Foreground steel STS portal leg occlusion mask",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s17-shot3a-quay-truck-lane.jpg",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (Nano Banana)",
+      "description": "Wet Scandinavian port truck transfer lane for Intermodal Shot 3A",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s17-shot3b-quay-rail-track.jpg",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (Nano Banana)",
+      "description": "Scandinavian port ballasted railway siding for Intermodal Shot 3B",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s17-euro-truck-chassis.png",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (Nano Banana + alpha matte)",
+      "description": "Side-elevation European semi-tractor and skeletal 40ft container chassis",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s17-euro-rail-flatcar.png",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (Nano Banana + alpha matte)",
+      "description": "Side-elevation European intermodal skeletal container rail flatcar",
+      "verified": true
+    },
+    {
+      "file": "assets/ch05/s17-bromma-spreader.png",
+      "classification": "Illustrative logistics visual",
+      "source": "CIF Slides Studio (Nano Banana + alpha matte)",
+      "description": "Side-elevation weathered safety-yellow Bromma telescopic crane spreader",
+      "verified": true
+    },
+    {
+      "file": "assets/ch06/s18-sunrise-deck-bridge.jpg",
+      "classification": "Artistic reconstruction",
+      "source": "CIF Slides Studio (Nano Banana)",
+      "description": "North Atlantic sunrise container deck and bridge approach plate",
+      "verified": true
+    },
+    {
+      "file": "assets/ch06/s18-dawn-bridge-horizon-climax.jpg",
+      "classification": "Documentary photograph composite",
+      "source": "Maersk Line bridge_horizon_cc.jpg (CC BY-SA 2.0) + predawn sky grade",
+      "description": "Centered North Atlantic sunrise container-deck horizon climax plate",
+      "verified": true
+    },
+    {
+      "file": "assets/ch06/s18-dawn-physical-star-climax.jpg",
+      "classification": "Artistic reconstruction",
+      "source": "CIF Slides Studio (Nano Banana sunrise funnel base plate + exact canonical maeu.svg Fill-11 rInner/rOuter=0.358625 welded painted-steel relief composite)",
+      "description": "Centered golden-dawn Maersk cerulean marine steel funnel with physically welded canonical 7-point star for Beat 24 Finale",
+      "verified": true
+    },
+    {
+      "file": "assets/ch02/s05-1883-copperplate-engraving.jpg",
+      "chapter": "ch02",
+      "classification": "Artistic reconstruction",
+      "license": "CIF Slides Studio Original",
+      "notes": "Pixel-registered 19th-century copperplate burin engraving derived from s05-sailing-barque-wind.jpg for Beat 03 Shot 05 ink-to-living-sea transformation."
+    },
+    {
+      "file": "assets/ch06/s18-dawn-munich-vessel.jpg",
+      "chapter": "ch06",
+      "classification": "Artistic reconstruction",
+      "license": "CIF Slides Studio Original",
+      "notes": "Golden-dawn North Atlantic modern container vessel plate lighting- and horizon-matched to Beats 22 and 24."
+    },
+    {
+      "file": "assets/ch05/s17-euro-locomotive.png",
+      "chapter": "ch05",
+      "classification": "Illustrative logistics visual",
+      "author": "CIF Slides Studio (Nano Banana + alpha matte)",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-05-changing-with-the-world"],
+      "disclosure": "Side-elevation European Co-Co intermodal freight locomotive coupled to container flatcars on Beat 20."
+    },
+    {
+      "file": "assets/ch01/s01-containers-starred.jpg",
+      "chapter": "ch01",
+      "classification": "VERIFIED_MODERN_PHOTO",
+      "source_title": "Hamburg terminal Maersk starred reefer container stacks (copied read-only from projects/maersk-star/assets/s01_cinema/hamburg_reefers_cc.jpg)",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Maersk_containers",
+      "author": "Wikimedia Commons Contributor",
+      "license": "CC BY-SA",
+      "scenes": ["scn-01-familiar-symbol", "scn-06-the-star-that-remained"],
+      "disclosure": "Authentic documentary photograph of real white MAERSK containers bearing the cerulean square and white seven-pointed star."
+    },
+    {
+      "file": "assets/ch02/bogo-navigation-school-1908.jpg",
+      "chapter": "ch02",
+      "classification": "VERIFIED_ARCHIVAL_PHOTO",
+      "source_title": "File:Bogø Navigationsskole, 1908-1910.jpg (copied read-only from projects/maersk-star/assets/archival/bogo-navigation-school-1908.jpg)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bog%C3%B8_Navigationsskole,_1908-1910.jpg",
+      "author": "Archival photographer (c. 1908–1910)",
+      "license": "Public Domain",
+      "scenes": ["scn-02-courage-to-change"],
+      "disclosure": "Verified archival photograph of Bogø Navigation School (c. 1908–1910), Denmark — Public Domain."
+    },
+    {
+      "file": "assets/ch02/denmark-admiralty-chart-1862.jpg",
+      "chapter": "ch02",
+      "classification": "VERIFIED_ARCHIVAL_CHART",
+      "source_title": "1862 Danish Admiralty hydrographic chart of Jutland and Kattegat (copied read-only from projects/maersk-star/assets/s03/denmark-admiralty-chart-1862.jpg)",
+      "author": "Danish / Admiralty Hydrographic Survey (1862)",
+      "license": "Public Domain",
+      "scenes": ["scn-02-courage-to-change"],
+      "disclosure": "Public Domain 1862 Danish maritime hydrographic chart providing contextual navigation framing on Beat 03."
+    },
+    {
+      "file": "assets/ch04/peter-maersk-moller-archival-1914.jpg",
+      "chapter": "ch04",
+      "classification": "AUTHENTIC_ARCHIVAL_MATERIAL",
+      "source_title": "Captain Peter Mærsk Møller (1836–1927), isolated respectfully from the 1914 golden wedding archival portrait (copied read-only from projects/maersk-star/assets/s03/peter-maersk-moller-archival-1914.jpg)",
+      "source_url": "https://www.maersk.com/about/our-history/the-founding-family",
+      "author": "A.P. Moller – Maersk Historical Archive (c. 1914)",
+      "license": "Corporate Historical Archive — Educational Reference Attribution",
+      "scenes": ["scn-04-memory-to-identity"],
+      "disclosure": "Verified archival later-life portrait of Captain Peter Mærsk Møller (c. 1914), strictly disclosed and never altered by AI."
+    },
+    {
+      "file": "assets/ch05/s16-container-side-albedo.jpg",
+      "chapter": "ch05",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-06-the-star-that-remained"],
+      "disclosure": "Procedural/photographic corrugated maritime container steel surface texture used for Beat 24 physical star continuity."
+    },
+    {
+      "file": "assets/ch05/s17-pure-steel-wall.jpg",
+      "chapter": "ch05",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-05-changing-with-the-world"],
+      "disclosure": "Corrugated marine steel surface texture clipped inside the Beat 17 Hybrid H 385 numeral."
+    },
+    {
+      "file": "assets/ch05/s15-corridor-stage.jpg",
+      "chapter": "ch05",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio (recovered from projects/maersk-star/assets/final_chapter_v2/s15-corridor-stage.jpg)",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-05-changing-with-the-world"],
+      "disclosure": "Illustrative 1920s brick dock basin and quayside corridor showing staged cargo crates and central liner departure channel for Beat 15 predictability."
+    },
+    {
+      "file": "assets/ch05/s15-ship-liner-steep.png",
+      "chapter": "ch05",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio (recovered from projects/maersk-star/assets/final_chapter_v6/s15-ship-liner-steep.png)",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-05-changing-with-the-world"],
+      "disclosure": "Perspective-matched 1928 cargo liner cutout sailing down the scheduled harbour departure channel on Beat 15."
+    },
+    {
+      "file": "assets/ch05/s17-intermodal-terminal.jpg",
+      "chapter": "ch05",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio (recovered from projects/maersk-star/assets/final_chapter_v2/s17-intermodal-terminal.jpg)",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-05-changing-with-the-world"],
+      "disclosure": "Unified single-perspective sea-to-gantry-to-road-to-rail port terminal environment supporting Beat 20 intermodal continuity."
+    },
+    {
+      "file": "assets/ch04/s12-flag-masks.png",
+      "chapter": "ch04",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-04-memory-to-identity"],
+      "disclosure": "Legacy fabric compositing matte retained in workspace archive."
+    },
+    {
+      "file": "assets/ch04/s12-svendborg-fg-matte.png",
+      "chapter": "ch04",
+      "classification": "ARTISTIC_RECONSTRUCTION",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-04-memory-to-identity"],
+      "disclosure": "Legacy Svendborg coastal foreground matte retained in workspace archive."
+    },
+    {
+      "file": "assets/ch05/s16-container-side-normal.jpg",
+      "chapter": "ch05",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-05-changing-with-the-world"],
+      "disclosure": "Corrugated container steel surface normal map retained in workspace archive."
+    },
+    {
+      "file": "assets/ch05/s16-wheel-front.png",
+      "chapter": "ch05",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-05-changing-with-the-world"],
+      "disclosure": "Legacy intermodal chassis wheel texture retained in workspace archive."
+    },
+    {
+      "file": "assets/ch05/s16-wheel-rear1.png",
+      "chapter": "ch05",
+      "classification": "ILLUSTRATIVE_DIAGRAM",
+      "author": "CIF Slides Studio",
+      "license": "Project Original — Educational",
+      "scenes": ["scn-05-changing-with-the-world"],
+      "disclosure": "Legacy intermodal rear axle wheel texture retained in workspace archive."
+    },
+    {
+      "file": "assets/ch02/v7_valkyrien_final_cinema.mp4",
+      "chapter": "ch02",
+      "classification": "ARTISTIC_3D_RECONSTRUCTION",
+      "author": "CIF Slides Studio (Blender 5.3.1 Cycles OptiX native 1920x1080@24fps local GPU render; storm-rigged 1883 barque reconstructed from clipper-ship.glb CC BY 4.0 with furled canvas rolls, staysails & rigging; PBR wood/canvas/overcast HDRI via Poly Haven CC0)",
+      "license": "CC BY 4.0 / CC0 Derived — Educational",
+      "scenes": ["scn-02-courage-to-change"],
+      "disclosure": "Artistic 3D physical North Sea storm & rain-squall reconstruction of the 1883 loss of Valkyrien off Scotland (Beat 04); exact shipwreck mechanism undocumented."
+    },
+    {
+      "file": "assets/ch02/v7_valk_first_frame.jpg",
+      "chapter": "ch02",
+      "classification": "ARTISTIC_3D_RECONSTRUCTION",
+      "author": "CIF Slides Studio (native 1920x1080 frame 0001 extracted from v7_valkyrien_final_cinema.mp4)",
+      "license": "CC BY 4.0 / CC0 Derived — Educational",
+      "scenes": ["scn-02-courage-to-change"],
+      "disclosure": "First-frame poster still from the Final Cinematic Edition Beat 04 Valkyrien storm reconstruction."
+    },
+    {
+      "file": "assets/ch02/v7_valk_aftermath_empty.jpg",
+      "chapter": "ch02",
+      "classification": "ARTISTIC_3D_RECONSTRUCTION",
+      "author": "CIF Slides Studio (native 1920x1080 frame 0226 extracted from v7_valkyrien_final_cinema.mp4)",
+      "license": "CC BY 4.0 / CC0 Derived — Educational",
+      "scenes": ["scn-02-courage-to-change"],
+      "disclosure": "Settled Act IV empty-sea fallback still for reduced-motion mode and Beat 04->05 continuity bridge."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CIF Slides Modules — Minimal Reproducible Demo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #07111C; color: #F5F2EA;
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      display: flex; flex-direction: column; align-items: center; padding: 24px; gap: 16px;
+    }
+    header { width: min(1120px, 100%); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    h1 { font-size: 18px; font-weight: 600; letter-spacing: 0.04em; color: #E8CF9C; }
+    .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    button {
+      background: rgba(255,255,255,0.08); color: #F5F2EA; border: 1px solid rgba(232,207,156,0.3);
+      padding: 6px 14px; border-radius: 6px; cursor: pointer; font-size: 13px;
+    }
+    button.active { background: #2D6F95; border-color: #E8CF9C; color: #fff; }
+    input[type="range"] { width: 220px; accent-color: #E8CF9C; }
+    .stage-wrap {
+      width: min(1120px, 100%); aspect-ratio: 16 / 9; position: relative;
+      border-radius: 10px; overflow: hidden; border: 1px solid rgba(232,207,156,0.22);
+      background: #050C14; box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+    }
+    canvas { width: 100%; height: 100%; display: block; }
+    .meta { width: min(1120px, 100%); font-size: 13px; color: rgba(245,242,234,0.72); display: flex; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CIF SLIDES — REUSABLE MODULE MINIMAL SANDBOX</h1>
+    <div class="controls">
+      <button id="btn385" class="active">CIF385ScaleEngine (1→385)</button>
+      <button id="btnSteam">CIFSteamCausality (Cutaway)</button>
+      <button id="btnStar">CIFOpticalStarBridge (Star + Leaf)</button>
+      <button id="btnPlay">Pause</button>
+      <input id="scrub" type="range" min="0" max="8.0" step="0.02" value="6.30" />
+      <span id="timeOut" style="font-family:monospace;min-width:52px;">6.30s</span>
+    </div>
+  </header>
+
+  <div class="stage-wrap">
+    <canvas id="demoCanvas" width="1600" height="900"></canvas>
+  </div>
+
+  <div class="meta">
+    <span>Zero external CDN dependencies · Exact 1600×900 CIF Stage coordinate space</span>
+    <span id="statusText">Active module: CIF385ScaleEngine</span>
+  </div>
+
+  <script src="../../../runtime/addons/cif-three-explode.min.js"></script>
+  <script src="cif-optical-star-bridge.js"></script>
+  <script src="cif-385-scale-engine.js"></script>
+  <script src="cif-steam-causality.js"></script>
+  <script>
+    (function () {
+      var canvas = document.getElementById('demoCanvas');
+      var ctx = canvas.getContext('2d');
+      var mode = '385', playing = true, tSec = 0, lastTs = performance.now();
+
+      var adrianImg = new Image(); adrianImg.src = '../assets/ch05/adrian-maersk-1975.jpg';
+      var isoSprite = new Image(); isoSprite.src = '../assets/ultra/ultra-b17-container-iso.png';
+      var b17Assets = {
+        heroSide:     Object.assign(new Image(), { src: '../assets/beat17/tex_hero_side.jpg' }),
+        heroDoors:    Object.assign(new Image(), { src: '../assets/beat17/tex_hero_doors.jpg' }),
+        fleetSteel:   Object.assign(new Image(), { src: '../assets/beat17/tex_fleet_steel.jpg' }),
+        fleetDoors:   Object.assign(new Image(), { src: '../assets/beat17/tex_fleet_doors.jpg' }),
+        contNormal:   Object.assign(new Image(), { src: '../assets/beat17/tex_container_normal.jpg' }),
+        contRough:    Object.assign(new Image(), { src: '../assets/beat17/tex_container_rough.jpg' }),
+        holdBulkhead: Object.assign(new Image(), { src: '../assets/beat17/tex_hold_bulkhead.jpg' }),
+        holdFloor:    Object.assign(new Image(), { src: '../assets/beat17/tex_hold_floor.jpg' }),
+        wetDeck:      Object.assign(new Image(), { src: '../assets/beat17/tex_wet_deck.jpg' }),
+        northSea:     Object.assign(new Image(), { src: '../assets/beat17/tex_north_sea_tile.jpg' }),
+        plateMacro:   Object.assign(new Image(), { src: '../assets/beat17/plate_macro_hero.jpg' }),
+        plateHold:    Object.assign(new Image(), { src: '../assets/beat17/plate_hold_cutaway.jpg' })
+      };
+      var cutawayImg = new Image(); cutawayImg.src = '../assets/ch02/s05-steam-cutaway-vacant.jpg';
+      var steamParts = {
+        piston: Object.assign(new Image(), { src: '../assets/ultra/ultra-b05-piston.png' }),
+        conrod: Object.assign(new Image(), { src: '../assets/ultra/ultra-b05-conrod.png' }),
+        crank: Object.assign(new Image(), { src: '../assets/ultra/ultra-b05-crank.png' }),
+        propeller: Object.assign(new Image(), { src: '../assets/ultra/ultra-b05-propeller.png' })
+      };
+      var eng1883Img = new Image(); eng1883Img.src = '../assets/ch02/s05-1883-copperplate-engraving.jpg';
+      var sampleLeaf = null;
+      eng1883Img.onload = function () {
+        if (window.CIFStarBridge) sampleLeaf = window.CIFStarBridge.buildChronicleLeaf(eng1883Img, '1883', 'NORTH SEA · AGE OF SAIL', false);
+      };
+
+      var scrub = document.getElementById('scrub');
+      var timeOut = document.getElementById('timeOut');
+      var statusText = document.getElementById('statusText');
+
+      function setMode(next, label) {
+        mode = next; tSec = 0;
+        document.querySelectorAll('.controls button').forEach(function (b) { b.classList.remove('active'); });
+        if (next === '385') document.getElementById('btn385').classList.add('active');
+        if (next === 'steam') document.getElementById('btnSteam').classList.add('active');
+        if (next === 'star') document.getElementById('btnStar').classList.add('active');
+        statusText.textContent = 'Active module: ' + label;
+      }
+
+      document.getElementById('btn385').onclick = function () { setMode('385', 'CIF385ScaleEngine'); };
+      document.getElementById('btnSteam').onclick = function () { setMode('steam', 'CIFSteamCausality'); };
+      document.getElementById('btnStar').onclick = function () { setMode('star', 'CIFOpticalStarBridge'); };
+      document.getElementById('btnPlay').onclick = function (e) {
+        playing = !playing;
+        e.target.textContent = playing ? 'Pause' : 'Play';
+      };
+      scrub.oninput = function () {
+        playing = false; document.getElementById('btnPlay').textContent = 'Play';
+        tSec = parseFloat(scrub.value);
+      };
+
+      function frame(now) {
+        var dt = Math.min(0.05, (now - lastTs) / 1000);
+        lastTs = now;
+        if (playing) {
+          tSec = (tSec + dt) % 8.0;
+          scrub.value = tSec.toFixed(2);
+        }
+        timeOut.textContent = tSec.toFixed(2) + 's';
+        ctx.clearRect(0, 0, 1600, 900);
+        ctx.fillStyle = '#07111C';
+        ctx.fillRect(0, 0, 1600, 900);
+
+        if (mode === '385') {
+          window.CIF385ScaleEngine.render(ctx, tSec, adrianImg, 1.0, isoSprite, { studyMode: 'C', assets: b17Assets });
+        } else if (mode === 'steam') {
+          window.CIFSteamCausality.render(ctx, cutawayImg, tSec, 1.0, true, steamParts);
+        } else {
+          if (sampleLeaf) ctx.drawImage(sampleLeaf, 360, 80, 880, 495);
+          if (window.CIFStarBridge) {
+            window.CIFStarBridge.drawArchivalTearOffRail(ctx, 0);
+            window.CIFStarBridge.drawCanonicalStar(ctx, 200, 460, 115, 0, '#F5F2EA');
+          }
+          ctx.fillStyle = '#E8CF9C';
+          ctx.font = '600 18px "JetBrains Mono", monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText('rInner/rOuter = 0.358625', 200, 620);
+        }
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "anchor_monument": {
+    "cx": 627.24,
+    "cy": 503.61,
+    "R": 176.24,
+    "uv": [
+      0.32669,
+      0.46631
+    ]
+  },
+  "iou_1886_vs_1904": 0.6963,
+  "iou_1904_vs_monument": 0.6485,
+  "iou_1886_vs_monument": 0.6333,
+  "beat22_horizon_row_px": 468,
+  "beat22_horizon_pct": 43.33
+}
