@@ -586,7 +586,9 @@
   function getTarget3DSize() {
     var sc = (global.CIFHiDPI && typeof global.CIFHiDPI.getRenderScale === 'function')
       ? global.CIFHiDPI.getRenderScale()
-      : 1.2;
+      : 1.0;
+    // Cap 3D MSAA renderbuffer cleanly at Full HD 1920x1080 (1.2x) — razor-sharp & ~44% less VRAM than 1440p MSAA!
+    sc = Math.max(1.0, Math.min(1.2, sc));
     return { w: Math.round(STAGE_W * sc), h: Math.round(STAGE_H * sc) };
   }
 
@@ -596,6 +598,9 @@
   var state = {
     inited: false,
     failed: false,
+    contextLost: false,
+    lostCount: 0,
+    lastMode: 'idle',
     studyMode: 'C', // Winner: Study C (Hybrid Cinematic Production + Camera-Projected 3D Vessel!)
     lastActiveCount: 1,
     lastStageLabel: 'One standardised unit',
@@ -661,8 +666,18 @@
 
       var renderer = new THREE.WebGLRenderer({
         canvas: canvas, antialias: true, alpha: false,
-        powerPreference: 'high-performance', preserveDrawingBuffer: false
+        powerPreference: 'default', preserveDrawingBuffer: false
       });
+      state._onContextLost = function (ev) {
+        if (ev && typeof ev.preventDefault === 'function') ev.preventDefault();
+        state.contextLost = true;
+        state.lostCount = (state.lostCount || 0) + 1;
+      };
+      state._onContextRestored = function () {
+        state.contextLost = false;
+      };
+      canvas.addEventListener('webglcontextlost', state._onContextLost, false);
+      canvas.addEventListener('webglcontextrestored', state._onContextRestored, false);
       renderer.setSize(targetSz.w, targetSz.h, false);
       renderer.setPixelRatio(1);
       renderer.shadowMap.enabled = true;
@@ -970,7 +985,13 @@
       state.colSeaMoody = new THREE.Color(0x465E68);
       state.colSea  = new THREE.Color(0x7A8E95);
       state.colWork = new THREE.Color();
+      state.vecFwd = new THREE.Vector3();
+      state.vecRight = new THREE.Vector3();
+      state.vecUp = new THREE.Vector3();
+      state.vecWorldUp = new THREE.Vector3(0, 1, 0);
+      state.vecCamUp = new THREE.Vector3();
       state.lastAppliedStudy = null;
+      state.contextLost = false;
       return true;
     } catch (err) {
       console.error('CIF385ScaleEngine v7 WebGL2 init error:', err);
@@ -1115,14 +1136,12 @@
     ctx.save();
     ctx.globalAlpha = clamp01(alpha);
 
-    if (!ensureScene(adrianImg, assets)) {
-      ctx.fillStyle = '#0B141D';
-      ctx.fillRect(0, 0, STAGE_W, STAGE_H);
-      if (imgReady(adrianImg)) drawCoverImg(ctx, adrianImg, 1.0, 800, 450, 1.0);
-      drawMonumentalTypography(ctx, tSec, activeCount, 1.0);
+    if (state.contextLost || !ensureScene(adrianImg, assets)) {
+      renderCompatibility2D(ctx, tSec, clk, adrianImg, { activeCount: activeCount, alpha: 1.0 });
       ctx.restore();
       return;
     }
+    state.lastMode = '3d';
 
     // Dynamically keep 3D backing store crisp on viewport / DPR changes without recreating WebGL context
     var wantSz = getTarget3DSize();
@@ -1184,11 +1203,11 @@
       state.lastCameraState = cs;
       state.camera.fov = cs.fov;
       state.camera.position.set(cs.pos[0], cs.pos[1], cs.pos[2]);
-      var fwd = new THREE.Vector3(cs.tgt[0] - cs.pos[0], cs.tgt[1] - cs.pos[1], cs.tgt[2] - cs.pos[2]).normalize();
-      var right = new THREE.Vector3().crossVectors(fwd, new THREE.Vector3(0, 1, 0)).normalize();
-      var upOrtho = new THREE.Vector3().crossVectors(right, fwd).normalize();
+      var fwd = state.vecFwd.set(cs.tgt[0] - cs.pos[0], cs.tgt[1] - cs.pos[1], cs.tgt[2] - cs.pos[2]).normalize();
+      var right = state.vecRight.crossVectors(fwd, state.vecWorldUp).normalize();
+      var upOrtho = state.vecUp.crossVectors(right, fwd).normalize();
       var rr = (cs.roll * Math.PI) / 180.0;
-      state.camera.up.copy(upOrtho.clone().multiplyScalar(Math.cos(rr)).addScaledVector(right, -Math.sin(rr)));
+      state.camera.up.copy(state.vecCamUp.copy(upOrtho).multiplyScalar(Math.cos(rr)).addScaledVector(right, -Math.sin(rr)));
       state.camera.lookAt(cs.tgt[0], cs.tgt[1], cs.tgt[2]);
       state.camera.updateProjectionMatrix();
 
@@ -1283,9 +1302,122 @@
     ctx.restore();
   }
 
-  // Upfront GPU scene + shader prewarming (eliminates 299ms Beat 17 initialization stall!)
+  // LEVEL 3 COMPATIBILITY FALLBACK (zero WebGL — crisp photographic vessel reveal + monumental 385 scale progression!)
+  function renderCompatibility2D(ctx, tSec, clk, adrianImg, opts) {
+    var o = opts || {};
+    var activeCount = typeof o.activeCount === 'number' ? o.activeCount : 1;
+    if (typeof o.activeCount !== 'number') {
+      activeCount = 1;
+      for (var ic = 1; ic < CARGO_SLOTS.length; ic++) {
+        if (tSec >= CARGO_SLOTS[ic].revealStart + CARGO_SLOTS[ic].revealDur * 0.25) activeCount++;
+      }
+    }
+    state.lastActiveCount = activeCount;
+    state.lastMode = 'compat-2d';
+    ctx.save();
+    if (typeof o.alpha === 'number') ctx.globalAlpha *= clamp01(o.alpha);
+    ctx.fillStyle = '#0B141D';
+    ctx.fillRect(0, 0, STAGE_W, STAGE_H);
+    var pull = easeInOutCubic(seg(tSec, 0.0, 5.8));
+    var zoom = lerp(1.52, 1.0, pull) + Math.sin((clk || 0) * 0.24) * 0.003;
+    var cx = lerp(980, 800, pull);
+    var cy = lerp(520, 450, pull);
+    if (imgReady(adrianImg)) {
+      drawCoverImg(ctx, adrianImg, zoom, cx, cy, 1.0);
+    }
+    var vig = ctx.createLinearGradient(0, 0, 0, STAGE_H);
+    vig.addColorStop(0.0, 'rgba(8, 18, 28, 0.28)');
+    vig.addColorStop(0.6, 'rgba(8, 18, 28, 0.04)');
+    vig.addColorStop(1.0, 'rgba(6, 14, 22, 0.56)');
+    ctx.fillStyle = vig;
+    ctx.fillRect(0, 0, STAGE_W, STAGE_H);
+    drawMonumentalTypography(ctx, tSec, activeCount, 1.0);
+    ctx.restore();
+  }
+
+  function dispose385() {
+    try {
+      if (state.canvas && state.canvas.removeEventListener) {
+        if (state._onContextLost) state.canvas.removeEventListener('webglcontextlost', state._onContextLost, false);
+        if (state._onContextRestored) state.canvas.removeEventListener('webglcontextrestored', state._onContextRestored, false);
+      }
+      if (state.scene) {
+        if (state.scene.environment && typeof state.scene.environment.dispose === 'function') {
+          try { state.scene.environment.dispose(); } catch (_) {}
+        }
+        state.scene.traverse(function (obj) {
+          if (obj.geometry && typeof obj.geometry.dispose === 'function') {
+            try { obj.geometry.dispose(); } catch (_) {}
+          }
+          if (obj.material) {
+            var mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+            for (var mi = 0; mi < mats.length; mi++) {
+              var m = mats[mi];
+              if (!m) continue;
+              ['map', 'normalMap', 'roughnessMap', 'metalnessMap', 'aoMap', 'alphaMap', 'envMap'].forEach(function (k) {
+                if (m[k] && typeof m[k].dispose === 'function') { try { m[k].dispose(); } catch (_) {} }
+              });
+              if (m.uniforms) {
+                Object.keys(m.uniforms).forEach(function (uk) {
+                  var uv = m.uniforms[uk] && m.uniforms[uk].value;
+                  if (uv && typeof uv.dispose === 'function') { try { uv.dispose(); } catch (_) {} }
+                });
+              }
+              if (typeof m.dispose === 'function') { try { m.dispose(); } catch (_) {} }
+            }
+          }
+        });
+      }
+      if (state.renderer) {
+        try {
+          if (typeof state.renderer.renderLists === 'object' && state.renderer.renderLists && typeof state.renderer.renderLists.dispose === 'function') {
+            state.renderer.renderLists.dispose();
+          }
+          var glCtx = typeof state.renderer.getContext === 'function' ? state.renderer.getContext() : null;
+          state.renderer.dispose();
+          if (glCtx) {
+            var loseExt = glCtx.getExtension('WEBGL_lose_context');
+            if (loseExt) loseExt.loseContext();
+          }
+        } catch (_) {}
+      }
+      if (state.canvas) {
+        state.canvas.width = 1;
+        state.canvas.height = 1;
+      }
+      if (sweepCan) {
+        sweepCan.width = 1;
+        sweepCan.height = 1;
+        sweepCan = null;
+        sweepCtx = null;
+      }
+    } catch (_) {}
+    state.inited = false;
+    state.warmed3D = false;
+    state.renderer = null;
+    state.scene = null;
+    state.camera = null;
+    state.canvas = null;
+    state.instMesh = null;
+    state.heroMesh = null;
+    state.vesselMats = null;
+    state.hullMats = null;
+    state.superMats = null;
+    state.lastAppliedStudy = null;
+    state.lastShadowCount = -99;
+    state.lastMode = 'disposed';
+  }
+
+  function reset385() {
+    dispose385();
+    state.failed = false;
+    state.contextLost = false;
+  }
+
+  // Lazy GPU scene + shader prewarming (called ONLY inside Scene 05, NEVER at page boot!)
   function warmup385(adrianImg, optsAssets) {
-    if (state.warmed3D) return true;
+    if (state.warmed3D && !state.contextLost) return true;
+    if (state.contextLost) reset385();
     var assets = resolveAssets(optsAssets);
     if (!ensureScene(adrianImg, assets)) return false;
     try {
@@ -1296,7 +1428,6 @@
       }
       if (state.instMesh.instanceColor) state.instMesh.instanceColor.needsUpdate = true;
       state.lastAppliedStudy = 'C';
-      // Pre-render BOTH t=0.05s (LOD0 hero container) AND t=2.40s (cutaway + instanced boxes + hold lights) so ZERO mid-beat GPU shader stall occurs!
       [0.05, 2.40].forEach(function (tw) {
         var csw = evalCamera(tw);
         state.camera.fov = csw.fov;
@@ -1314,9 +1445,24 @@
   }
 
   global.CIF385ScaleEngine = {
-    version: '8.0-immediate-hidpi-3d',
+    version: '8.1-hardened-disposable-3d',
     render: render385Master,
+    renderCompatibility2D: renderCompatibility2D,
     warmup: warmup385,
+    dispose: dispose385,
+    reset: reset385,
+    getStatus: function () {
+      return {
+        initialized: Boolean(state.inited && state.renderer),
+        warmed: Boolean(state.warmed3D),
+        failed: Boolean(state.failed),
+        contextLost: Boolean(state.contextLost),
+        lostCount: Number(state.lostCount || 0),
+        lastMode: state.lastMode || 'idle',
+        width: state.canvas ? state.canvas.width : 0,
+        height: state.canvas ? state.canvas.height : 0
+      };
+    },
     verifyGeometry: verifyGeometry,
     setStudyMode: function (m) {
       if (m === 'A' || m === 'B' || m === 'C') state.studyMode = m;

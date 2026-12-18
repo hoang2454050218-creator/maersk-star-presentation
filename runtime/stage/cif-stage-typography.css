@@ -1,0 +1,178 @@
+/* ============================================================================
+   CIF SLIDES REUSABLE STAGE VISUAL COMMUNICATION SYSTEM (v1.0)
+   Pattern: CIF-PAT-SVC-01 — Stage-Optimized Typography & Optical Integration
+   Design Principle: DESIGN FOR THE AUDIENCE, NOT THE MONITOR.
+
+   Scale Calibration:
+   - CIF Slides logical stage = 1600 x 900 (scales 1.20x at 1920 x 1080 Full HD)
+   - Every stage token maps directly to verified back-row classroom & auditorium
+     projection targets at 1920 x 1080:
+       Hero Headline        : 68–100px stage ->  82–120px @ 1080p
+       Key Statement        : 48–68px  stage ->  58–82px  @ 1080p
+       Supporting Statement : 34–44px  stage ->  41–53px  @ 1080p
+       Essential Label      : 27–34px  stage ->  32–41px  @ 1080p
+       Hero Metric / Number : 100–184px stage -> 120–220px @ 1080p
+   - Domain-agnostic: zero project-specific colors, copy, or brand hardcoding.
+   ============================================================================ */
+
+:root {
+  /* Core Stage Typography Scale (in 1600x900 stage pixels; x1.20 at 1920x1080) */
+  --cif-stage-hero: 80px;           /* 96px @ 1080p (range: 68px–100px stage) */
+  --cif-stage-statement: 60px;      /* 72px @ 1080p (range: 48px–68px stage)  */
+  --cif-stage-support: 38px;        /* 46px @ 1080p (range: 34px–44px stage)  */
+  --cif-stage-label: 30px;          /* 36px @ 1080p (range: 27px–34px stage)  */
+  --cif-stage-metric: 140px;        /* 168px @ 1080p (range: 100px–184px)     */
+  --cif-stage-disclosure: 14px;     /* Non-content attribution metadata only  */
+
+  /* Line-Height & Vietnamese Diacritic Safety (VI-TYP-002 compliant) */
+  --cif-stage-lh-hero: 1.06;
+  --cif-stage-lh-hero-vi: 1.18;
+  --cif-stage-lh-statement: 1.12;
+  --cif-stage-lh-support: 1.24;
+  --cif-stage-lh-label: 1.20;
+
+  /* Safe Margins (guarantees zero presenter-dock collision & zero edge bleed) */
+  --cif-stage-margin-x: 78px;
+  --cif-stage-margin-top: 52px;
+  --cif-stage-dock-clearance: 92px;
+
+  /* Projection-Calibrated Optical Ink & Contrast Tokens */
+  --cif-stage-ink-on-dark: #FCF9F2;
+  --cif-stage-ink-on-dark-accent: #9CE4FF;
+  --cif-stage-ink-on-dark-warm: #F6DFAC;
+  --cif-stage-ink-on-light: #071928;
+  --cif-stage-ink-on-light-sub: #0E344E;
+  --cif-stage-ink-on-light-accent: #0B5A82;
+
+  /* Subtle Natural Optical Separation (NO thick strokes, NO neon glow, NO boxed cards) */
+  --cif-stage-shadow-hero: 0 10px 36px rgba(3, 10, 18, 0.92), 0 2px 10px rgba(3, 10, 18, 0.88);
+  --cif-stage-shadow-text: 0 4px 20px rgba(3, 10, 18, 0.94);
+  --cif-stage-shadow-light: 0 1px 0 rgba(255, 255, 255, 0.56);
+}
+
+/* 1. Semantic Typography Roles */
+.cif-stage-hero {
+  margin: 0;
+  font-family: var(--cif-font-display, "Source Serif 4", Georgia, serif);
+  font-size: var(--cif-stage-hero);
+  font-weight: 500;
+  line-height: var(--cif-stage-lh-hero);
+  letter-spacing: -0.024em;
+  overflow: visible;
+}
+
+.cif-stage-hero[lang^="vi"],
+:lang(vi) .cif-stage-hero {
+  line-height: var(--cif-stage-lh-hero-vi);
+}
+
+.cif-stage-statement {
+  margin: 0;
+  font-family: var(--cif-font-display, "Source Serif 4", Georgia, serif);
+  font-size: var(--cif-stage-statement);
+  font-weight: 500;
+  line-height: var(--cif-stage-lh-statement);
+  letter-spacing: -0.02em;
+  overflow: visible;
+}
+
+.cif-stage-support {
+  margin: 12px 0 0;
+  font-family: var(--cif-font-body, "IBM Plex Sans", system-ui, sans-serif);
+  font-size: var(--cif-stage-support);
+  font-weight: 500;
+  line-height: var(--cif-stage-lh-support);
+  letter-spacing: -0.005em;
+}
+
+.cif-stage-label {
+  margin: 0 0 8px;
+  font-family: var(--cif-font-body, "IBM Plex Sans", system-ui, sans-serif);
+  font-size: var(--cif-stage-label);
+  font-weight: 600;
+  line-height: var(--cif-stage-lh-label);
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+.cif-stage-metric {
+  margin: 0;
+  font-family: var(--cif-font-display, "Source Serif 4", Georgia, serif);
+  font-size: var(--cif-stage-metric);
+  font-weight: 400;
+  line-height: 0.90;
+  letter-spacing: -0.032em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 2. Background-Matched Optical Ink Polarity */
+.cif-stage-on-dark {
+  color: var(--cif-stage-ink-on-dark);
+}
+.cif-stage-on-dark .cif-stage-hero,
+.cif-stage-on-dark .cif-stage-statement,
+.cif-stage-on-dark .cif-stage-metric {
+  color: var(--cif-stage-ink-on-dark);
+  text-shadow: var(--cif-stage-shadow-hero);
+}
+.cif-stage-on-dark .cif-stage-support,
+.cif-stage-on-dark .cif-stage-label {
+  text-shadow: var(--cif-stage-shadow-text);
+}
+.cif-stage-on-dark .cif-stage-label {
+  color: var(--cif-stage-ink-on-dark-warm);
+}
+
+.cif-stage-on-light {
+  color: var(--cif-stage-ink-on-light);
+}
+.cif-stage-on-light .cif-stage-hero,
+.cif-stage-on-light .cif-stage-statement {
+  color: var(--cif-stage-ink-on-light);
+  text-shadow: var(--cif-stage-shadow-light);
+}
+.cif-stage-on-light .cif-stage-support {
+  color: var(--cif-stage-ink-on-light-sub);
+  text-shadow: var(--cif-stage-shadow-light);
+}
+.cif-stage-on-light .cif-stage-label {
+  color: var(--cif-stage-ink-on-light-accent);
+  text-shadow: var(--cif-stage-shadow-light);
+}
+
+/* 3. Single-Line Breathing Milestone Strip (Replaces Dense Multi-Row Website Cards) */
+.cif-stage-milestone-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 28px;
+  padding-top: 18px;
+  border-top: 1.5px solid rgba(238, 214, 162, 0.48);
+}
+
+.cif-stage-milestone-item {
+  margin: 0;
+  font-family: var(--cif-font-body, "IBM Plex Sans", system-ui, sans-serif);
+  font-size: 31px; /* ~37px @ 1080p */
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--cif-stage-ink-on-dark);
+  text-shadow: var(--cif-stage-shadow-text);
+}
+
+.cif-stage-milestone-key {
+  color: var(--cif-stage-ink-on-dark-warm);
+  font-weight: 700;
+  margin-right: 10px;
+}
+
+/* 4. Dock-Safe Stage Container */
+.cif-stage-safe-zone {
+  position: absolute;
+  left: var(--cif-stage-margin-x);
+  right: var(--cif-stage-margin-x);
+  top: var(--cif-stage-margin-top);
+  bottom: var(--cif-stage-dock-clearance);
+  pointer-events: none;
+}

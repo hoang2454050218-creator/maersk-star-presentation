@@ -15,8 +15,8 @@
     var vw = (typeof global !== 'undefined' && global.innerWidth) ? global.innerWidth * dpr : 1920;
     var vh = (typeof global !== 'undefined' && global.innerHeight) ? global.innerHeight * dpr : 1080;
     var sc = Math.max(vw / 1600, vh / 900);
-    // Guarantee at least native 1080p (1.2x) up to crisp 2560x1440 (1.6x) — eliminates 1600->1920 upscale softness!
-    return Math.max(1.2, Math.min(1.6, sc));
+    // Crisp Full-HD+ cap (1.0x..1.25x -> up to 2000x1125): cuts VRAM ~39% vs 2560x1440 with zero 1080p softness!
+    return Math.max(1.0, Math.min(1.25, sc));
   }
 
   function syncCanvasBacking(canvas, ctx2d) {
@@ -635,14 +635,31 @@
 
   function CIFMultiplaneGL(canvas) {
     this.canvas = canvas;
+    this.disposed = false;
+    this.contextLost = false;
+    this._textures = [];
+    this._programs = [];
     syncCanvasBacking(canvas, null);
     // antialias:false saves 4x MSAA fullscreen resolve bandwidth on Intel UHD D3D11 (all shaders draw linear-filtered textures!)
-    this.gl = canvas.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' })
-           || canvas.getContext('webgl',  { alpha: false, antialias: false, depth: false, stencil: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
+    this.gl = canvas.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, preserveDrawingBuffer: true, powerPreference: 'default' })
+           || canvas.getContext('webgl',  { alpha: false, antialias: false, depth: false, stencil: false, preserveDrawingBuffer: true, powerPreference: 'default' });
     var gl = this.gl;
+    var self = this;
+    this._onContextLost = function (e) {
+      if (e && typeof e.preventDefault === 'function') e.preventDefault();
+      self.contextLost = true;
+    };
+    this._onContextRestored = function () {
+      self.contextLost = false;
+    };
+    if (canvas && canvas.addEventListener) {
+      canvas.addEventListener('webglcontextlost', this._onContextLost, false);
+      canvas.addEventListener('webglcontextrestored', this._onContextRestored, false);
+    }
     this.isWebGL2 = (typeof WebGL2RenderingContext !== 'undefined' && gl instanceof WebGL2RenderingContext);
     this.anisoExt = gl ? (gl.getExtension('EXT_texture_filter_anisotropic') || gl.getExtension('WEBKIT_EXT_texture_filter_anisotropic')) : null;
     this.maxAniso = this.anisoExt ? Math.min(8, gl.getParameter(this.anisoExt.MAX_TEXTURE_MAX_ANISOTROPY_EXT) || 4) : 1;
+    if (!gl) { this.contextLost = true; return; }
     this.progScene = this._makeProg(VS_QUAD, FS_SCENE);
     this.progPaper = this._makeProg(VS_QUAD, FS_PAPER);
     this.progBloom = this._makeProg(VS_QUAD, FS_BLOOM);
@@ -660,6 +677,10 @@
     this.dummy = this.createTexture(null);
   }
 
+  CIFMultiplaneGL.prototype.isContextLost = function () {
+    return Boolean(this.disposed || this.contextLost || !this.gl || (typeof this.gl.isContextLost === 'function' && this.gl.isContextLost()));
+  };
+
   CIFMultiplaneGL.prototype._compile = function (type, src) {
     var gl = this.gl, sh = gl.createShader(type);
     gl.shaderSource(sh, src); gl.compileShader(sh);
@@ -668,10 +689,14 @@
   };
   CIFMultiplaneGL.prototype._makeProg = function (vs, fs) {
     var gl = this.gl, pr = gl.createProgram();
-    gl.attachShader(pr, this._compile(gl.VERTEX_SHADER, vs));
-    gl.attachShader(pr, this._compile(gl.FRAGMENT_SHADER, fs));
+    var shV = this._compile(gl.VERTEX_SHADER, vs);
+    var shF = this._compile(gl.FRAGMENT_SHADER, fs);
+    gl.attachShader(pr, shV);
+    gl.attachShader(pr, shF);
     gl.linkProgram(pr);
     if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) console.error('CIFMultiplaneGL link:', gl.getProgramInfoLog(pr));
+    try { gl.deleteShader(shV); gl.deleteShader(shF); } catch (_) {}
+    if (this._programs) this._programs.push(pr);
     return pr;
   };
   CIFMultiplaneGL.prototype._bindQuad = function (pr) {
@@ -683,6 +708,7 @@
     gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
   };
   CIFMultiplaneGL.prototype.createTexture = function (src) {
+    if (this.isContextLost()) return null;
     var gl = this.gl, t = gl.createTexture();
     gl.bindTexture(gl.TEXTURE_2D, t);
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
@@ -704,9 +730,11 @@
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([0, 0, 0, 0]));
     }
+    if (t && this._textures) this._textures.push(t);
     return t;
   };
   CIFMultiplaneGL.prototype.clear = function (r, g, b) {
+    if (this.isContextLost()) return;
     syncCanvasBacking(this.canvas, null);
     var gl = this.gl;
     gl.viewport(0, 0, this.canvas.width, this.canvas.height);
@@ -891,11 +919,42 @@
     gl.drawArrays(gl.TRIANGLES, 0, 6);
     gl.disable(gl.BLEND);
   };
+  CIFMultiplaneGL.prototype.releaseTextures = function () {
+    if (!this.gl || this.contextLost) { this._textures = []; return; }
+    var gl = this.gl;
+    var keepDummy = this.dummy;
+    for (var i = 0; i < (this._textures || []).length; i++) {
+      var tx = this._textures[i];
+      if (tx && tx !== keepDummy) {
+        try { gl.deleteTexture(tx); } catch (_) {}
+      }
+    }
+    this._textures = keepDummy ? [keepDummy] : [];
+  };
   CIFMultiplaneGL.prototype.dispose = function () {
+    if (this.disposed) return;
+    this.disposed = true;
     try {
-      var ext = this.gl && this.gl.getExtension('WEBGL_lose_context');
-      if (ext) ext.loseContext();
+      if (this.canvas && this.canvas.removeEventListener) {
+        if (this._onContextLost) this.canvas.removeEventListener('webglcontextlost', this._onContextLost, false);
+        if (this._onContextRestored) this.canvas.removeEventListener('webglcontextrestored', this._onContextRestored, false);
+      }
+      if (this.gl) {
+        var gl = this.gl;
+        for (var i = 0; i < (this._textures || []).length; i++) { try { gl.deleteTexture(this._textures[i]); } catch (_) {} }
+        for (var j = 0; j < (this._programs || []).length; j++) { try { gl.deleteProgram(this._programs[j]); } catch (_) {} }
+        if (this.quad) { try { gl.deleteBuffer(this.quad); } catch (_) {} }
+        var ext = gl.getExtension('WEBGL_lose_context');
+        if (ext) ext.loseContext();
+      }
+      if (this.canvas) {
+        this.canvas.width = 1;
+        this.canvas.height = 1;
+      }
     } catch (_) {}
+    this._textures = [];
+    this._programs = [];
+    this.gl = null;
   };
 
   CIFMultiplaneGL.syncCanvas2D = syncCanvasBacking;

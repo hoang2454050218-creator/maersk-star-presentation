@@ -120,6 +120,7 @@
         droppedCommands: 0,
         duplicateCommands: 0
       },
+      failsafe: m.failsafe || null,
       blackout: Boolean(m.blackout != null ? m.blackout : st.blackout),
       audioMuted: Boolean(m.audioMuted != null ? m.audioMuted : (st.audioStatus && st.audioStatus.muted))
     };

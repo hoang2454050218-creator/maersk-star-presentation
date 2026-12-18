@@ -506,6 +506,11 @@
       els['cue-primary'].textContent = sc.primary;
 
       var rightChips = [];
+      if (app.envelope && app.envelope.failsafe && Number(app.envelope.failsafe.level) >= 2) {
+        var fs = app.envelope.failsafe;
+        var fsLbl = fs.level === 4 ? 'FAILSAFE L4 · HERO STILL' : (fs.level === 3 ? 'FAILSAFE L3 · 2D SAFE' : 'FAILSAFE L2 · RECOVERED');
+        rightChips.push('<span class="pc-flag-pill" style="background:rgba(245,158,11,0.22);border-color:rgba(245,158,11,0.65);color:#fde68a;" title="' + esc(fs.reason || '') + '">🛡 ' + fsLbl + '</span>');
+      }
       if (ci.blackout) rightChips.push('<span class="pc-flag-pill">■ BLACKOUT</span>');
       if (ci.audioMuted) rightChips.push('<span class="pc-flag-pill">🔇 MUTED</span>');
       if (tele.pacingMode === 'ESTIMATED_PACING') {

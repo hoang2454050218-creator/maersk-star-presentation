@@ -127,10 +127,9 @@
     lastEvent: 1,
     lastStageLabel: 'Historical break-bulk cargo',
     warmed: false,
-    bmPending: false,
+    decodeStarted: false,
     bm: {},
     shadowSprite: null,
-    warmCanvas: null,
     grads: null
   };
 
@@ -237,69 +236,60 @@
     return out;
   }
 
-  // GPU-resident ImageBitmap promotion + single offscreen composite prime (eliminates mid-playback decode/upload spikes!)
+  // Lightweight browser-managed decode warmup (ZERO unmanaged ImageBitmap hoarding, ZERO permanent 1600x900 warmCanvas!)
   function ensureWarmed(assets, adrianImg, adrianFg) {
     if (typeof document === 'undefined') return;
     ensureShadowSprite();
-    if (!state.warmCanvas) {
-      state.warmCanvas = document.createElement('canvas');
-      state.warmCanvas.width = STAGE_W;
-      state.warmCanvas.height = STAGE_H;
+    if (state.decodeStarted) {
+      state.warmed = true;
+      return;
     }
-    var wctx = state.warmCanvas.getContext('2d');
+    state.decodeStarted = true;
     var rawDom = resolveRawDomAssets();
     var keys = Object.keys(rawDom);
-    var allReady = true;
-
     for (var i = 0; i < keys.length; i++) {
-      var k = keys[i];
-      var im = rawDom[k];
-      if (!im) continue;
-      if (isDrawable(im)) {
-        if (!im.__cifB16V5Warmed && wctx) {
-          var d = dimOf(im);
-          try { wctx.drawImage(im, 0, 0, Math.min(STAGE_W, d.w), Math.min(STAGE_H, d.h)); } catch (e) {}
-          im.__cifB16V5Warmed = true;
-        }
-      } else {
-        allReady = false;
+      var im = rawDom[keys[i]];
+      if (im && typeof im.decode === 'function' && im.complete && im.naturalWidth > 0) {
+        im.decode().catch(function () {});
       }
     }
     [adrianImg, adrianFg].forEach(function (im) {
-      if (im && isDrawable(im) && !im.__cifB16V5Warmed && wctx) {
-        try { wctx.drawImage(im, 0, 0, STAGE_W, STAGE_H); } catch (e) {}
-        im.__cifB16V5Warmed = true;
+      if (im && typeof im.decode === 'function' && im.complete && im.naturalWidth > 0) {
+        im.decode().catch(function () {});
       }
     });
+    state.warmed = true;
+  }
 
-    // Promote every ready DOM <img> to GPU-resident ImageBitmap asynchronously once!
-    if (allReady && !state.bmPending && typeof createImageBitmap === 'function') {
-      state.bmPending = true;
-      keys.forEach(function (k) {
-        var im = rawDom[k];
-        if (im && isDrawable(im) && !state.bm[k]) {
-          createImageBitmap(im).then(function (bmp) {
-            state.bm[k] = bmp;
-            if (wctx) {
-              try { wctx.drawImage(bmp, 0, 0, Math.min(STAGE_W, bmp.width), Math.min(STAGE_H, bmp.height)); } catch (e) {}
-            }
-          }).catch(function () {});
-        }
-      });
-      if (adrianImg && isDrawable(adrianImg) && !state.bm.adrianImg) {
-        createImageBitmap(adrianImg).then(function (bmp) { state.bm.adrianImg = bmp; }).catch(function () {});
-      }
-      if (adrianFg && isDrawable(adrianFg) && !state.bm.adrianFg) {
-        createImageBitmap(adrianFg).then(function (bmp) { state.bm.adrianFg = bmp; }).catch(function () {});
-      }
-    }
-
-    if (allReady && !state.warmed && wctx) {
+  function disposeBeat16() {
+    Object.keys(state.bm || {}).forEach(function (k) {
       try {
-        renderStudioAssemblyV5(wctx, 0.04, 0, resolveAssets(), { noFadeOut: true });
-        renderStudioAssemblyV5(wctx, 5.70, 0, resolveAssets(), { noFadeOut: true });
-      } catch (e) {}
-      state.warmed = true;
+        if (state.bm[k] && typeof state.bm[k].close === 'function') state.bm[k].close();
+      } catch (_) {}
+    });
+    state.bm = {};
+    if (state.shadowSprite) {
+      try { state.shadowSprite.width = 1; state.shadowSprite.height = 1; } catch (_) {}
+      state.shadowSprite = null;
+    }
+    state.grads = null;
+    state.warmed = false;
+    state.decodeStarted = false;
+  }
+
+  // LEVEL 3 COMPATIBILITY FALLBACK (zero complex clip paths, crisp photographic transition if Level 1/2 fails!)
+  function renderCompatibilityFallback(ctx, tSec, clk, adrianImg, adrianFg) {
+    var assets = resolveAssets();
+    ctx.clearRect(0, 0, STAGE_W, STAGE_H);
+    ctx.fillStyle = '#0A1622';
+    ctx.fillRect(0, 0, STAGE_W, STAGE_H);
+    if (tSec < 1.8) {
+      drawCoverImg(ctx, assets.act1Quay || assets.stageClean || adrianImg, 1.0 + 0.03 * clamp01(tSec / 1.8), 800, 450, 1.0);
+    } else if (tSec < 6.4) {
+      var p = clamp01((tSec - 1.8) / 4.6);
+      drawCoverImg(ctx, assets.heroClosed || assets.stageClean || adrianImg, 1.0 + 0.04 * p, 800, 450, 1.0);
+    } else {
+      renderAct5AdrianArrival(ctx, Math.max(7.2, tSec), clk, adrianImg, adrianFg, 1.0, false);
     }
   }
 
@@ -1095,17 +1085,19 @@
   }
 
   global.CIFBeat16RevolutionEngine = {
-    version: '6.0-remaster-split',
+    version: '6.1-hardened-safe-cache',
     renderBreakBulkOnly: renderBreakBulkOnly,
     renderAssemblySolution: renderAssemblySolution,
     render: renderAssemblySolution,
     renderAssemblyOnly: renderAssemblyOnly,
+    renderCompatibilityFallback: renderCompatibilityFallback,
     warmup: function (adrianImg, adrianFg, assetsObj) {
       ensureWarmed(resolveAssets(assetsObj), adrianImg, adrianFg);
     },
+    dispose: disposeBeat16,
     getState: function () {
       return {
-        version: '6.0-remaster-split',
+        version: '6.1-hardened-safe-cache',
         event: state.lastEvent,
         stageLabel: state.lastStageLabel,
         cargoUnits: CARGO_PLAN.length,
