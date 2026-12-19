@@ -1,6 +1,6 @@
 /* ============================================================================
    PROJECT MAERSK — CANONICAL PRESENTER ASSISTANCE DATA (SINGLE SOURCE OF TRUTH)
-   Frozen Deck Baseline: 0be93bd (25 Version A Beats · 23 Version B Beats)
+   Educational Cinematic Edition (26 Beats · Ver A Classroom Compact + Ver B Workshop Extended)
    Keyed strictly by stable sceneId + cueId. Zero hand-maintained duplicates.
    ============================================================================ */
 (function (global) {
@@ -10,23 +10,24 @@
   "projectId": "proj-maersk-star-solo-definitive",
   "deckTitle": "The Story Behind the Maersk Star",
   "examDate": "Saturday, 19 December 2026",
-  "frozenCommit": "0be93bd",
+  "frozenCommit": "feature/post-exam-storytelling-upgrade",
   "timing": {
     "versionA": {
-      "beats": 25,
-      "wordCount": 383,
-      "targetSec": 220,
-      "hardMaxSec": 240
+      "shortLabel": "Classroom",
+      "label": "Ver A · Classroom Compact",
+      "beats": 26,
+      "wordCount": 466,
+      "targetSec": 240,
+      "hardMaxSec": 250
     },
     "versionB": {
-      "beats": 23,
-      "wordCount": 277,
-      "targetSec": 178,
-      "hardMaxSec": 210,
-      "skippedKeys": [
-        "scn-05-changing-with-the-world::beat-13-demand-driven-tramp",
-        "scn-05-changing-with-the-world::beat-17-385-containers"
-      ]
+      "shortLabel": "Workshop",
+      "label": "Ver B · Workshop Extended",
+      "beats": 26,
+      "wordCount": 793,
+      "targetSec": 339,
+      "hardMaxSec": 384,
+      "skippedKeys": []
     }
   },
   "pronunciationDisclosure": {
@@ -145,10 +146,11 @@
       "titleVi": "Lòng dũng cảm thay đổi",
       "sceneId": "scn-02-courage-to-change",
       "keywords": [
-        "1883 Peter Mærsk Møller",
-        "Valkyrien lost off Scotland",
-        "Steam: pistons & propeller",
-        "Age 50 steamship captain"
+        "1883 Peter Mærsk Møller (sail captain)",
+        "Valkyrien wrecked off Scotland",
+        "Lost ship & livelihood -> Chose steam",
+        "Heat -> Steam -> Pistons -> Propeller",
+        "Age 50: learned steam -> LAURA (1886)"
       ]
     },
     {
@@ -158,10 +160,10 @@
       "titleVi": "Ngôi sao hy vọng",
       "sceneId": "scn-03-star-of-hope",
       "keywords": [
-        "Undated earlier voyage",
-        "Wife Anna seriously ill",
-        "Prayed under dark sky",
-        "Single star through clouds"
+        "Earlier voyage BEFORE 1883 storm",
+        "Wife Anna seriously ill at sea",
+        "Afraid, Peter prayed under dark clouds",
+        "One star appeared -> Anna recovered -> Hope"
       ]
     },
     {
@@ -171,10 +173,10 @@
       "titleVi": "Từ ký ức đến bản sắc",
       "sceneId": "scn-04-memory-to-identity",
       "keywords": [
-        "1886 Steamship Laura funnel",
-        "1904 Peter & A.P. Møller",
-        "Steamship Company Svendborg",
-        "Personal memory → shared identity"
+        "1886 Steamship LAURA (bought in Britain)",
+        "White 7-point star honoured Anna (6 Oct 1886)",
+        "1904 Father Peter + Son A.P. Møller -> Svendborg",
+        "Personal hope -> Official company identity"
       ]
     },
     {
@@ -220,9 +222,9 @@
       "versionB": true,
       "verBIndex": 1,
       "englishScriptA": "Good morning, everyone. Look at this white seven-pointed star. What story stands behind it?",
-      "englishScriptB": "Good morning, everyone. What story stands behind this white seven-pointed star?",
+      "englishScriptB": "Good morning, everyone. Look closely at this white seven-pointed star on blue marine steel. Today we use it to explore both maritime history and how visual storytelling works.",
       "wordCountA": 14,
-      "wordCountB": 11,
+      "wordCountB": 28,
       "phrasesA": [
         {
           "id": "p1",
@@ -255,21 +257,21 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "Good morning, everyone.",
-          "enStress": "Good **morning**, everyone.",
-          "pron": "Gút MO-ning, É-vri-oăn.",
-          "vi": "Chào buổi sáng thầy cô và các bạn.",
+          "en": "Good morning, everyone. Look closely at this white seven-pointed star on blue marine steel.",
+          "enStress": "Good morning, everyone. Look closely at this white seven-pointed star on blue marine steel.",
+          "pron": "Gút MO-ning, É-vri-oăn. Lút-kẹt đít oai-t XÉ-vần POIN-tịt STA. Oắt XTO-ri xten-z bi-HAIN-địt?",
+          "vi": "Chào buổi sáng thầy cô và các bạn. Hãy nhìn vào ngôi sao trắng bảy cánh này. Câu chuyện nào đứng đằng sau nó?",
           "pauseAfterSec": 0.4,
-          "pauseLabel": "Mỉm cười nhìn cả lớp"
+          "pauseLabel": "Ngắt nhịp tự nhiên"
         },
         {
           "id": "p2",
-          "en": "What story stands behind this white seven-pointed star?",
-          "enStress": "What **story** stands **behind** this **white seven-pointed star**?",
-          "pron": "Oắt XTO-ri xten-z bi-HAIN-đ đít oai-t XÉ-vần POIN-tịt STA?",
-          "vi": "Câu chuyện nào đứng đằng sau ngôi sao trắng bảy cánh này?",
-          "pauseAfterSec": 0.8,
-          "pauseLabel": "NGHỈ 0.8s — bấm →"
+          "en": "Today we use it to explore both maritime history and how visual storytelling works.",
+          "enStress": "Today we use it to explore both maritime history and how visual storytelling works.",
+          "pron": "(Đọc tự nhiên theo nhịp Workshop)",
+          "vi": "Mở rộng bối cảnh Workshop",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "MORNING — WHITE SEVEN-POINTED STAR — STORY — BEHIND",
@@ -278,10 +280,10 @@
       "revealSec": 2.6,
       "waitSec": 1.5,
       "pauseSec": 0.8,
-      "intendedSpeakingSecA": 6.5,
-      "intendedSpeakingSecB": 5.1,
+      "intendedSpeakingSecA": 6.2,
+      "intendedSpeakingSecB": 12.4,
       "targetDurationA": 9,
-      "targetDurationB": 8,
+      "targetDurationB": 11,
       "nextAction": "Bấm [→] NGAY KHI dứt câu hỏi '...stands behind it?' để kéo máy quay lùi ra cảng container.",
       "pauseGuidance": "Ngừng 0.4s sau 'everyone.' (mỉm cười nhìn cả lớp); dừng 0.8s sau câu hỏi để tạo tò mò trước khi bấm.",
       "recovery": {
@@ -319,9 +321,9 @@
       "versionB": true,
       "verBIndex": 2,
       "englishScriptA": "Today, we see this star on Maersk ships and containers worldwide. It looks like a modern logo—yet its story began over a century ago.",
-      "englishScriptB": "We see this star on Maersk ships worldwide—yet its story began over a century ago.",
-      "wordCountA": 25,
-      "wordCountB": 16,
+      "englishScriptB": "Today we see this star on Maersk ships and containers across every major port. Most people assume it is simply a modern corporate logo—yet its real origin began in a personal struggle more than a century ago.",
+      "wordCountA": 24,
+      "wordCountB": 37,
       "phrasesA": [
         {
           "id": "p1",
@@ -354,21 +356,21 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "We see this star on Maersk ships worldwide—",
-          "enStress": "We see this star on **Maersk** ships **worldwide**—",
-          "pron": "Uy xi đít STA on MƠ-sk SÍP-x UƠL-đ-oai-đ —",
-          "vi": "Chúng ta thấy ngôi sao này trên tàu Maersk khắp thế giới —",
+          "en": "Today we see this star on Maersk ships and containers across every major port.",
+          "enStress": "Today we see this star on Maersk ships and containers across every major port.",
+          "pron": "Tờ-ĐÂY, uy xi đít STA on MƠ-sk SÍP-x èn cần-TÂY-nơ-z UƠL-đ-oai-đ. Ít lúk-x lai-kờ MO-đần LÂU-gâu — dẹt ít-x XTO-ri bi-GEN ÂU-vơ ờ XEN-chơ-ri ơ-GÂU.",
+          "vi": "Ngày nay, chúng ta thấy ngôi sao này trên các con tàu và container Maersk khắp thế giới. Trông nó như một logo hiện đại — nhưng câu chuyện của nó bắt đầu từ hơn một thế kỷ trước.",
           "pauseAfterSec": 0.4,
-          "pauseLabel": "Ngắt nhịp ngắn"
+          "pauseLabel": "Ngắt nhịp tự nhiên"
         },
         {
           "id": "p2",
-          "en": "yet its story began over a century ago.",
-          "enStress": "yet its story began over a **century** ago.",
-          "pron": "dẹt ít-x XTO-ri bi-GEN ÂU-vơ ờ XEN-chơ-ri ơ-GÂU.",
-          "vi": "nhưng câu chuyện của nó bắt đầu hơn một thế kỷ trước.",
+          "en": "Most people assume it is simply a modern corporate logo—yet its real origin began in a personal struggle more than a century ago.",
+          "enStress": "Most people assume it is simply a modern corporate logo—yet its real origin began in a personal struggle more than a century ago.",
+          "pron": "(Đọc tự nhiên theo nhịp Workshop)",
+          "vi": "Mở rộng bối cảnh Workshop",
           "pauseAfterSec": 0.6,
-          "pauseLabel": "Bấm → lịch 1883"
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "MAERSK — CONTAINERS — WORLDWIDE — LOGO — CENTURY",
@@ -377,10 +379,10 @@
       "revealSec": 5.1,
       "waitSec": 0.3,
       "pauseSec": 0.6,
-      "intendedSpeakingSecA": 11.5,
-      "intendedSpeakingSecB": 7.4,
+      "intendedSpeakingSecA": 10.7,
+      "intendedSpeakingSecB": 16.4,
       "targetDurationA": 12,
-      "targetDurationB": 8,
+      "targetDurationB": 14,
       "nextAction": "Bấm [→] sau '...a century ago.' để tờ lịch bắt đầu lật ngược thời gian về 1883.",
       "pauseGuidance": "Ngừng 0.5s sau 'modern logo—' đúng lúc tàu Emma Mærsk và tiêu đề lớn hiện trọn vẹn.",
       "recovery": {
@@ -411,58 +413,85 @@
       "chapterIndex": 2,
       "chapter": "CHAPTER 02 — THE COURAGE TO CHANGE",
       "chapterVi": "CHƯƠNG 02 — LÒNG DŨNG CẢM ĐỂ THAY ĐỔI",
-      "title": "1883 — Captain Peter Mærsk Møller",
-      "keywordCue": "1883 · Peter Mærsk Møller · Turning point",
+      "title": "1883 — Captain Peter Mærsk Møller (Age of Sail)",
+      "keywordCue": "1883 · Peter Mærsk Møller · Wind & Sail",
       "actualBeatIndex": 3,
       "versionA": true,
       "versionB": true,
       "verBIndex": 3,
-      "englishScriptA": "In 1883, in the age of sailing ships, Danish captain Peter Mærsk Møller faced a turning point.",
-      "englishScriptB": "In 1883, Danish captain Peter Mærsk Møller faced a turning point.",
-      "wordCountA": 17,
-      "wordCountB": 11,
+      "englishScriptA": "Let us go back to 1883. Danish captain Peter Mærsk Møller commanded a wooden sailing ship. His family lived on wind and sail.",
+      "englishScriptB": "Let us rewind to 1883—the final decades of commercial sail. Danish captain Peter Mærsk Møller commanded a wooden barque, and his entire family livelihood depended on wind and sailing ships.",
+      "wordCountA": 23,
+      "wordCountB": 30,
       "phrasesA": [
         {
           "id": "p1",
-          "en": "In 1883, in the age of sailing ships,",
-          "enStress": "In **1883**, in the age of **sailing ships**,",
-          "pron": "In ÂY-tin ÂY-ti THRI, in đi ây-jợp XÂY-ling SÍP-x,",
-          "vi": "Năm 1883, thời đại của những con tàu buồm,",
-          "pauseAfterSec": 0.3,
+          "en": "Let us go back to 1883.",
+          "enStress": "Let us go back to **1883**.",
+          "pron": "Lét-x gâu bék tu ÂY-tin ÂY-ti THRI.",
+          "vi": "Hãy quay ngược về năm 1883.",
+          "pauseAfterSec": 0.4,
           "pauseLabel": "Nói đúng khi tờ lịch dừng ở 1883"
         },
         {
           "id": "p2",
-          "en": "Danish captain Peter Mærsk Møller faced a turning point.",
-          "enStress": "**Danish captain** **Peter Mærsk Møller** faced a **turning point**.",
-          "pron": "ĐÂY-nis KÉP-tần PI-tơ Mơ-sk MƠ-lơ PHÂY-xt ờ TƠ-ning poi-nt.",
-          "vi": "thuyền trưởng người Đan Mạch Peter Mærsk Møller đã đối mặt một bước ngoặt.",
-          "pauseAfterSec": 0.4,
+          "en": "Danish captain Peter Mærsk Møller commanded a wooden sailing ship.",
+          "enStress": "**Danish captain** **Peter Mærsk Møller** commanded a **wooden sailing ship**.",
+          "pron": "ĐÂY-nis KÉP-tần PI-tơ Mơ-sk MƠ-lơ cờ-MEN-địt ờ U-đần XÂY-ling síp.",
+          "vi": "Thuyền trưởng Đan Mạch Peter Mærsk Møller chỉ huy một con tàu buồm gỗ.",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Hướng mắt theo con tàu buồm trên biển"
+        },
+        {
+          "id": "p3",
+          "en": "His family lived on wind and sail.",
+          "enStress": "His family lived on **wind** and **sail**.",
+          "pron": "Hít PHE-mơ-li li-vđ on UIN-đ èn XÂY-l.",
+          "vi": "Gia đình ông sống dựa vào gió và cánh buồm.",
+          "pauseAfterSec": 0.5,
           "pauseLabel": "Bấm → mở cơn bão Valkyrien"
         }
       ],
       "phrasesB": [
         {
           "id": "p1",
-          "en": "In 1883, Danish captain Peter Mærsk Møller faced a turning point.",
-          "enStress": "In **1883**, **Danish captain** **Peter Mærsk Møller** faced a **turning point**.",
-          "pron": "In ÂY-tin ÂY-ti THRI, ĐÂY-nis KÉP-tần PI-tơ Mơ-sk MƠ-lơ PHÂY-xt ờ TƠ-ning poi-nt.",
-          "vi": "Năm 1883, thuyền trưởng Đan Mạch Peter Mærsk Møller đối mặt bước ngoặt.",
+          "en": "Let us rewind to 1883—the final decades of commercial sail.",
+          "enStress": "Let us rewind to **1883**—the final decades of **commercial sail**.",
+          "pron": "Lét-x ri-OAI-nđ tu ÂY-tin ÂY-ti THRI — đờ PHAI-nồ ĐÉ-kây-đz ợp cờ-MƠ-sồ XÂY-l.",
+          "vi": "Hãy tua ngược về 1883 — những thập kỷ cuối của tàu buồm thương mại.",
           "pauseAfterSec": 0.4,
-          "pauseLabel": "Bấm → mở cơn bão"
+          "pauseLabel": "Khớp tờ lịch dừng hẳn tại 1883"
+        },
+        {
+          "id": "p2",
+          "en": "Danish captain Peter Mærsk Møller commanded a wooden barque,",
+          "enStress": "**Danish captain** **Peter Mærsk Møller** commanded a **wooden barque**,",
+          "pron": "ĐÂY-nis KÉP-tần PI-tơ Mơ-sk MƠ-lơ cờ-MEN-địt ờ U-đần BA-k,",
+          "vi": "Thuyền trưởng người Đan Mạch Peter Mærsk Møller lái một tàu buồm gỗ,",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Chuyển nhịp mượt sang cuộc sống gia đình"
+        },
+        {
+          "id": "p3",
+          "en": "and his entire family livelihood depended on wind and sailing ships.",
+          "enStress": "and his entire family **livelihood** depended on **wind** and **sailing ships**.",
+          "pron": "èn hít in-TAI-ơ PHE-mơ-li LAI-v-li-hút đi-PEN-địt on UIN-đ èn XÂY-ling SÍP-x.",
+          "vi": "và toàn bộ kế sinh nhai của gia đình ông đều phụ thuộc vào gió và tàu buồm.",
+          "pauseAfterSec": 0.5,
+          "pauseLabel": "Bấm → mở cơn bão ngoài khơi Scotland"
         }
       ],
       "stress": "1883 — SAILING SHIPS — PETER MÆRSK MØLLER — TURNING POINT",
-      "visualDescription": "Tờ lịch treo tường lật ngược từng năm (2026 → 1975 → 1928 → dừng hẳn tại 1883 lúc 3.5s), rồi bản khắc đồng 1883 sống dậy thành tàu buồm trên biển Bắc cùng chữ '1883 / Captain Peter Mærsk Møller' (5.6s).",
+      "visualDescription": "Tờ lịch treo tường lật ngược từng năm dừng hẳn tại 1883 (3.5s) -> tàu buồm gỗ 1883 sống dậy kèm '1883 / Captain Peter Mærsk Møller / Sailing captain · His livelihood depended on wind and sail.'",
       "actionSummary": "[CLICK] → [WAIT 2.8s] để khán giả xem tờ lịch lật ngược dừng tại 1883 → [SPEAK] đúng lúc tàu 1883 sống dậy → [NEXT]",
       "revealSec": 5.6,
       "waitSec": 2.8,
       "pauseSec": 0.4,
-      "intendedSpeakingSecA": 7.8,
-      "intendedSpeakingSecB": 5.1,
+      "intendedSpeakingSecA": 10.2,
+      "intendedSpeakingSecB": 13.3,
       "targetDurationA": 11,
-      "targetDurationB": 8,
-      "nextAction": "Bấm [→] ngay sau '...turning point.' để mở cơn bão 3D Valkyrien.",
+      "targetDurationB": 15,
+      "nextAction": "Bấm [→] sau '...wind and sail.' để mở cơn bão Valkyrien.",
       "pauseGuidance": "Chờ 2.8s lúc tờ lịch đang xé (đừng nói đè lên tiếng xé lịch); nói 'In 1883' đúng khi lịch dừng hẳn ở 1883!",
       "recovery": {
         "en": "In 1883, Captain Peter Mærsk Møller faced a major turning point.",
@@ -500,69 +529,87 @@
       "chapterIndex": 2,
       "chapter": "CHAPTER 02 — THE COURAGE TO CHANGE",
       "chapterVi": "CHƯƠNG 02 — LÒNG DŨNG CẢM ĐỂ THAY ĐỔI",
-      "title": "Valkyrien — Lost in a Storm off Scotland",
-      "keywordCue": "Valkyrien · Storm off Scotland · Wind mercy",
+      "title": "1883 — Valkyrien Wrecked in a Storm off Scotland",
+      "keywordCue": "Valkyrien · Storm off Scotland · Ship lost",
       "actualBeatIndex": 4,
       "versionA": true,
       "versionB": true,
       "verBIndex": 4,
-      "englishScriptA": "In a storm off Scotland, he lost his sailing ship, Valkyrien. Sailing vessels still depended on wind.",
-      "englishScriptB": "He lost his sailing ship, Valkyrien, off Scotland. Sailing vessels depended on wind.",
-      "wordCountA": 17,
-      "wordCountB": 13,
+      "englishScriptA": "Then disaster struck. In a severe storm off Scotland, his sailing ship, Valkyrien, was wrecked and lost at sea.",
+      "englishScriptB": "Then, in December 1883, while sailing from Newport to Glasgow, disaster struck. A brutal gale off Scotland wrecked his sailing barque, Valkyrien—swallowing the ship beneath the North Sea.",
+      "wordCountA": 19,
+      "wordCountB": 28,
       "phrasesA": [
         {
           "id": "p1",
-          "en": "In a storm off Scotland, he lost his sailing ship, Valkyrien.",
-          "enStress": "In a **storm** off **Scotland**, he **lost** his sailing ship, **Valkyrien**.",
-          "pron": "In ờ XTO-ơm ọp X-CÓT-lần-đ, hi LÓ-xt hít XÂY-ling síp, Vao-KI-ri-ần.",
-          "vi": "Trong một cơn bão ngoài khơi Scotland, ông đã mất con tàu buồm Valkyrien.",
-          "pauseAfterSec": 2.4,
-          "pauseLabel": "IM LẶNG 2.4s — để sóng & màn mưa bão nuốt tàu!",
-          "stateHint": "HOLD_AFTER"
+          "en": "Then disaster struck.",
+          "enStress": "Then **disaster** struck.",
+          "pron": "Đen đi-ZÁT-xtơ x-trắk.",
+          "vi": "Rồi biến cố ập đến.",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Chờ sóng bắt đầu dâng mạnh"
         },
         {
           "id": "p2",
-          "en": "Sailing vessels still depended on wind.",
-          "enStress": "Sailing **vessels** still **depended** on **wind**.",
-          "pron": "XÂY-ling VÉ-xồ-z xtiu đi-PEN-địt on UIN-đ.",
-          "vi": "Những con tàu buồm khi ấy vẫn phụ thuộc vào gió.",
-          "pauseAfterSec": 0.5,
-          "pauseLabel": "Giọng trầm — bấm → sang động cơ hơi nước"
+          "en": "In a severe storm off Scotland, his sailing ship, Valkyrien,",
+          "enStress": "In a **severe storm** off **Scotland**, his sailing ship, **Valkyrien**,",
+          "pron": "In ờ xờ-VIA XTO-ơm ọp X-CÓT-lần-đ, hít XÂY-ling síp, Vao-KI-ri-ần,",
+          "vi": "Trong một cơn bão dữ ngoài khơi Scotland, con tàu buồm Valkyrien của ông,",
+          "pauseAfterSec": 2.4,
+          "pauseLabel": "IM LẶNG 2.4s — để sóng & mưa bão nuốt con tàu!",
+          "stateHint": "HOLD_AFTER"
+        },
+        {
+          "id": "p3",
+          "en": "was wrecked and lost at sea.",
+          "enStress": "was **wrecked** and **lost** at sea.",
+          "pron": "uơ-z RÉK-t èn LÓ-xt ẹt xi.",
+          "vi": "đã bị đắm và mất trắng trên biển.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Bấm → xem hậu quả & quyết định thay đổi (Beat 04B)"
         }
       ],
       "phrasesB": [
         {
           "id": "p1",
-          "en": "He lost his sailing ship, Valkyrien, off Scotland.",
-          "enStress": "He **lost** his sailing ship, **Valkyrien**, off **Scotland**.",
-          "pron": "Hi LÓ-xt hít XÂY-ling síp, Vao-KI-ri-ần, ọp X-CÓT-lần-đ.",
-          "vi": "Ông mất con tàu buồm Valkyrien ngoài khơi Scotland.",
-          "pauseAfterSec": 2.4,
-          "pauseLabel": "IM LẶNG 2.4s — xem tàu khuất vào bão!",
-          "stateHint": "HOLD_AFTER"
+          "en": "Then, in December 1883, while sailing from Newport to Glasgow, disaster struck.",
+          "enStress": "Then, in **December 1883**, while sailing from Newport to Glasgow, **disaster** struck.",
+          "pron": "Đen, in đi-XEM-bơ ÂY-tin ÂY-ti THRI, oai-l XÂY-ling phrọm NIU-po-t tu GLÁT-x-gâu, đi-ZÁT-xtơ x-trắk.",
+          "vi": "Tháng 12 năm 1883, trên hải trình từ Newport đến Glasgow, tai họa ập đến.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Vào cao trào cơn bão"
         },
         {
           "id": "p2",
-          "en": "Sailing vessels depended on wind.",
-          "enStress": "Sailing **vessels** **depended** on **wind**.",
-          "pron": "XÂY-ling VÉ-xồ-z đi-PEN-địt on UIN-đ.",
-          "vi": "Tàu buồm phụ thuộc vào gió.",
-          "pauseAfterSec": 0.5,
-          "pauseLabel": "Bấm → động cơ hơi nước"
+          "en": "A brutal gale off Scotland wrecked his sailing barque, Valkyrien—",
+          "enStress": "A brutal **gale** off **Scotland** wrecked his sailing barque, **Valkyrien**—",
+          "pron": "Ờ BRU-tồ gây-l ọp X-CÓT-lần-đ RÉK-t hít XÂY-ling ba-k, Vao-KI-ri-ần —",
+          "vi": "Cơn bão dữ ngoài khơi Scotland đã đánh đắm tàu buồm Valkyrien —",
+          "pauseAfterSec": 2.4,
+          "pauseLabel": "IM LẶNG 2.4s — khoảnh khắc con tàu biến mất vào bão!",
+          "stateHint": "HOLD_AFTER"
+        },
+        {
+          "id": "p3",
+          "en": "swallowing the ship beneath the North Sea.",
+          "enStress": "swallowing the ship beneath the **North Sea**.",
+          "pron": "XO-lâu-ing đờ síp bi-NÍT đờ NO-th xi.",
+          "vi": "nhấn chìm con tàu dưới lòng Biển Bắc.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Bấm → Beat 04B Hậu quả & Quyết định"
         }
       ],
       "stress": "STORM — SCOTLAND — LOST — VALKYRIEN — VESSELS — WIND",
-      "visualDescription": "Cảnh điện ảnh 3D biển Bắc Scotland (10.5s): tàu buồm Valkyrien vật lộn giữa sóng xanh thẫm (0–3.8s), sóng lớn dâng cao cùng màn mưa bão che khuất hoàn toàn con tàu (5.5–6.8s), rồi chỉ còn mặt biển trống trải và chữ 'Valkyrien / Lost in a storm off Scotland.' (7.9–8.7s).",
+      "visualDescription": "Cảnh điện ảnh 3D bão Biển Bắc (8.7s): Valkyrien chống sóng -> mưa bão che khuất -> mặt biển trống trải cùng '1883 · SCOTLAND / Valkyrien / Wrecked in a storm off Scotland.'",
       "actionSummary": "[CLICK] → [WAIT 0.8s] → [SPEAK] câu 1 khi tàu chống sóng → [HOLD / PAUSE 2.4s] để sóng & mưa bão nuốt chửng tàu → [SPEAK] câu 2 khi biển trống & chữ Valkyrien hiện ra → [NEXT]",
       "revealSec": 8.7,
       "waitSec": 0.8,
       "pauseSec": 2.4,
-      "intendedSpeakingSecA": 7.8,
-      "intendedSpeakingSecB": 6.0,
+      "intendedSpeakingSecA": 8.4,
+      "intendedSpeakingSecB": 12.4,
       "targetDurationA": 12,
-      "targetDurationB": 11,
-      "nextAction": "Bấm [→] sau '...on wind.' (chờ thêm ~0.5s biển trống rồi chuyển sang lò hơi).",
+      "targetDurationB": 16,
+      "nextAction": "Bấm [→] sau '...lost at sea.' để chuyển sang Beat 04B giải thích hậu quả & quyết định học hơi nước.",
       "pauseGuidance": "KHOẢNH KHẮC ĐẮT GIÁ NHẤT CHƯƠNG II: Giữ im lặng trọn 2.4 giây khi sóng lớn & màn mưa bão nuốt chửng Valkyrien (giây 4.5–7.5). Nói câu 2 trầm, chắc khi mặt biển trống trải.",
       "recovery": {
         "en": "Peter lost his sailing ship in a storm off Scotland, showing how fragile sail power was.",
@@ -603,90 +650,234 @@
       "thumb": "qa/cue-thumbs/scn-02-courage-to-change/beat-04-lost-sailing-ship.jpg"
     },
     {
+      "key": "scn-02-courage-to-change::beat-04b-cost-and-decision",
+      "sceneId": "scn-02-courage-to-change",
+      "cueId": "beat-04b-cost-and-decision",
+      "chapterIndex": 2,
+      "chapter": "CHAPTER 02 — THE COURAGE TO CHANGE",
+      "chapterVi": "CHƯƠNG 02 — LÒNG DŨNG CẢM ĐỂ THAY ĐỔI",
+      "title": "After the Wreck — Livelihood Lost & Courage to Learn Steam",
+      "keywordCue": "Lost livelihood · Wife & 10 children · Why Steam?",
+      "actualBeatIndex": 5,
+      "versionA": true,
+      "versionB": true,
+      "verBIndex": 5,
+      "englishScriptA": "He lost his ship and his livelihood. The family sailing business closed, yet he had a wife and ten children. So he made a bold choice: to start again with steam.",
+      "englishScriptB": "Losing Valkyrien was not just losing one boat. Around the same time, his father-in-law passed away and the family sailing business closed—leaving Peter without his livelihood, while still supporting his wife and ten children. Instead of giving up, he chose to retrain and learn the new technology: steam.",
+      "phrasesA": [
+        {
+          "id": "p1",
+          "en": "He lost his ship and his livelihood.",
+          "enStress": "He **lost** his **ship** and his **livelihood**.",
+          "pron": "Hi LÓ-xt hít síp èn hít LAI-v-li-hút.",
+          "vi": "Ông mất con tàu và mất cả kế sinh nhai.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Giọng trầm, nhấn rõ 'livelihood'"
+        },
+        {
+          "id": "p2",
+          "en": "The family sailing business closed, yet he had a wife and ten children.",
+          "enStress": "The family sailing business **closed**, yet he had a **wife** and **ten children**.",
+          "pron": "Đờ PHE-mơ-li XÂY-ling BÍ-z-nịt-x clâu-zđ, dẹt hi hét ờ OAI-ph èn TEN CHIU-đrần.",
+          "vi": "Công ty tàu buồm gia đình đóng cửa, nhưng ông vẫn phải lo cho vợ và mười người con.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Chờ dòng vàng 'At 50, he chose...' hiện ra ở 2.8s"
+        },
+        {
+          "id": "p3",
+          "en": "So he made a bold choice: to start again with steam.",
+          "enStress": "So he made a **bold choice**: to **start again** with **steam**.",
+          "pron": "Xâu hi mây-đ ờ BÂU-lđ CHOI-x: tu XTA-t ơ-GEN uýt X-TIM.",
+          "vi": "Vì thế ông đưa ra quyết định táo bạo: bắt đầu lại với tàu hơi nước.",
+          "pauseAfterSec": 0.5,
+          "pauseLabel": "Bấm → mở mặt cắt động cơ hơi nước (Why Steam?)"
+        }
+      ],
+      "phrasesB": [
+        {
+          "id": "p1",
+          "en": "Losing Valkyrien was not just losing one boat.",
+          "enStress": "Losing **Valkyrien** was not just losing **one boat**.",
+          "pron": "LU-zing Vao-KI-ri-ần uơ-z nót jớt LU-zing oăn bâu-t.",
+          "vi": "Mất Valkyrien không chỉ đơn thuần là mất một con tàu.",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Giải thích chiều sâu hoàn cảnh lịch sử"
+        },
+        {
+          "id": "p2",
+          "en": "Around the same time, his father-in-law passed away and the family sailing business closed—",
+          "enStress": "Around the same time, his father-in-law passed away and the family sailing business **closed**—",
+          "pron": "Ơ-RAO-nđ đờ xây-m tai-m, hít PHA-đơ in lo pát-xt ơ-UÂY èn đờ PHE-mơ-li XÂY-ling BÍ-z-nịt-x clâu-zđ —",
+          "vi": "Cùng thời điểm đó, cha vợ ông qua đời và hãng tàu buồm gia đình đóng cửa —",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Tạo lực đẩy nhân quả"
+        },
+        {
+          "id": "p3",
+          "en": "leaving Peter without his livelihood, while still supporting his wife and ten children.",
+          "enStress": "leaving Peter without his **livelihood**, while still supporting his **wife** and **ten children**.",
+          "pron": "LI-ving PI-tơ uýt-ĐAO-t hít LAI-v-li-hút, oai-l xtiu xờ-PO-ting hít OAI-ph èn TEN CHIU-đrần.",
+          "vi": "khiến Peter mất nguồn sống, trong khi vẫn phải gánh vác vợ và mười người con.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Đón ánh sáng đồng ấm hiện quyết định ở 2.8s"
+        },
+        {
+          "id": "p4",
+          "en": "Instead of giving up, he chose to retrain and learn the new technology: steam.",
+          "enStress": "Instead of **giving up**, he chose to **retrain** and **learn** the new technology: **steam**.",
+          "pron": "In-XTÉT ợp GÍV-ing ắp, hi châu-z tu ri-TRÂY-n èn LƠN đờ niu tek-NO-lơ-ji: X-TIM.",
+          "vi": "Thay vì bỏ cuộc, ông chọn học lại từ đầu để làm chủ công nghệ mới: tàu hơi nước.",
+          "pauseAfterSec": 0.5,
+          "pauseLabel": "Bấm → mở mặt cắt động cơ hơi nước"
+        }
+      ],
+      "stress": "LOST — LIVELIHOOD — CLOSED — WIFE AND TEN CHILDREN — BOLD CHOICE — STEAM",
+      "visualDescription": "Biển bão trống tối dịu thành bản đồ hải đồ 1862 & chân dung tư liệu Peter (trái). Act I: 'He lost his ship — and his livelihood.' (0.5s) -> Act II (2.8s): ánh lửa ấm từ phải hé lên cùng 'Instead of giving up, he chose to start again with steam.' & cầu nối 'Sailing Career Ended -> Studied Steam Engineering -> Why Steam?'",
+      "actionSummary": "[CLICK] → [SPEAK Act I] hậu quả mất sinh kế → [PAUSE 0.6s] đón Act II ánh lửa ấm hiện cầu nối 'Why Steam?' → [SPEAK Act II] → [NEXT]",
+      "revealSec": 5.4,
+      "waitSec": 0.4,
+      "pauseSec": 0.6,
+      "intendedSpeakingSecA": 13.8,
+      "intendedSpeakingSecB": 21.3,
+      "targetDurationA": 11,
+      "targetDurationB": 19,
+      "nextAction": "Bấm [→] ngay sau '...with steam.' để giải thích vì sao hơi nước thay đổi ngành hàng hải!",
+      "pauseGuidance": "Nhịp này là CẦU NỐI NHÂN QUẢ quan trọng nhất: nghỉ 0.6s giữa hậu quả (mất tàu & sinh kế) và quyết định (chọn học hơi nước) để khán giả thấm lý do Peter buộc phải thay đổi.",
+      "recovery": {
+        "en": "He lost his ship and job, so he decided to learn steam power to support his family.",
+        "pron": "Hi LÓ-xt hít síp èn jóp, xâu hi đi-XAI-địt tu lơn X-TIM PAO-ơ tu xờ-PO-t hít PHE-mơ-li.",
+        "vi": "Ông mất tàu và việc làm, nên quyết định học công nghệ hơi nước để nuôi gia đình.",
+        "facts": [
+          "Lost Valkyrien & livelihood (1883)",
+          "Wife + 10 children",
+          "Chose to learn steam"
+        ]
+      },
+      "difficultVocabulary": [
+        {
+          "word": "Livelihood",
+          "ipa": "/ˈlaɪvlihʊd/",
+          "pron": "LAI-v-li-hút",
+          "isDanishApprox": false,
+          "danishNote": "",
+          "meaningVi": "Kế sinh nhai / nguồn sống"
+        },
+        {
+          "word": "Technology",
+          "ipa": "/tekˈnɒlədʒi/",
+          "pron": "tek-NO-lơ-ji",
+          "isDanishApprox": false,
+          "danishNote": "",
+          "meaningVi": "Công nghệ"
+        }
+      ],
+      "thumb": "qa/cue-thumbs/scn-02-courage-to-change/beat-04b-cost-and-decision.jpg",
+      "wordCountA": 31,
+      "wordCountB": 48
+    },
+    {
       "key": "scn-02-courage-to-change::beat-05-steam-engineering",
       "sceneId": "scn-02-courage-to-change",
       "cueId": "beat-05-steam-engineering",
       "chapterIndex": 2,
       "chapter": "CHAPTER 02 — THE COURAGE TO CHANGE",
       "chapterVi": "CHƯƠNG 02 — LÒNG DŨNG CẢM ĐỂ THAY ĐỔI",
-      "title": "Steam Engineering — Independent of Wind",
-      "keywordCue": "Steam → Pistons → Propeller · No wind",
-      "actualBeatIndex": 5,
+      "title": "Why Steam? — Sequential Engine Propulsion",
+      "keywordCue": "Heat -> Steam -> Pistons -> Propeller · Less wind dependence",
+      "actualBeatIndex": 6,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 5,
-      "englishScriptA": "Instead of giving up, Peter studied steam engineering. Steam drives the pistons and propeller—so ships sailed independent of wind.",
-      "englishScriptB": "Instead of giving up, he studied steam engineering—so ships sailed independent of wind.",
-      "wordCountA": 20,
-      "wordCountB": 14,
+      "verBIndex": 6,
+      "englishScriptA": "Why steam? Unlike sailing ships, heat boils water into steam. Steam pushes pistons, turns the shaft, and spins the propeller—giving ships less dependence on wind and more predictable voyages.",
+      "englishScriptB": "Why did steam change maritime logistics? A sailing ship waits for wind. Inside a steamship, coal heat boils water into pressurized steam, steam travels through the pipe to drive twin pistons and a crankshaft, and the bronze propeller pushes the vessel forward—reducing wind dependence and making voyages far more predictable.",
+      "wordCountA": 29,
+      "wordCountB": 50,
       "phrasesA": [
         {
           "id": "p1",
-          "en": "Instead of giving up, Peter studied steam engineering.",
-          "enStress": "Instead of **giving up**, Peter studied **steam engineering**.",
-          "pron": "In-XTÉT ợp GÍV-ing ắp, PI-tơ XTƠ-đi-đ X-TIM en-jờ-NIA-ring.",
-          "vi": "Thay vì bỏ cuộc, Peter học kỹ thuật động cơ hơi nước.",
-          "pauseAfterSec": 0.3,
-          "pauseLabel": "Đón hình lò hơi & piston chuyển động"
+          "en": "Why steam? Unlike sailing ships, heat boils water into steam.",
+          "enStress": "Why **steam**? Unlike sailing ships, **heat** boils water into **steam**.",
+          "pron": "Oai X-TIM? Ăn-lai-k XÂY-ling SÍP-x, HÍT boi-lz O-tơ in-tu X-TIM.",
+          "vi": "Vì sao là hơi nước? Khác tàu buồm, nhiệt đun sôi nước thành hơi.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Đợi luồng hơi chạy qua ống đồng (giây 1.6–2.8)"
         },
         {
           "id": "p2",
-          "en": "Steam drives the pistons and propeller—",
-          "enStress": "**Steam** drives the **pistons** and **propeller**—",
-          "pron": "X-TIM đrai-vz đờ PÍT-xtần-z èn prờ-PE-lơ —",
-          "vi": "Hơi nước đẩy piston và làm quay chân vịt —",
-          "pauseAfterSec": 0.3,
-          "pauseLabel": "Chỉ nhẹ theo chuyển động máy"
+          "en": "Steam pushes pistons, turns the shaft, and spins the propeller—",
+          "enStress": "Steam pushes **pistons**, turns the **shaft**, and spins the **propeller**—",
+          "pron": "X-TIM PÚ-sịt-z PÍT-xtần-z, tơn-z đờ SÁP-t, èn x-pin-z đờ prờ-PE-lơ —",
+          "vi": "Hơi nước đẩy piston, làm quay trục và quay chân vịt —",
+          "pauseAfterSec": 0.5,
+          "pauseLabel": "Đúng lúc piston bắt đầu chạy & chân vịt đẩy nước (giây 3.0–5.0)"
         },
         {
           "id": "p3",
-          "en": "so ships sailed independent of wind.",
-          "enStress": "so ships sailed **independent of wind**.",
-          "pron": "xâu SÍP-x xây-lđ in-đi-PEN-đần-t ợp UIN-đ.",
-          "vi": "giúp tàu chạy không còn phụ thuộc vào gió.",
-          "pauseAfterSec": 0.3,
-          "pauseLabel": "Bấm → sang tuổi 50"
+          "en": "giving ships less dependence on wind and more predictable voyages.",
+          "enStress": "giving ships **less dependence on wind** and **more predictable voyages**.",
+          "pron": "GÍV-ing SÍP-x LÉT-x đi-PEN-đần-x on UIN-đ èn MO prờ-ĐÍK-tơ-bồ VOI-ij-ịt-z.",
+          "vi": "giúp tàu ít phụ thuộc vào gió hơn và có hải trình dễ dự đoán hơn.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Bấm → tuổi 50 vượt kỳ thi tàu hơi nước"
         }
       ],
       "phrasesB": [
         {
           "id": "p1",
-          "en": "Instead of giving up, he studied steam engineering—",
-          "enStress": "Instead of **giving up**, he studied **steam engineering**—",
-          "pron": "In-XTÉT ợp GÍV-ing ắp, hi XTƠ-đi-đ X-TIM en-jờ-NIA-ring —",
-          "vi": "Thay vì bỏ cuộc, ông học kỹ thuật hơi nước —",
-          "pauseAfterSec": 0.3,
-          "pauseLabel": "Nhìn máy hơi nước"
+          "en": "Why did steam change maritime logistics? A sailing ship waits for wind.",
+          "enStress": "Why did **steam** change maritime **logistics**? A sailing ship waits for **wind**.",
+          "pron": "Oai đít X-TIM chây-nj ME-ri-tai-m lơ-JÍT-xtík-x? Ờ XÂY-ling síp uây-tx phơ UIN-đ.",
+          "vi": "Vì sao hơi nước thay đổi ngành hàng hải? Tàu buồm phải chờ gió.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Khớp dòng so sánh SAIL vs STEAM góc trái trên"
         },
         {
           "id": "p2",
-          "en": "so ships sailed independent of wind.",
-          "enStress": "so ships sailed **independent of wind**.",
-          "pron": "xâu SÍP-x xây-lđ in-đi-PEN-đần-t ợp UIN-đ.",
-          "vi": "giúp tàu không còn phụ thuộc vào gió.",
-          "pauseAfterSec": 0.3,
-          "pauseLabel": "Bấm → tuổi 50"
+          "en": "Inside a steamship, coal heat boils water into pressurized steam,",
+          "enStress": "Inside a steamship, **coal heat** boils water into **pressurized steam**,",
+          "pron": "In-XAI-đ ờ X-TIM-síp, CÂU-l HÍT boi-lz O-tơ in-tu PRÉ-sơ-rai-zđ X-TIM,",
+          "vi": "Trong tàu hơi nước, nhiệt than đun sôi nước tạo hơi áp suất cao,",
+          "pauseAfterSec": 0.5,
+          "pauseLabel": "Khớp Bước 1 HEAT -> Bước 2 STEAM PRESSURE"
+        },
+        {
+          "id": "p3",
+          "en": "steam travels through the pipe to drive twin pistons and a crankshaft,",
+          "enStress": "steam travels through the **pipe** to drive **twin pistons** and a **crankshaft**,",
+          "pron": "X-TIM TRE-vồ-z thru đờ pai-p tu đrai-v tuyn PÍT-xtần-z èn ờ CRÉNK-sáp-t,",
+          "vi": "hơi chạy qua ống đồng đẩy hai piston và trục khuỷu quay,",
+          "pauseAfterSec": 0.5,
+          "pauseLabel": "Khớp Bước 3 PISTONS & CRANK khởi động từ trạng thái đứng yên"
+        },
+        {
+          "id": "p4",
+          "en": "and the bronze propeller pushes the vessel forward—reducing wind dependence and making voyages far more predictable.",
+          "enStress": "and the **propeller** pushes the vessel forward—reducing **wind dependence** and making voyages **more predictable**.",
+          "pron": "èn đờ bron-z prờ-PE-lơ PÚ-sịt-z đờ VÉ-xồ FO-uơ-đ — ri-ĐIU-xing UIN-đ đi-PEN-đần-x èn MÂY-king VOI-ij-ịt-z fa MO prờ-ĐÍK-tơ-bồ.",
+          "vi": "và chân vịt đồng đẩy tàu tiến tới — giảm phụ thuộc gió và giúp hải trình dễ dự báo hơn hẳn.",
+          "pauseAfterSec": 0.5,
+          "pauseLabel": "Bấm → cắt cảnh hơi nước sang AGE 50"
         }
       ],
       "stress": "GIVING UP — STEAM ENGINEERING — STEAM — PISTONS — PROPELLER — INDEPENDENT OF WIND",
-      "visualDescription": "Lửa lò than bùng sáng trong khoang máy tối (0.5s), mở ra mặt cắt động cơ hơi nước vận hành sống động: 01 Coal Boiler (Lò hơi) → 02 Pistons & Crank (Piston & trục khuỷu) → 03 Bronze Propeller (Chân vịt quay đều).",
+      "visualDescription": "Mặt cắt động cơ hơi nước tuần tự chuẩn cơ học (v6.0): 1. HEAT (0–1.8s, piston ĐỨNG YÊN) -> 2. STEAM PRESSURE chạy dọc ống đồng (1.6–3.1s) -> 3. PISTONS & CRANK khởi động (2.9–4.5s) -> 4. PROPELLER THRUST đẩy nước (4.2–5.9s) -> hiện 'Less dependence on wind. More predictable voyages.'",
       "actionSummary": "[CLICK] → [WAIT 0.6s] khi lửa lò than bùng lên → [SPEAK] giải thích gọn nguyên lý hơi nước khớp 3 bộ phận trên màn hình → [NEXT]",
-      "revealSec": 5.4,
+      "revealSec": 7.1,
       "waitSec": 0.6,
       "pauseSec": 0.3,
-      "intendedSpeakingSecA": 9.2,
-      "intendedSpeakingSecB": 6.5,
-      "targetDurationA": 10,
-      "targetDurationB": 8,
-      "nextAction": "Bấm [→] ngay sau '...independent of wind.' để chân vịt cắt cảnh sang tàu hơi nước.",
+      "intendedSpeakingSecA": 12.9,
+      "intendedSpeakingSecB": 22.2,
+      "targetDurationA": 13,
+      "targetDurationB": 20,
+      "nextAction": "Bấm [→] sau '...predictable voyages.' để chân vịt cắt cảnh sang tàu hơi nước & tuổi 50.",
       "pauseGuidance": "Liếc mắt/chỉ tay nhẹ theo 3 bộ phận trên màn hình: lò hơi → piston → chân vịt quay.",
       "recovery": {
-        "en": "Peter chose to learn steam power so ships could move without depending on the wind.",
-        "pron": "PI-tơ châu-z tu lơn X-TIM PAO-ơ xâu SÍP-x cút mu-v uýt-ĐAO-t đi-PEN-đing on đờ UIN-đ.",
-        "vi": "Peter chọn học động cơ hơi nước để tàu chạy không cần phụ thuộc gió.",
+        "en": "Heat makes steam, steam moves the pistons and propeller, so ships depend less on wind.",
+        "pron": "HÍT mâyk-x X-TIM, X-TIM mu-vz đờ PÍT-xtần-z èn prờ-PE-lơ, xâu SÍP-x đi-PEN-đ LÉT-x on UIN-đ.",
+        "vi": "Nhiệt tạo hơi nước, hơi đẩy piston và chân vịt, giúp tàu ít phụ thuộc gió hơn.",
         "facts": [
-          "Steam drives pistons & propeller",
-          "Independent of wind"
+          "1. Heat -> 2. Steam -> 3. Pistons & Crank -> 4. Propeller",
+          "Less wind dependence (NOT zero weather risk!)"
         ]
       },
       "difficultVocabulary": [
@@ -724,32 +915,41 @@
       "chapterIndex": 2,
       "chapter": "CHAPTER 02 — THE COURAGE TO CHANGE",
       "chapterVi": "CHƯƠNG 02 — LÒNG DŨNG CẢM ĐỂ THAY ĐỔI",
-      "title": "Age 50 — Qualified as a Steamship Captain",
-      "keywordCue": "Age 50 · Steamship captain · Courage",
-      "actualBeatIndex": 6,
+      "title": "Age 50 — Sail Captain to Steamship Master",
+      "keywordCue": "Learned (not invented) · Age 50 · Bought LAURA (1886)",
+      "actualBeatIndex": 7,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 6,
-      "englishScriptA": "He qualified as a steamship captain at age fifty—showing real courage to change.",
-      "englishScriptB": "He qualified as a steamship captain at age fifty—real courage to change.",
-      "wordCountA": 14,
-      "wordCountB": 13,
+      "verBIndex": 7,
+      "englishScriptA": "Peter did not invent steam—he learned it. At age fifty, he passed his steamship exams and bought his first steamship, Laura.",
+      "englishScriptB": "Notice this carefully: Peter did not invent the steam engine. His achievement was human courage—going back to school at age fifty, passing his steamship master exams, and buying his first steamship, Laura, in 1886.",
+      "wordCountA": 21,
+      "wordCountB": 34,
       "phrasesA": [
         {
           "id": "p1",
-          "en": "He qualified as a steamship captain at age fifty—",
-          "enStress": "He **qualified** as a **steamship captain** at age **fifty**—",
-          "pron": "Hi CUA-li-phai-đ ẹt-zờ X-TIM-síp KÉP-tần ẹt ây-j PHÍP-ti —",
-          "vi": "Ông lấy bằng thuyền trưởng tàu hơi nước ở tuổi năm mươi —",
-          "pauseAfterSec": 0.4,
-          "pauseLabel": "Nhấn chắc con số 50"
+          "en": "Peter did not invent steam—he learned it.",
+          "enStress": "Peter did **not invent** steam—he **learned** it.",
+          "pron": "PI-tơ đít nót in-VEN-t X-TIM — hi LƠN-đ ít.",
+          "vi": "Peter không phát minh ra hơi nước — ông đã học để làm chủ nó.",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Nhấn rõ 'NOT invent — LEARNED it'"
         },
         {
           "id": "p2",
-          "en": "showing real courage to change.",
-          "enStress": "showing real **courage to change**.",
-          "pron": "SÂU-ing ria-l CƠ-rịt-j tu CHÂY-nj.",
-          "vi": "thể hiện lòng dũng cảm thực sự để thay đổi.",
+          "en": "At age fifty, he passed his steamship exams",
+          "enStress": "At age **fifty**, he **passed** his **steamship exams**",
+          "pron": "Ẹt ây-j PHÍP-ti, hi pát-xt hít X-TIM-síp ig-ZEM-z",
+          "vi": "Ở tuổi năm mươi, ông vượt qua kỳ thi bằng thuyền trưởng tàu hơi nước",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Nhấn con số lớn AGE 50"
+        },
+        {
+          "id": "p3",
+          "en": "and bought his first steamship, Laura.",
+          "enStress": "and bought his **first steamship**, **Laura**.",
+          "pron": "èn bo-t hít phơ-xt X-TIM-síp, LO-rờ.",
+          "vi": "và mua con tàu hơi nước đầu tiên của mình, tàu Laura.",
           "pauseAfterSec": 0.8,
           "pauseLabel": "NGHỈ 0.8s — hạ giọng chuẩn bị sang Chương III"
         }
@@ -757,24 +957,42 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "He qualified as a steamship captain at age fifty—real courage to change.",
-          "enStress": "He **qualified** as a **steamship captain** at age **fifty**—real **courage to change**.",
-          "pron": "Hi CUA-li-phai-đ ẹt-zờ X-TIM-síp KÉP-tần ẹt ây-j PHÍP-ti — ria-l CƠ-rịt-j tu CHÂY-nj.",
-          "vi": "Ông thành thuyền trưởng tàu hơi nước ở tuổi 50 — lòng dũng cảm thực sự để thay đổi.",
+          "en": "Notice this carefully: Peter did not invent the steam engine.",
+          "enStress": "Notice this carefully: Peter did **not invent** the **steam engine**.",
+          "pron": "NÂU-tịt-x đít KE-fồ-li: PI-tơ đít nót in-VEN-t đờ X-TIM EN-jần.",
+          "vi": "Hãy lưu ý: Peter không hề phát minh ra động cơ hơi nước.",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Chốt rõ độ chính xác lịch sử"
+        },
+        {
+          "id": "p2",
+          "en": "His achievement was human courage—going back to school at age fifty,",
+          "enStress": "His achievement was **human courage**—going back to school at age **fifty**,",
+          "pron": "Hít ơ-CHI-v-mần-t uơ-z HIU-mần CƠ-rịt-j — GÂU-ing bék tu x-cu-l ẹt ây-j PHÍP-ti,",
+          "vi": "Thành tựu của ông là lòng dũng cảm — quay lại học hành ở tuổi 50,",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Nhìn ảnh trường Hàng hải Bogø & AGE 50"
+        },
+        {
+          "id": "p3",
+          "en": "passing his steamship master exams, and buying his first steamship, Laura, in 1886.",
+          "enStress": "passing his **steamship master exams**, and buying his first steamship, **Laura**, in **1886**.",
+          "pron": "PÁT-xing hít X-TIM-síp MÁT-xtơ ig-ZEM-z, èn BAI-ing hít phơ-xt X-TIM-síp, LO-rờ, in ÂY-tin ÂY-ti XÍK-x.",
+          "vi": "vượt qua kỳ thi thuyền trưởng tàu hơi nước và mua tàu Laura năm 1886.",
           "pauseAfterSec": 0.8,
-          "pauseLabel": "NGHỈ 0.8s — bấm → Chương III"
+          "pauseLabel": "NGHỈ 0.8s — chuyển sang Chương III trầm lắng"
         }
       ],
       "stress": "QUALIFIED — STEAMSHIP CAPTAIN — FIFTY — COURAGE TO CHANGE",
-      "visualDescription": "Làn hơi nước quét mở ra con tàu hơi nước vỏ sắt thập niên 1880 rẽ sóng tiến tới, kèm chữ lớn 'AGE 50 / A steamship captain.' bên trái.",
+      "visualDescription": "Làn hơi nước quét mở con tàu hơi nước vỏ sắt 1880s & hình ảnh mờ trường hàng hải Bogø, hiện 'HE DID NOT INVENT STEAM — HE LEARNED IT / AGE 50 / Sail Captain → Steamship Master / Bought his first steamship, LAURA (1886).'",
       "actionSummary": "[CLICK] → [WAIT 0.6s] cho làn hơi quét mở tàu → [SPEAK] dứt khoát, truyền cảm hứng → [PAUSE 0.8s] → [NEXT]",
       "revealSec": 2.2,
       "waitSec": 0.6,
       "pauseSec": 0.8,
-      "intendedSpeakingSecA": 6.5,
-      "intendedSpeakingSecB": 6.0,
-      "targetDurationA": 8,
-      "targetDurationB": 7,
+      "intendedSpeakingSecA": 9.3,
+      "intendedSpeakingSecB": 15.1,
+      "targetDurationA": 9,
+      "targetDurationB": 14,
       "nextAction": "Bấm [→] để chuyển sang khung cảnh khoang tàu gỗ trời mưa (Chương III).",
       "pauseGuidance": "Hạ giọng ấm và nghỉ 0.8s sau 'courage to change.' để chuyển tâm trạng sang Chương III trầm lắng.",
       "recovery": {
@@ -805,66 +1023,84 @@
       "chapterIndex": 3,
       "chapter": "CHAPTER 03 — A STAR OF HOPE",
       "chapterVi": "CHƯƠNG 03 — NGÔI SAO HY VỌNG (TRỌNG TÂM CẢM XÚC)",
-      "title": "An Earlier Voyage — Anna Falls Ill at Sea",
-      "keywordCue": "Earlier voyage · Wife Anna · Seriously ill",
-      "actualBeatIndex": 7,
+      "title": "Earlier Voyage (Before 1883) — Wife Anna Falls Ill",
+      "keywordCue": "Earlier voyage (before 1883) · Wife Anna · Seriously ill",
+      "actualBeatIndex": 8,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 7,
-      "englishScriptA": "Where did the star come from? On an earlier voyage, Peter's wife, Anna, fell seriously ill at sea.",
-      "englishScriptB": "Where did the star come from? On an earlier voyage, his wife, Anna, fell seriously ill.",
-      "wordCountA": 18,
-      "wordCountB": 16,
+      "verBIndex": 8,
+      "englishScriptA": "Now, where did the white star come from? Years earlier, before the 1883 storm, Peter's wife, Anna, sailed with him and fell seriously ill at sea.",
+      "englishScriptB": "Now let us answer the central question: where did the white star come from? Years earlier—before the 1883 Valkyrien wreck—Peter's wife, Anna, joined him on a voyage and fell seriously ill far from home.",
+      "wordCountA": 26,
+      "wordCountB": 34,
       "phrasesA": [
         {
           "id": "p1",
-          "en": "Where did the star come from?",
-          "enStress": "Where did the **star** come from?",
-          "pron": "Ue đít đờ STA căm phrọm?",
-          "vi": "Ngôi sao bắt nguồn từ đâu?",
+          "en": "Now, where did the white star come from?",
+          "enStress": "Now, where did the **white star** come from?",
+          "pron": "Nao, ue đít đờ oai-t STA căm phrọm?",
+          "vi": "Vậy ngôi sao trắng bắt nguồn từ đâu?",
           "pauseAfterSec": 0.4,
-          "pauseLabel": "Hạ tốc độ chậm hơn ~10%, giọng dịu lại"
+          "pauseLabel": "Giọng dịu lại, chậm hơn ~10%"
         },
         {
           "id": "p2",
-          "en": "On an earlier voyage, Peter's wife, Anna, fell seriously ill at sea.",
-          "enStress": "On an **earlier voyage**, Peter's wife, **Anna**, fell **seriously ill** at sea.",
-          "pron": "On ần Ơ-li-ơ VOI-ij, PI-tơ-z oai-ph, E-nờ, pheo XIA-ri-ớt-x-li i-ồ ẹt xi.",
-          "vi": "Trong một chuyến hải trình trước đó, vợ của Peter, bà Anna, bị ốm rất nặng trên biển.",
+          "en": "Years earlier, before the 1883 storm,",
+          "enStress": "**Years earlier**, before the **1883 storm**,",
+          "pron": "Dia-z Ơ-li-ơ, bi-FO đờ ÂY-tin ÂY-ti THRI XTO-ơm,",
+          "vi": "Nhiều năm trước đó, trước cả cơn bão 1883,",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Tách rõ mốc thời gian khỏi vụ đắm Valkyrien"
+        },
+        {
+          "id": "p3",
+          "en": "Peter's wife, Anna, sailed with him and fell seriously ill at sea.",
+          "enStress": "Peter's **wife**, **Anna**, sailed with him and fell **seriously ill** at sea.",
+          "pron": "PI-tơ-z oai-ph, E-nờ, xây-lđ uýt him èn pheo XIA-ri-ớt-x-li i-ồ ẹt xi.",
+          "vi": "vợ của Peter là bà Anna đi biển cùng ông và bị ốm rất nặng.",
           "pauseAfterSec": 0.5,
-          "pauseLabel": "NGHỈ 0.5s — bấm → bầu trời mây đen"
+          "pauseLabel": "NGHỈ 0.5s — bấm → bầu trời tối đen"
         }
       ],
       "phrasesB": [
         {
           "id": "p1",
-          "en": "Where did the star come from?",
-          "enStress": "Where did the **star** come from?",
-          "pron": "Ue đít đờ STA căm phrọm?",
-          "vi": "Ngôi sao bắt nguồn từ đâu?",
-          "pauseAfterSec": 0.3,
-          "pauseLabel": "Giọng trầm ấm"
+          "en": "Now let us answer the central question: where did the white star come from?",
+          "enStress": "Now let us answer the central question: where did the **white star** come from?",
+          "pron": "Nao lét-x EN-xơ đờ XEN-trồ CUÉT-chần: ue đít đờ oai-t STA căm phrọm?",
+          "vi": "Giờ hãy trả lời câu hỏi cốt lõi: ngôi sao trắng đến từ đâu?",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Hạ nhịp, tạo không gian trầm lắng"
         },
         {
           "id": "p2",
-          "en": "On an earlier voyage, his wife, Anna, fell seriously ill.",
-          "enStress": "On an **earlier voyage**, his wife, **Anna**, fell **seriously ill**.",
-          "pron": "On ần Ơ-li-ơ VOI-ij, hít oai-ph, E-nờ, pheo XIA-ri-ớt-x-li i-ồ.",
-          "vi": "Trong một chuyến đi trước đó, vợ ông là bà Anna bị ốm nặng.",
-          "pauseAfterSec": 0.5,
-          "pauseLabel": "Bấm → bầu trời tối"
+          "en": "Years earlier—before the 1883 Valkyrien wreck—",
+          "enStress": "**Years earlier**—before the **1883 Valkyrien wreck**—",
+          "pron": "Dia-z Ơ-li-ơ — bi-FO đờ ÂY-tin ÂY-ti THRI Vao-KI-ri-ần rék —",
+          "vi": "Nhiều năm trước đó — trước vụ đắm tàu Valkyrien 1883 —",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Tách bạch hoàn toàn hai mốc sự kiện"
+        },
+        {
+          "id": "p3",
+          "en": "Peter's wife, Anna, joined him on a voyage and fell seriously ill far from home.",
+          "enStress": "Peter's **wife**, **Anna**, joined him on a voyage and fell **seriously ill** far from home.",
+          "pron": "PI-tơ-z oai-ph, E-nờ, joi-nđ him on ờ VOI-ij èn pheo XIA-ri-ớt-x-li i-ồ fa phrọm hâu-m.",
+          "vi": "vợ ông, bà Anna, cùng đi biển và ngã bệnh rất nặng nơi xa nhà.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Bấm → máy quay ngước qua cửa sổ lên bầu trời mây đen"
         }
       ],
       "stress": "STAR — EARLIER VOYAGE — ANNA — SERIOUSLY ILL",
-      "visualDescription": "Khoang tàu gỗ thập niên 1880 yên tĩnh trong mưa nhìn ra biển Bắc tối màu, hiện chữ 'Anna Mærsk Møller / An earlier voyage at sea.'",
+      "visualDescription": "Khoang tàu gỗ thập niên 1880 trong mưa, hiện rõ 'AN EARLIER VOYAGE · BEFORE THE 1883 STORM / Anna — Peter’s Wife / She fell seriously ill while sailing with him at sea.'",
       "actionSummary": "[CLICK] → [WAIT 0.6s] chuyển giọng trầm hơn, chậm hơn ~10% → [SPEAK] → [NEXT]",
       "revealSec": 2.2,
       "waitSec": 0.6,
       "pauseSec": 0.5,
-      "intendedSpeakingSecA": 8.3,
-      "intendedSpeakingSecB": 7.4,
-      "targetDurationA": 9,
-      "targetDurationB": 8,
+      "intendedSpeakingSecA": 11.6,
+      "intendedSpeakingSecB": 15.1,
+      "targetDurationA": 10,
+      "targetDurationB": 14,
       "nextAction": "Bấm [→] để máy quay ngước qua cửa sổ lên bầu trời mây đen kín đặc.",
       "pauseGuidance": "Nói chậm, dịu giọng hơn hẳn Chương II; ngừng 0.5s sau 'at sea.' để tạo đồng cảm.",
       "recovery": {
@@ -886,32 +1122,32 @@
       "chapterIndex": 3,
       "chapter": "CHAPTER 03 — A STAR OF HOPE",
       "chapterVi": "CHƯƠNG 03 — NGÔI SAO HY VỌNG (TRỌNG TÂM CẢM XÚC)",
-      "title": "The Prayer — Dark Closed Overcast Sky",
-      "keywordCue": "Dark sky · Prayed...",
-      "actualBeatIndex": 8,
+      "title": "The Prayer — Asking for One Sign of Hope",
+      "keywordCue": "Afraid for Anna · Prayed · One sign in dark clouds",
+      "actualBeatIndex": 9,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 8,
-      "englishScriptA": "According to Maersk's history, Peter looked up at the dark sky and prayed...",
-      "englishScriptB": "Peter looked up at the dark sky and prayed...",
-      "wordCountA": 13,
-      "wordCountB": 9,
+      "verBIndex": 9,
+      "englishScriptA": "Afraid for Anna, Peter looked up at the dark clouds and prayed for a sign of hope...",
+      "englishScriptB": "Depressed and afraid for Anna's life, Peter looked up at the grey overcast sky. As he later wrote in a letter to her, he prayed and asked for one sign of hope...",
+      "wordCountA": 17,
+      "wordCountB": 32,
       "phrasesA": [
         {
           "id": "p1",
-          "en": "According to Maersk's history,",
-          "enStress": "According to Maersk's **history**,",
-          "pron": "Ơ-CO-đing tu MƠ-sk-x HÍT-xtơ-ri,",
-          "vi": "Theo lịch sử của Maersk,",
-          "pauseAfterSec": 0.2,
-          "pauseLabel": "Giữ giọng trầm, chân thành"
+          "en": "Afraid for Anna, Peter looked up at the dark clouds",
+          "enStress": "**Afraid** for **Anna**, Peter looked up at the **dark clouds**",
+          "pron": "Ơ-PHRÂY-đ phơ E-nờ, PI-tơ lúk-t ắp ẹt đờ ĐA-k c-lao-đz",
+          "vi": "Lo sợ cho Anna, Peter ngước lên những đám mây đen",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Đợi máy quay đẩy ra ngoài cửa sổ lên trời"
         },
         {
           "id": "p2",
-          "en": "Peter looked up at the dark sky and prayed...",
-          "enStress": "Peter looked up at the **dark sky** and **prayed**...",
-          "pron": "PI-tơ lúk-t ắp ẹt đờ ĐA-k x-cai èn PRÂY-đ...",
-          "vi": "Peter đã ngước nhìn lên bầu trời tối đen và cầu nguyện...",
+          "en": "and prayed for a sign of hope...",
+          "enStress": "and **prayed** for a **sign of hope**...",
+          "pron": "èn PRÂY-đ phơ ờ XAI-n ợp HÂU-p...",
+          "vi": "và cầu nguyện xin một dấu hiệu của niềm hy vọng...",
           "pauseAfterSec": 0.3,
           "pauseLabel": "GIỮ HƠI LỬNG — bấm → NGAY để mây tách ra!"
         }
@@ -919,24 +1155,33 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "Peter looked up at the dark sky and prayed...",
-          "enStress": "Peter looked up at the **dark sky** and **prayed**...",
-          "pron": "PI-tơ lúk-t ắp ẹt đờ ĐA-k x-cai èn PRÂY-đ...",
-          "vi": "Peter ngước lên bầu trời tối đen và cầu nguyện...",
+          "en": "Depressed and afraid for Anna's life, Peter looked up at the grey overcast sky.",
+          "enStress": "Depressed and **afraid** for **Anna's life**, Peter looked up at the **grey overcast sky**.",
+          "pron": "Đi-PRÉT-xt èn ơ-PHRÂY-đ phơ E-nơ-z lai-ph, PI-tơ lúk-t ắp ẹt đờ grây ÂU-vơ-cát-xt x-cai.",
+          "vi": "Tuyệt vọng và lo sợ cho tính mạng của Anna, Peter ngước lên bầu trời xám đặc mây.",
           "pauseAfterSec": 0.3,
-          "pauseLabel": "Bấm → NGAY cho mây tách ra!"
+          "pauseLabel": "Giữ giọng chân thành, lắng đọng"
+        },
+        {
+          "id": "p2",
+          "en": "As he later wrote in a letter to her, he prayed and asked for one sign of hope...",
+          "enStress": "As he later wrote in a **letter** to her, he **prayed** and asked for **one sign of hope**...",
+          "pron": "Ẹt-z hi LÂY-tơ râu-t in ờ LÉ-tơ tu hơ, hi PRÂY-đ èn át-xkt phơ oăn XAI-n ợp HÂU-p...",
+          "vi": "Như ông viết lại sau này trong bức thư gửi vợ, ông đã cầu nguyện xin một dấu hiệu hy vọng...",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "GIỮ HƠI LỬNG — bấm → mây tách ra!"
         }
       ],
       "stress": "HISTORY — DARK SKY — PRAYED",
-      "visualDescription": "Máy quay ngước qua cửa sổ khoang tàu lên bầu trời mây đen dày đặc, âm thanh lắng xuống gần như im lặng (TUYỆT ĐỐI chưa có ngôi sao).",
+      "visualDescription": "Máy quay đẩy xuyên qua cửa sổ khoang tàu lên bầu trời mây đen dày đặc kèm lời trầm lặng 'Afraid for Anna, Peter prayed under the dark clouds. / He asked for one sign of hope in the overcast sky.' (TUYỆT ĐỐI chưa có ngôi sao).",
       "actionSummary": "[CLICK] → [WAIT 0.7s] để căn phòng lắng xuống cùng bầu trời mây đen → [SPEAK] nhẹ, chân thành → [NEXT]",
       "revealSec": 2.0,
       "waitSec": 0.7,
       "pauseSec": 0.3,
-      "intendedSpeakingSecA": 6.0,
-      "intendedSpeakingSecB": 4.1,
+      "intendedSpeakingSecA": 7.6,
+      "intendedSpeakingSecB": 14.2,
       "targetDurationA": 7,
-      "targetDurationB": 5,
+      "targetDurationB": 12,
       "nextAction": "Bấm [→] NGAY KHI vừa dứt '...and prayed...' để đám mây tách đôi và ngôi sao sáng lên.",
       "pauseGuidance": "Giữ hơi lửng ở cuối 'and prayed...' (không hạ giọng dứt câu) rồi bấm ngay để mây tách ra!",
       "recovery": {
@@ -967,68 +1212,68 @@
       "chapterIndex": 3,
       "chapter": "CHAPTER 03 — A STAR OF HOPE",
       "chapterVi": "CHƯƠNG 03 — NGÔI SAO HY VỌNG (TRỌNG TÂM CẢM XÚC)",
-      "title": "A Star of Hope — Clouds Parting",
-      "keywordCue": "Single star · Anna recovered · Hope",
-      "actualBeatIndex": 9,
+      "title": "A Star of Hope — Anna Recovered",
+      "keywordCue": "One star through clouds · Anna recovered · Symbol of hope",
+      "actualBeatIndex": 10,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 9,
-      "englishScriptA": "...and saw a single star break through the clouds. Anna recovered—and that star became hope.",
-      "englishScriptB": "...and saw one star break through the clouds. Anna recovered—a memory of hope.",
-      "wordCountA": 16,
-      "wordCountB": 14,
+      "verBIndex": 10,
+      "englishScriptA": "...and a single star broke through the clouds. Anna recovered—and that star became Peter's lasting symbol of hope.",
+      "englishScriptB": "...and a single natural star broke through the dark clouds. Anna recovered—and from that night onward, a lone star in an overcast sky became Peter's personal symbol of hope and gratitude.",
+      "wordCountA": 18,
+      "wordCountB": 31,
       "phrasesA": [
         {
           "id": "p1",
-          "en": "...and saw a single star break through the clouds.",
-          "enStress": "...and saw a **single star** break through the clouds.",
-          "pron": "...èn xo ờ XING-gồ STA brây-k thru đờ c-lao-đz.",
-          "vi": "...và nhìn thấy một ngôi sao duy nhất xuyên qua những đám mây.",
+          "en": "...and a single star broke through the clouds.",
+          "enStress": "...and a **single star** broke through the **clouds**.",
+          "pron": "...èn ờ XING-gồ STA brâu-k thru đờ c-lao-đz.",
+          "vi": "...và một ngôi sao duy nhất xuyên qua những đám mây.",
           "pauseAfterSec": 1.5,
           "pauseLabel": "IM LẶNG 1.5s — điểm rơi cảm xúc đẹp nhất bài!",
           "stateHint": "HOLD_AFTER"
         },
         {
           "id": "p2",
-          "en": "Anna recovered—and that star became hope.",
-          "enStress": "**Anna** **recovered**—and that star became **hope**.",
-          "pron": "E-nờ ri-CẮ-vơ-đ — èn đát STA bi-KÂY-m HÂU-p.",
-          "vi": "Bà Anna đã bình phục — và ngôi sao ấy trở thành biểu tượng của hy vọng.",
+          "en": "Anna recovered—and that star became Peter's lasting symbol of hope.",
+          "enStress": "**Anna recovered**—and that star became Peter's **lasting symbol of hope**.",
+          "pron": "E-nờ ri-CẮ-vơ-đ — èn đát STA bi-KÂY-m PI-tơ-z LÁT-xting XIM-bồ ợp HÂU-p.",
+          "vi": "Bà Anna đã bình phục — và ngôi sao ấy trở thành biểu tượng hy vọng bền lâu của Peter.",
           "pauseAfterSec": 0.6,
-          "pauseLabel": "Bấm → sao trời nối sang ống khói tàu Laura 1886"
+          "pauseLabel": "Bấm → sao trời chuyển sang ống khói tàu LAURA 1886"
         }
       ],
       "phrasesB": [
         {
           "id": "p1",
-          "en": "...and saw one star break through the clouds.",
-          "enStress": "...and saw **one star** break through the clouds.",
-          "pron": "...èn xo oăn STA brây-k thru đờ c-lao-đz.",
-          "vi": "...và thấy một ngôi sao xuyên qua đám mây.",
-          "pauseAfterSec": 1.2,
-          "pauseLabel": "IM LẶNG 1.2s — để ánh sao lắng đọng",
+          "en": "...and a single natural star broke through the dark clouds.",
+          "enStress": "...and a **single natural star** broke through the **dark clouds**.",
+          "pron": "...èn ờ XING-gồ NÉ-chơ-rồ STA brâu-k thru đờ đa-k c-lao-đz.",
+          "vi": "...và một vì sao tự nhiên duy nhất xuyên qua tầng mây tối.",
+          "pauseAfterSec": 1.5,
+          "pauseLabel": "IM LẶNG 1.5s — để ánh sao lắng đọng trên mặt biển",
           "stateHint": "HOLD_AFTER"
         },
         {
           "id": "p2",
-          "en": "Anna recovered—a memory of hope.",
-          "enStress": "**Anna** **recovered**—a **memory of hope**.",
-          "pron": "E-nờ ri-CẮ-vơ-đ — ờ ME-mơ-ri ợp HÂU-p.",
-          "vi": "Bà Anna bình phục — ký ức về niềm hy vọng.",
-          "pauseAfterSec": 0.5,
-          "pauseLabel": "Bấm → tàu Laura 1886"
+          "en": "Anna recovered—and from that night onward, a lone star in an overcast sky became Peter's personal symbol of hope and gratitude.",
+          "enStress": "**Anna recovered**—and from that night onward, a lone star became Peter's **personal symbol of hope and gratitude**.",
+          "pron": "E-nờ ri-CẮ-vơ-đ — èn phrọm đát nai-t ON-uơ-đ, ờ lâu-n STA in ần ÂU-vơ-cát-xt x-cai bi-KÂY-m PI-tơ-z PƠ-xờ-nồ XIM-bồ ợp HÂU-p èn GRE-ti-tiu-đ.",
+          "vi": "Bà Anna bình phục — và từ đêm đó, ngôi sao giữa bầu trời mây trở thành biểu tượng của niềm hy vọng và lòng biết ơn.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Bấm → chuyển mượt từ sao trời sang ống khói tàu LAURA 1886"
         }
       ],
       "stress": "SINGLE STAR — RECOVERED — HOPE",
-      "visualDescription": "Đám mây tối từ từ tách đôi (1.6s), để lộ một ngôi sao tự nhiên duy nhất lấp lánh trên bầu trời đêm cùng dòng chữ 'A Star of Hope' (4.1s).",
+      "visualDescription": "Đám mây tách đôi hé lộ một ngôi sao tự nhiên duy nhất cùng 'A Star of Hope / One star broke through the clouds. Anna recovered. / That star became Peter’s lasting symbol of hope.'",
       "actionSummary": "[CLICK] → [WAIT 1.0s] đúng lúc mây tách hé ánh sao → [SPEAK] vế 1 → [PAUSE 1.5s] nhìn ánh sao lắng đọng → [SPEAK] vế 2 → [NEXT]",
       "revealSec": 4.1,
       "waitSec": 1.0,
       "pauseSec": 1.6,
-      "intendedSpeakingSecA": 7.4,
-      "intendedSpeakingSecB": 6.5,
+      "intendedSpeakingSecA": 8.0,
+      "intendedSpeakingSecB": 13.8,
       "targetDurationA": 10,
-      "targetDurationB": 10,
+      "targetDurationB": 15,
       "nextAction": "Bấm [→] sau '...became hope.' để ngôi sao trời nối thẳng sang ống khói tàu hơi nước Laura 1886.",
       "pauseGuidance": "Khoảng lặng 1.5 giây sau 'clouds.' là điểm rơi cảm xúc đẹp nhất bài — để ánh sao trên màn hình nói thay bạn.",
       "recovery": {
@@ -1051,57 +1296,75 @@
       "chapterIndex": 4,
       "chapter": "CHAPTER 04 — FROM MEMORY TO IDENTITY",
       "chapterVi": "CHƯƠNG 04 — TỪ KÝ ỨC ĐẾN BẢN SẮC",
-      "title": "1886 — Steamship LAURA Funnel Emblem",
-      "keywordCue": "1886 · Funnel of Laura · Anna's honour",
-      "actualBeatIndex": 10,
+      "title": "1886 — Steamship LAURA & The Star for Anna",
+      "keywordCue": "1886 · First steamship LAURA · Star honours Anna",
+      "actualBeatIndex": 11,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 10,
-      "englishScriptA": "In 1886, Peter placed a white seven-pointed star on his steamship, Laura, in Anna's honour.",
-      "englishScriptB": "In 1886, he placed a white star on his steamship, Laura, in Anna's honour.",
-      "wordCountA": 15,
-      "wordCountB": 14,
+      "verBIndex": 11,
+      "englishScriptA": "In 1886, Peter bought his first steamship in Britain and named it Laura. On its blue funnel, he placed a white seven-pointed star to honour Anna's recovery.",
+      "englishScriptB": "In 1886, Peter bought a second-hand steamship in Great Britain, formerly named Roll Call, and renamed it Laura. On its light-blue funnel band, he placed a white seven-pointed star—writing to Anna on October 6, 1886, that it honored her recovery.",
+      "wordCountA": 27,
+      "wordCountB": 40,
       "phrasesA": [
         {
           "id": "p1",
-          "en": "In 1886, Peter placed a white seven-pointed star on his steamship, Laura,",
-          "enStress": "In **1886**, Peter placed a **white seven-pointed star** on his steamship, **Laura**,",
-          "pron": "In ÂY-tin ÂY-ti XÍK-x, PI-tơ p-lây-xt ờ oai-t XÉ-vần POIN-tịt STA on hít X-TIM-síp, LO-rờ,",
-          "vi": "Năm 1886, Peter đặt ngôi sao trắng bảy cánh lên tàu hơi nước Laura,",
+          "en": "In 1886, Peter bought his first steamship in Britain and named it Laura.",
+          "enStress": "In **1886**, Peter bought his **first steamship** in Britain and named it **Laura**.",
+          "pron": "In ÂY-tin ÂY-ti XÍK-x, PI-tơ bo-t hít phơ-xt X-TIM-síp in BRI-tần èn nây-mđ ít LO-rờ.",
+          "vi": "Năm 1886, Peter mua tàu hơi nước đầu tiên tại Anh và đặt tên là Laura.",
           "pauseAfterSec": 0.4,
-          "pauseLabel": "Ngắm toàn cảnh con tàu Laura"
+          "pauseLabel": "Tách rõ tên tàu LAURA ≠ tên vợ Anna"
         },
         {
           "id": "p2",
-          "en": "in Anna's honour.",
-          "enStress": "in **Anna's honour**.",
-          "pron": "in E-nơ-z O-nơ.",
-          "vi": "để vinh danh bà Anna.",
-          "pauseAfterSec": 0.4,
-          "pauseLabel": "Bấm → cảng Svendborg 1904"
+          "en": "On its blue funnel, he placed a white seven-pointed star to honour Anna's recovery.",
+          "enStress": "On its **blue funnel**, he placed a **white seven-pointed star** to honour **Anna's recovery**.",
+          "pron": "On ít-x blu PHĂ-nồ, hi p-lây-xt ờ oai-t XÉ-vần POIN-tịt STA tu O-nơ E-nơ-z ri-CẮ-vơ-ri.",
+          "vi": "Trên ống khói xanh của tàu, ông đặt ngôi sao trắng 7 cánh để tri ân sự bình phục của Anna.",
+          "pauseAfterSec": 0.5,
+          "pauseLabel": "Bấm → năm 1904 hai cha con lập công ty Svendborg"
         }
       ],
       "phrasesB": [
         {
           "id": "p1",
-          "en": "In 1886, he placed a white star on his steamship, Laura, in Anna's honour.",
-          "enStress": "In **1886**, he placed a **white star** on his steamship, **Laura**, in **Anna's honour**.",
-          "pron": "In ÂY-tin ÂY-ti XÍK-x, hi p-lây-xt ờ oai-t STA on hít X-TIM-síp, LO-rờ, in E-nơ-z O-nơ.",
-          "vi": "Năm 1886, ông đặt ngôi sao trắng lên tàu hơi nước Laura để vinh danh bà Anna.",
+          "en": "In 1886, Peter bought a second-hand steamship in Great Britain, formerly named Roll Call, and renamed it Laura.",
+          "enStress": "In **1886**, Peter bought a steamship in Great Britain, formerly **Roll Call**, and renamed it **Laura**.",
+          "pron": "In ÂY-tin ÂY-ti XÍK-x, PI-tơ bo-t ờ XÉ-kần-đ hen-đ X-TIM-síp in Grây-t BRI-tần, FO-mơ-li nây-mđ Râu-l Co-l, èn ri-NÂY-mđ ít LO-rờ.",
+          "vi": "Năm 1886, Peter mua một tàu hơi nước đã qua sử dụng tại Anh (tên cũ Roll Call) và đổi tên thành Laura.",
           "pauseAfterSec": 0.4,
-          "pauseLabel": "Bấm → 1904 Svendborg"
+          "pauseLabel": "Phân biệt rõ tên tàu LAURA với tên vợ Anna"
+        },
+        {
+          "id": "p2",
+          "en": "On its light-blue funnel band, he placed a white seven-pointed star—",
+          "enStress": "On its **light-blue funnel band**, he placed a **white seven-pointed star**—",
+          "pron": "On ít-x lai-t blu PHĂ-nồ ben-đ, hi p-lây-xt ờ oai-t XÉ-vần POIN-tịt STA —",
+          "vi": "Trên dải sơn xanh nhạt quanh ống khói, ông đặt ngôi sao trắng bảy cánh —",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Đón máy quay lùi ra toàn cảnh tàu LAURA"
+        },
+        {
+          "id": "p3",
+          "en": "writing to Anna on October 6, 1886, that it honored her recovery.",
+          "enStress": "writing to **Anna** on **October 6, 1886**, that it honored her **recovery**.",
+          "pron": "RAI-ting tu E-nờ on óc-TÂU-bơ XÍK-x, ÂY-tin ÂY-ti XÍK-x, đát ít O-nơ-đ hơ ri-CẮ-vơ-ri.",
+          "vi": "và viết thư cho Anna ngày 6/10/1886 khẳng định ngôi sao để tri ân sự bình phục của bà.",
+          "pauseAfterSec": 0.5,
+          "pauseLabel": "Bấm → năm 1904 cảng Svendborg"
         }
       ],
       "stress": "1886 — WHITE SEVEN-POINTED STAR — LAURA — ANNA'S HONOUR",
-      "visualDescription": "Ánh sao trời hóa thành ngôi sao trắng 7 cánh sơn trên đai xanh ống khói sắt tán đinh (1.2–2.4s), rồi lùi ra toàn cảnh tàu hơi nước 'Steamship LAURA · 6 October 1886' (4.6s).",
+      "visualDescription": "Sao trời hóa ngôi sao 7 cánh trên ống khói xanh tàu LAURA -> toàn cảnh tàu cùng nhãn phân tách rõ: Trái '1886 · PETER’S FIRST STEAMSHIP / Steamship LAURA / Bought in Britain (formerly Roll Call)' | Phải 'White 7-point star placed in Anna’s honour. / Letter to Anna · 6 October 1886'.",
       "actionSummary": "[CLICK] → [WAIT 1.0s] khi ngôi sao hiện trên ống khói sắt → [SPEAK] trong lúc máy quay lùi ra toàn con tàu Laura → [NEXT]",
       "revealSec": 4.6,
       "waitSec": 1.0,
       "pauseSec": 0.4,
-      "intendedSpeakingSecA": 6.9,
-      "intendedSpeakingSecB": 6.5,
-      "targetDurationA": 9,
-      "targetDurationB": 8,
+      "intendedSpeakingSecA": 12.0,
+      "intendedSpeakingSecB": 17.8,
+      "targetDurationA": 11,
+      "targetDurationB": 16,
       "nextAction": "Bấm [→] sau '...Anna's honour.' để chuyển sang ảnh tư liệu cảng Svendborg năm 1904.",
       "pauseGuidance": "Ngừng nhẹ 0.4s sau 'Laura,' để khán giả nhìn rõ con tàu hơi nước mang ngôi sao đầu tiên.",
       "recovery": {
@@ -1140,57 +1403,75 @@
       "chapterIndex": 4,
       "chapter": "CHAPTER 04 — FROM MEMORY TO IDENTITY",
       "chapterVi": "CHƯƠNG 04 — TỪ KÝ ỨC ĐẾN BẢN SẮC",
-      "title": "1904 — Steamship Company Svendborg",
-      "keywordCue": "1904 · A.P. Møller · Company Svendborg",
-      "actualBeatIndex": 11,
+      "title": "1904 — Father & Son Found Steamship Company Svendborg",
+      "keywordCue": "1904 · Father Peter + Son A.P. Møller · Svendborg",
+      "actualBeatIndex": 12,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 11,
-      "englishScriptA": "In 1904, Peter and his son, A.P. Møller, founded Steamship Company Svendborg...",
-      "englishScriptB": "In 1904, Peter and his son, A.P. Møller, founded Steamship Company Svendborg...",
-      "wordCountA": 13,
-      "wordCountB": 13,
+      "verBIndex": 12,
+      "englishScriptA": "In 1904, Peter and his son, A.P. Møller, founded Steamship Company Svendborg—combining a father's sea experience with a son's business vision.",
+      "englishScriptB": "Eighteen years later, in 1904, Peter joined forces with his son, A.P. Møller, to found Steamship Company Svendborg—the precursor to today's A.P. Møller – Mærsk. Peter brought decades of maritime and steamship experience; A.P. Møller brought modern business vision and leadership.",
+      "wordCountA": 21,
+      "wordCountB": 41,
       "phrasesA": [
         {
           "id": "p1",
-          "en": "In 1904, Peter and his son, A.P. Møller,",
-          "enStress": "In **1904**, Peter and his son, **A.P. Møller**,",
-          "pron": "In NAIN-tin âu FO, PI-tơ èn hít xăn, Ây-Pi MƠ-lơ,",
-          "vi": "Năm 1904, Peter cùng con trai là A.P. Møller,",
-          "pauseAfterSec": 0.2,
-          "pauseLabel": "Đọc chậm rõ tên riêng"
+          "en": "In 1904, Peter and his son, A.P. Møller, founded Steamship Company Svendborg—",
+          "enStress": "In **1904**, **Peter** and his son, **A.P. Møller**, founded **Steamship Company Svendborg**—",
+          "pron": "In NAIN-tin âu FO, PI-tơ èn hít xăn, Ây-Pi MƠ-lơ, PHAON-địt X-TIM-síp CĂM-pơ-ni XVEN-boóc —",
+          "vi": "Năm 1904, Peter cùng con trai A.P. Møller thành lập Công ty Tàu hơi nước Svendborg —",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Đọc chậm rõ hai tên riêng Đan Mạch"
         },
         {
           "id": "p2",
-          "en": "founded Steamship Company Svendborg...",
-          "enStress": "founded **Steamship Company Svendborg**...",
-          "pron": "PHAON-địt X-TIM-síp CĂM-pơ-ni XVEN-boóc...",
-          "vi": "đã thành lập Công ty Tàu hơi nước Svendborg...",
-          "pauseAfterSec": 0.3,
-          "pauseLabel": "Bấm → NGAY để kéo lá cờ công ty 1904"
+          "en": "combining a father's sea experience with a son's business vision.",
+          "enStress": "combining a **father's sea experience** with a **son's business vision**.",
+          "pron": "cờm-BAI-ning ờ PHA-đơ-z xi ik-XPIA-ri-ần-x uýt ờ XĂN-z BÍ-z-nịt-x VÍ-jần.",
+          "vi": "kết hợp kinh nghiệm đi biển của người cha với tầm nhìn kinh doanh của người con.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Bấm → kéo lá cờ công ty 1904"
         }
       ],
       "phrasesB": [
         {
           "id": "p1",
-          "en": "In 1904, Peter and his son, A.P. Møller, founded Steamship Company Svendborg...",
-          "enStress": "In **1904**, Peter and his son, **A.P. Møller**, founded **Steamship Company Svendborg**...",
-          "pron": "In NAIN-tin âu FO, PI-tơ èn hít xăn, Ây-Pi MƠ-lơ, PHAON-địt X-TIM-síp CĂM-pơ-ni XVEN-boóc...",
-          "vi": "Năm 1904, Peter và con trai A.P. Møller lập Công ty Tàu hơi nước Svendborg...",
+          "en": "Eighteen years later, in 1904, Peter joined forces with his son, A.P. Møller, to found Steamship Company Svendborg—",
+          "enStress": "In **1904**, **Peter** joined forces with his son, **A.P. Møller**, to found **Steamship Company Svendborg**—",
+          "pron": "ÂY-tin dia-z LÂY-tơ, in NAIN-tin âu FO, PI-tơ joi-nđ FO-xịt-z uýt hít xăn, Ây-Pi MƠ-lơ, tu PHAON-đ X-TIM-síp CĂM-pơ-ni XVEN-boóc —",
+          "vi": "18 năm sau, năm 1904, Peter cùng con trai A.P. Møller lập Công ty Tàu hơi nước Svendborg —",
           "pauseAfterSec": 0.3,
-          "pauseLabel": "Bấm → kéo cờ công ty"
+          "pauseLabel": "Chốt tên công ty tiền thân của Maersk"
+        },
+        {
+          "id": "p2",
+          "en": "the precursor to today's A.P. Møller – Mærsk.",
+          "enStress": "the precursor to today's **A.P. Møller – Mærsk**.",
+          "pron": "đờ pri-CƠ-xơ tu tờ-ĐÂY-z Ây-Pi MƠ-lơ Mơ-sk.",
+          "vi": "tiền thân của tập đoàn A.P. Møller – Mærsk ngày nay.",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Hướng mắt vào hai dòng vai trò cha & con"
+        },
+        {
+          "id": "p3",
+          "en": "Peter brought decades of maritime and steamship experience; A.P. Møller brought modern business vision and leadership.",
+          "enStress": "**Peter** brought maritime **experience**; **A.P. Møller** brought **business vision and leadership**.",
+          "pron": "PI-tơ bro-t ĐÉ-kây-đz ợp ME-ri-tai-m èn X-TIM-síp ik-XPIA-ri-ần-x; Ây-Pi MƠ-lơ bro-t MO-đần BÍ-z-nịt-x VÍ-jần èn LI-đơ-síp.",
+          "vi": "Peter đóng góp kinh nghiệm hàng hải và tàu hơi nước; A.P. Møller đóng góp tầm nhìn và năng lực điều hành.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Bấm → lá cờ công ty tung bay"
         }
       ],
       "stress": "1904 — A.P. MØLLER — STEAMSHIP COMPANY SVENDBORG",
-      "visualDescription": "Ảnh tư liệu lịch sử cảng Svendborg (c. 1900) & chân dung Thuyền trưởng Peter Mærsk Møller, hiện năm '1904 · Steamship Company Svendborg' (chưa kéo cờ công ty).",
+      "visualDescription": "Ảnh tư liệu cảng Svendborg c.1900 & chân dung Peter c.1914 (trái), hiện rõ '1904 / Steamship Company Svendborg / Precursor to A.P. Møller – Mærsk' cùng 2 dòng vai trò: Father Peter (Maritime & steamship experience) & Son A.P. Møller (Business vision & company leadership).",
       "actionSummary": "[CLICK] → [WAIT 0.5s] → [SPEAK] đọc chậm, rõ 2 tên riêng Đan Mạch → [NEXT]",
       "revealSec": 2.6,
       "waitSec": 0.5,
       "pauseSec": 0.3,
-      "intendedSpeakingSecA": 6.0,
-      "intendedSpeakingSecB": 6.0,
-      "targetDurationA": 7,
-      "targetDurationB": 7,
+      "intendedSpeakingSecA": 9.3,
+      "intendedSpeakingSecB": 18.2,
+      "targetDurationA": 9,
+      "targetDurationB": 15,
       "nextAction": "Bấm [→] ngay sau '...Svendborg...' để chuyển sang lá cờ vải len 1904 tung bay.",
       "pauseGuidance": "Đọc rõ 'A.P. Møller' và 'Svendborg' rồi bấm chuyển ngay để kéo lá cờ công ty lên.",
       "recovery": {
@@ -1238,57 +1519,75 @@
       "chapterIndex": 4,
       "chapter": "CHAPTER 04 — FROM MEMORY TO IDENTITY",
       "chapterVi": "CHƯƠNG 04 — TỪ KÝ ỨC ĐẾN BẢN SẮC",
-      "title": "From Personal Memory to Company Identity",
-      "keywordCue": "Company flag · Personal → Shared identity",
-      "actualBeatIndex": 12,
+      "title": "From Personal Hope to Company Identity",
+      "keywordCue": "1904 House Flag · Sky Star -> LAURA -> Flag -> Maersk",
+      "actualBeatIndex": 13,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 12,
-      "englishScriptA": "...and raised the star as their company flag. Personal memory became shared identity.",
-      "englishScriptB": "...raising the star as their company flag—personal memory became shared identity.",
-      "wordCountA": 13,
-      "wordCountB": 12,
+      "verBIndex": 13,
+      "englishScriptA": "They adopted Peter's star as their official company flag. From personal hope, it became company identity.",
+      "englishScriptB": "When the new company needed an official house flag, they chose Peter's star. What began as one star in an overcast sky moved onto LAURA's funnel in 1886, then onto the 1904 company flag—turning personal hope into Maersk's lasting company identity.",
+      "wordCountA": 16,
+      "wordCountB": 41,
       "phrasesA": [
         {
           "id": "p1",
-          "en": "...and raised the star as their company flag.",
-          "enStress": "...and raised the star as their **company flag**.",
-          "pron": "...èn RÂY-zđ đờ STA ẹt-z đe CĂM-pơ-ni f-lẹg.",
-          "vi": "...và kéo ngôi sao làm lá cờ công ty.",
-          "pauseAfterSec": 0.3,
-          "pauseLabel": "Nhìn lá cờ vải len tung bay"
+          "en": "They adopted Peter's star as their official company flag.",
+          "enStress": "They adopted **Peter's star** as their **official company flag**.",
+          "pron": "Đây ơ-ĐÓP-tịt PI-tơ-z STA ẹt-z đe ơ-PHÍ-sồ CĂM-pơ-ni f-lẹg.",
+          "vi": "Họ chọn ngôi sao của Peter làm lá cờ chính thức của công ty.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Đón lá cờ vải len tung bay trên bầu trời Svendborg"
         },
         {
           "id": "p2",
-          "en": "Personal memory became shared identity.",
-          "enStress": "**Personal memory** became **shared identity**.",
-          "pron": "PƠ-xờ-nồ ME-mơ-ri bi-KÂY-m se-đ ai-ĐEN-tơ-ti.",
-          "vi": "Ký ức cá nhân đã trở thành bản sắc chung.",
+          "en": "From personal hope, it became company identity.",
+          "enStress": "From **personal hope**, it became **company identity**.",
+          "pron": "Phrọm PƠ-xờ-nồ HÂU-p, ít bi-KÂY-m CĂM-pơ-ni ai-ĐEN-tơ-ti.",
+          "vi": "Từ niềm hy vọng cá nhân, nó trở thành bản sắc của cả một tập đoàn.",
           "pauseAfterSec": 0.7,
-          "pauseLabel": "NGHỈ 0.7s — chuyển sang phần trọng tâm LOGISTICS (Ch.5)!"
+          "pauseLabel": "NGHỈ 0.7s — chuyển sang Chương V: Thay đổi Logistics"
         }
       ],
       "phrasesB": [
         {
           "id": "p1",
-          "en": "...raising the star as their company flag—personal memory became shared identity.",
-          "enStress": "...raising the star as their **company flag**—**personal memory** became **shared identity**.",
-          "pron": "...RÂY-zing đờ STA ẹt-z đe CĂM-pơ-ni f-lẹg — PƠ-xờ-nồ ME-mơ-ri bi-KÂY-m se-đ ai-ĐEN-tơ-ti.",
-          "vi": "...kéo ngôi sao làm hiệu kỳ công ty — ký ức cá nhân trở thành bản sắc chung.",
+          "en": "When the new company needed an official house flag, they chose Peter's star.",
+          "enStress": "When the new company needed an **official house flag**, they chose **Peter's star**.",
+          "pron": "Uen đờ niu CĂM-pơ-ni NI-địt ần ơ-PHÍ-sồ hao-x f-lẹg, đây châu-z PI-tơ-z STA.",
+          "vi": "Khi công ty mới cần hiệu kỳ chính thức, họ chọn ngôi sao của Peter.",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Khớp hiệu ứng chuyển chất liệu từ sắt 1886 sang vải len 1904"
+        },
+        {
+          "id": "p2",
+          "en": "What began as one star in an overcast sky moved onto LAURA's funnel in 1886, then onto the 1904 company flag—",
+          "enStress": "One **sky star** moved onto **LAURA's funnel** in **1886**, then onto the **1904 company flag**—",
+          "pron": "Oắt bi-GEN ẹt-z oăn STA in ần ÂU-vơ-cát-xt x-cai mu-vđ on-tu LO-rơ-z PHĂ-nồ in ÂY-tin ÂY-ti XÍK-x, đen on-tu đờ NAIN-tin âu FO CĂM-pơ-ni f-lẹg —",
+          "vi": "Bắt đầu từ một vì sao trên bầu trời mây, bước lên ống khói tàu LAURA 1886, rồi lên lá cờ công ty 1904 —",
+          "pauseAfterSec": 0.3,
+          "pauseLabel": "Khớp chuỗi 4 bước Sky Star -> LAURA -> Flag -> Maersk"
+        },
+        {
+          "id": "p3",
+          "en": "turning personal hope into Maersk's lasting company identity.",
+          "enStress": "turning **personal hope** into Maersk's lasting **company identity**.",
+          "pron": "TƠ-ning PƠ-xờ-nồ HÂU-p in-tu MƠ-sk-x LÁT-xting CĂM-pơ-ni ai-ĐEN-tơ-ti.",
+          "vi": "biến niềm hy vọng cá nhân thành bản sắc trường tồn của Maersk.",
           "pauseAfterSec": 0.7,
-          "pauseLabel": "NGHỈ 0.7s — bấm → Chương V Logistics"
+          "pauseLabel": "NGHỈ 0.7s — bước sang Chương V Logistics"
         }
       ],
       "stress": "COMPANY FLAG — PERSONAL MEMORY — SHARED IDENTITY",
-      "visualDescription": "Cận cảnh thớ vải len ngôi sao (0.6s) lùi ra lá cờ công ty xanh dương mang ngôi sao 7 cánh tung bay trên cột cờ cảng Svendborg (3.2s) cùng câu 'From personal memory to shared identity.'",
+      "visualDescription": "Lá cờ len 1904 tung bay tại cảng Svendborg kèm dòng kết 'From personal hope to company identity.' và chuỗi liên kết 4 bước: 'Sky Star → 1886 LAURA Funnel → 1904 House Flag → Maersk'.",
       "actionSummary": "[CLICK] → [WAIT 0.7s] khi lá cờ tung bay → [SPEAK] nhấn rõ sự chuyển hóa thành bản sắc → [PAUSE 0.7s] → [NEXT]",
       "revealSec": 3.2,
       "waitSec": 0.7,
       "pauseSec": 0.7,
-      "intendedSpeakingSecA": 6.0,
-      "intendedSpeakingSecB": 5.5,
+      "intendedSpeakingSecA": 7.1,
+      "intendedSpeakingSecB": 18.2,
       "targetDurationA": 8,
-      "targetDurationB": 7,
+      "targetDurationB": 14,
       "nextAction": "Bấm [→] để bước vào Chương V — Changing with the World (Bản đồ vận tải biển).",
       "pauseGuidance": "Ngừng 0.7s sau 'shared identity.' — ranh giới rõ giữa phần CÂU CHUYỆN CẢM XÚC (Ch. 1–4) và phần NGHIỆP VỤ LOGISTICS (Ch. 5)!",
       "recovery": {
@@ -1319,16 +1618,16 @@
       "chapterIndex": 5,
       "chapter": "CHAPTER 05 — CHANGING WITH THE WORLD",
       "chapterVi": "CHƯƠNG 05 — THAY ĐỔI CÙNG THẾ GIỚI (TRỌNG TÂM LOGISTICS)",
-      "title": "Demand-Driven Tramp Shipping (Before 1928) [VER A ONLY]",
+      "title": "Demand-Driven Tramp Shipping (Before 1928)",
       "keywordCue": "Tramp shipping · No fixed routes",
-      "actualBeatIndex": 13,
+      "actualBeatIndex": 14,
       "versionA": true,
-      "versionB": false,
-      "verBIndex": null,
+      "versionB": true,
+      "verBIndex": 14,
       "englishScriptA": "Early on, Maersk ran tramp shipping—no fixed routes, sailing wherever cargo demand appeared.",
-      "englishScriptB": "",
-      "wordCountA": 14,
-      "wordCountB": 0,
+      "englishScriptB": "Now let us see how Maersk evolved in global logistics. In its early decades, shipping operated as tramp shipping—no fixed routes and no fixed timetables, sailing wherever spot cargo demand appeared.",
+      "wordCountA": 13,
+      "wordCountB": 31,
       "phrasesA": [
         {
           "id": "p1",
@@ -1349,17 +1648,36 @@
           "pauseLabel": "Bấm → tuyến định tuyến 1928"
         }
       ],
-      "phrasesB": [],
+      "phrasesB": [
+        {
+          "id": "p1",
+          "en": "Now let us see how Maersk evolved in global logistics.",
+          "enStress": "Now let us see how Maersk evolved in global logistics.",
+          "pron": "Ơ-li on, MƠ-sk ren TRẸMP SÍP-ping — nâu PHÍK-xt rao-tx, XÂY-ling ue-É-vơ CA-gâu đi-MEN-đ ơ-PIA-đ.",
+          "vi": "Ban đầu, Maersk vận hành tàu chuyến (tramp shipping) — không có tuyến cố định, chạy tới nơi nào có nhu cầu hàng hóa.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Ngắt nhịp tự nhiên"
+        },
+        {
+          "id": "p2",
+          "en": "In its early decades, shipping operated as tramp shipping—no fixed routes and no fixed timetables, sailing wherever spot cargo demand appeared.",
+          "enStress": "In its early decades, shipping operated as tramp shipping—no fixed routes and no fixed timetables, sailing wherever spot cargo demand appeared.",
+          "pron": "(Đọc tự nhiên theo nhịp Workshop)",
+          "vi": "Mở rộng bối cảnh Workshop",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
+        }
+      ],
       "stress": "TRAMP SHIPPING — NO FIXED ROUTES — CARGO DEMAND",
       "visualDescription": "Bản đồ hàng hải cổ hiển thị các đường đi đứt nét ngoằn ngoèo, không cố định ('Demand-Driven Tramp Shipping / No fixed route · No regular timetable').",
       "actionSummary": "[CLICK] → [WAIT 0.3s] → [SPEAK] giải thích bản chất tramp shipping → [NEXT] *(Deck tự bỏ qua nhịp này ở chế độ Version B)*",
       "revealSec": 1.9,
       "waitSec": 0.3,
       "pauseSec": 0.3,
-      "intendedSpeakingSecA": 6.5,
-      "intendedSpeakingSecB": 0,
+      "intendedSpeakingSecA": 5.8,
+      "intendedSpeakingSecB": 13.8,
       "targetDurationA": 7,
-      "targetDurationB": 0,
+      "targetDurationB": 12,
       "nextAction": "Bấm [→] ngay sau '...demand appeared.' để mở tuyến đường định tuyến 1928.",
       "pauseGuidance": "Ngừng nhẹ 0.3s sau 'tramp shipping—' để giảng viên nghe rõ định nghĩa nghiệp vụ.",
       "recovery": {
@@ -1400,14 +1718,14 @@
       "chapterVi": "CHƯƠNG 05 — THAY ĐỔI CÙNG THẾ GIỚI (TRỌNG TÂM LOGISTICS)",
       "title": "1928 — From Tramp to Scheduled Liner Shipping",
       "keywordCue": "1928 · Ford · Tramp → Scheduled Liner",
-      "actualBeatIndex": 14,
+      "actualBeatIndex": 15,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 13,
+      "verBIndex": 15,
       "englishScriptA": "In 1928, an agreement with Ford Motor Company moved Maersk from tramp to scheduled liner shipping.",
-      "englishScriptB": "In 1928, an agreement with Ford moved Maersk from irregular tramp voyages to scheduled liner shipping.",
+      "englishScriptB": "In 1928, an agreement with Ford Motor Company marked a structural shift: moving from irregular tramp voyages to scheduled liner service—a planned, repeating trans-Pacific route.",
       "wordCountA": 16,
-      "wordCountB": 16,
+      "wordCountB": 25,
       "phrasesA": [
         {
           "id": "p1",
@@ -1431,12 +1749,12 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "In 1928, an agreement with Ford moved Maersk from irregular tramp voyages to scheduled liner shipping.",
-          "enStress": "In **1928**, an agreement with **Ford** moved Maersk from irregular **tramp** voyages to **scheduled liner shipping**.",
-          "pron": "In NAIN-tin TUEN-ti ÂYT, ần ơ-GRI-mần-t uýt PHO-đ mu-vđ MƠ-sk phrọm i-RE-giu-lơ TRẸMP VOI-ij-ịt tu XKÉ-chuồ-đ LAI-nơ SÍP-ping.",
-          "vi": "Năm 1928, thỏa thuận với Ford đưa Maersk từ tàu chuyến sang tàu định tuyến.",
-          "pauseAfterSec": 0.4,
-          "pauseLabel": "Bấm → lịch trình đều đặn"
+          "en": "In 1928, an agreement with Ford Motor Company marked a structural shift: moving from irregular tramp voyages to scheduled liner service—a planned, repeating trans-Pacific route.",
+          "enStress": "In 1928, an agreement with Ford Motor Company marked a structural shift: moving from irregular tramp voyages to scheduled liner service—a planned, repeating trans-Pacific route.",
+          "pron": "In NAIN-tin TUEN-ti ÂYT, ần ơ-GRI-mần-t uýt PHO-đ MÂU-tơ CĂM-pơ-ni mu-vđ MƠ-sk phrọm TRẸMP tu XKÉ-chuồ-đ LAI-nơ SÍP-ping.",
+          "vi": "Năm 1928, một thỏa thuận với hãng Ford Motor Company đã đưa Maersk chuyển từ tàu chuyến sang vận tải tàu định tuyến.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "1928 — FORD MOTOR COMPANY — TRAMP — SCHEDULED LINER SHIPPING",
@@ -1445,10 +1763,10 @@
       "revealSec": 2.4,
       "waitSec": 0.6,
       "pauseSec": 0.4,
-      "intendedSpeakingSecA": 7.4,
-      "intendedSpeakingSecB": 7.4,
+      "intendedSpeakingSecA": 7.1,
+      "intendedSpeakingSecB": 11.1,
       "targetDurationA": 8,
-      "targetDurationB": 8,
+      "targetDurationB": 12,
       "nextAction": "Bấm [→] để chuyển sang cảnh cảng gạch thập niên 1920 & lịch trình khởi hành đều đặn.",
       "pauseGuidance": "Nhấn rõ cụm 'scheduled liner shipping' — từ khóa điểm cộng của môn English for Logistics.",
       "recovery": {
@@ -1498,14 +1816,14 @@
       "chapterVi": "CHƯƠNG 05 — THAY ĐỔI CÙNG THẾ GIỚI (TRỌNG TÂM LOGISTICS)",
       "title": "Predictable Routes & Timetables",
       "keywordCue": "Fixed routes · Timetables · Plan reliably",
-      "actualBeatIndex": 15,
+      "actualBeatIndex": 16,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 14,
+      "verBIndex": 16,
       "englishScriptA": "Fixed routes and regular timetables helped customers plan their supply chains reliably.",
-      "englishScriptB": "Fixed routes and timetables let customers plan shipments reliably.",
+      "englishScriptB": "Scheduled timetables transformed shipping from ad-hoc transport into a dependable supply chain, letting industrial customers plan manufacturing and inventory reliably.",
       "wordCountA": 12,
-      "wordCountB": 9,
+      "wordCountB": 20,
       "phrasesA": [
         {
           "id": "p1",
@@ -1529,12 +1847,12 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "Fixed routes and timetables let customers plan shipments reliably.",
-          "enStress": "**Fixed routes** and **timetables** let customers plan shipments **reliably**.",
-          "pron": "PHÍK-xt rao-tx èn THAI-m TÂY-bồ-z lét CẮT-xtơ-mơ-z p-len SÍP-mần-tx ri-LAI-ơ-b-li.",
-          "vi": "Tuyến cố định và lịch trình giúp khách hàng lập kế hoạch vận chuyển tin cậy.",
-          "pauseAfterSec": 0.5,
-          "pauseLabel": "Bấm → hàng rời break-bulk"
+          "en": "Scheduled timetables transformed shipping from ad-hoc transport into a dependable supply chain, letting industrial customers plan manufacturing and inventory reliably.",
+          "enStress": "Scheduled timetables transformed shipping from ad-hoc transport into a dependable supply chain, letting industrial customers plan manufacturing and inventory reliably.",
+          "pron": "PHÍK-xt rao-tx èn RE-giu-lơ THAI-m TÂY-bồ-z heo-pt CẮT-xtơ-mơ-z p-len đe xờ-P-LAI chây-nz ri-LAI-ơ-b-li.",
+          "vi": "Các tuyến đường cố định và lịch trình đều đặn giúp khách hàng lập kế hoạch chuỗi cung ứng một cách đáng tin cậy.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "FIXED ROUTES — REGULAR TIMETABLES — SUPPLY CHAINS — RELIABLY",
@@ -1543,10 +1861,10 @@
       "revealSec": 1.8,
       "waitSec": 0.4,
       "pauseSec": 0.5,
-      "intendedSpeakingSecA": 5.5,
-      "intendedSpeakingSecB": 4.1,
+      "intendedSpeakingSecA": 5.3,
+      "intendedSpeakingSecB": 8.9,
       "targetDurationA": 6,
-      "targetDurationB": 5,
+      "targetDurationB": 10,
       "nextAction": "Bấm [→] để hiện lưới hàng rời (Break-Bulk Cargo) đang được cẩu từng mẻ.",
       "pauseGuidance": "Dừng nhẹ 0.5s sau 'reliably.' rồi bấm sang vấn đề lớn tiếp theo: hàng rời break-bulk.",
       "recovery": {
@@ -1569,14 +1887,14 @@
       "chapterVi": "CHƯƠNG 05 — THAY ĐỔI CÙNG THẾ GIỚI (TRỌNG TÂM LOGISTICS)",
       "title": "Break-Bulk Cargo — The Handling Bottleneck",
       "keywordCue": "Break-bulk · Piece by piece · Slow/damage",
-      "actualBeatIndex": 16,
+      "actualBeatIndex": 17,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 15,
+      "verBIndex": 17,
       "englishScriptA": "Before containers, break-bulk cargo—crates, sacks, barrels—was handled piece by piece: slow, costly, and easy to damage.",
-      "englishScriptB": "Before containers, break-bulk cargo was handled piece by piece—slow, costly, and easy to damage.",
-      "wordCountA": 18,
-      "wordCountB": 15,
+      "englishScriptB": "Yet even with liner schedules, cargo handling remained slow. Before containers, break-bulk cargo—sacks, crates, and barrels—had to be lifted and stowed piece by piece at every single port.",
+      "wordCountA": 16,
+      "wordCountB": 28,
       "phrasesA": [
         {
           "id": "p1",
@@ -1609,21 +1927,21 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "Before containers, break-bulk cargo was handled piece by piece—",
-          "enStress": "Before containers, **break-bulk cargo** was handled **piece by piece**—",
-          "pron": "Bi-FO cần-TÂY-nơ-z, BRÂY-k băo-k CA-gâu uơ-z HEN-đồ-đ PÍT-x bai PÍT-x —",
-          "vi": "Trước container, hàng rời phải xử lý từng kiện một —",
-          "pauseAfterSec": 0.2,
-          "pauseLabel": "Ngắt ngắn"
+          "en": "Yet even with liner schedules, cargo handling remained slow.",
+          "enStress": "Yet even with liner schedules, cargo handling remained slow.",
+          "pron": "Bi-FO cần-TÂY-nơ-z, BRÂY-k băo-k CA-gâu — c-rây-tx, xẹk-x, BE-rồ-z — uơ-z HEN-đồ-đ PÍT-x bai PÍT-x: X-LÂU, CÓT-xt-li, èn I-zi tu ĐE-mij.",
+          "vi": "Trước khi có container, hàng rời (break-bulk) như thùng gỗ, bao tải, thùng phuy — phải bốc xếp từng kiện một: chậm, tốn kém và dễ hư hại.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Ngắt nhịp tự nhiên"
         },
         {
           "id": "p2",
-          "en": "slow, costly, and easy to damage.",
-          "enStress": "**slow**, **costly**, and easy to **damage**.",
-          "pron": "X-LÂU, CÓT-xt-li, èn I-zi tu ĐE-mij.",
-          "vi": "chậm, tốn kém và dễ hư hại.",
-          "pauseAfterSec": 0.3,
-          "pauseLabel": "Bấm → lắp ráp container"
+          "en": "Before containers, break-bulk cargo—sacks, crates, and barrels—had to be lifted and stowed piece by piece at every single port.",
+          "enStress": "Before containers, break-bulk cargo—sacks, crates, and barrels—had to be lifted and stowed piece by piece at every single port.",
+          "pron": "(Đọc tự nhiên theo nhịp Workshop)",
+          "vi": "Mở rộng bối cảnh Workshop",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "BREAK-BULK CARGO — PIECE BY PIECE — SLOW — COSTLY — DAMAGE",
@@ -1632,10 +1950,10 @@
       "revealSec": 2.65,
       "waitSec": 0.5,
       "pauseSec": 0.3,
-      "intendedSpeakingSecA": 8.3,
-      "intendedSpeakingSecB": 6.9,
+      "intendedSpeakingSecA": 7.1,
+      "intendedSpeakingSecB": 12.4,
       "targetDurationA": 9,
-      "targetDurationB": 8,
+      "targetDurationB": 11,
       "nextAction": "Bấm [→] NGAY KHI dứt chữ '...damage.' để kích hoạt hoạt cảnh lắp ráp container thông minh!",
       "pauseGuidance": "Nói rõ 3 tính từ 'slow, costly, and easy to damage' có ngắt nhịp nhẹ giữa từng từ.",
       "recovery": {
@@ -1668,14 +1986,14 @@
       "chapterVi": "CHƯƠNG 05 — THAY ĐỔI CÙNG THẾ GIỚI (TRỌNG TÂM LOGISTICS)",
       "title": "1975 — Containerisation & Standardisation",
       "keywordCue": "1975 · Containerisation · Standardisation · Adrian Mærsk",
-      "actualBeatIndex": 17,
+      "actualBeatIndex": 18,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 16,
+      "verBIndex": 18,
       "englishScriptA": "Containerisation solved this through standardisation—one uniform steel box. In 1975, Maersk launched containerised service aboard Adrian Mærsk.",
-      "englishScriptB": "Containerisation solved this through standardisation. In 1975, Maersk launched containerised service aboard Adrian Mærsk.",
-      "wordCountA": 18,
-      "wordCountB": 14,
+      "englishScriptB": "Standardised steel containers solved that bottleneck by grouping loose cargo into one uniform modular box. In 1975, Maersk launched its first fully containerised service aboard Adrian Mærsk.",
+      "wordCountA": 17,
+      "wordCountB": 27,
       "phrasesA": [
         {
           "id": "p1",
@@ -1708,21 +2026,21 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "Containerisation solved this through standardisation.",
-          "enStress": "**Containerisation** solved this through **standardisation**.",
-          "pron": "Cần-TÂY-nơ-rai-ZÂY-sần XÓL-vđ đít thru xten-đơ-đai-ZÂY-sần.",
-          "vi": "Container hóa giải quyết vấn đề bằng tiêu chuẩn hóa.",
-          "pauseAfterSec": 0.6,
-          "pauseLabel": "Đón ảnh tàu Adrian Mærsk hiện ra"
+          "en": "Standardised steel containers solved that bottleneck by grouping loose cargo into one uniform modular box.",
+          "enStress": "Standardised steel containers solved that bottleneck by grouping loose cargo into one uniform modular box.",
+          "pron": "Cần-TÂY-nơ-rai-ZÂY-sần XÓL-vđ đít thru xten-đơ-đai-ZÂY-sần — oăn DIU-ni-pho-ơm xtil bók-x. In NAIN-tin XÉ-vần-ti PHAIV, MƠ-sk LON-cht cần-TÂY-nơ-rai-zđ XƠ-vịt ơ-BO-đ ÂY-đri-ần Mơ-sk.",
+          "vi": "Container hóa giải quyết nút thắt này nhờ tiêu chuẩn hóa — một chiếc hộp thép thống nhất. Năm 1975, Maersk khai trương dịch vụ container trên tàu Adrian Mærsk.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Ngắt nhịp tự nhiên"
         },
         {
           "id": "p2",
-          "en": "In 1975, Maersk launched containerised service aboard Adrian Mærsk.",
-          "enStress": "In **1975**, Maersk launched **containerised service** aboard **Adrian Mærsk**.",
-          "pron": "In NAIN-tin XÉ-vần-ti PHAIV, MƠ-sk LON-cht cần-TÂY-nơ-rai-zđ XƠ-vịt ơ-BO-đ ÂY-đri-ần Mơ-sk.",
-          "vi": "Năm 1975, Maersk khai trương dịch vụ container trên tàu Adrian Mærsk.",
-          "pauseAfterSec": 0.4,
-          "pauseLabel": "Bấm → Sealed Steel Unit"
+          "en": "In 1975, Maersk launched its first fully containerised service aboard Adrian Mærsk.",
+          "enStress": "In 1975, Maersk launched its first fully containerised service aboard Adrian Mærsk.",
+          "pron": "(Đọc tự nhiên theo nhịp Workshop)",
+          "vi": "Mở rộng bối cảnh Workshop",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "CONTAINERISATION — STANDARDISATION — ONE UNIFORM STEEL BOX — 1975 — ADRIAN MÆRSK",
@@ -1731,10 +2049,10 @@
       "revealSec": 7.95,
       "waitSec": 0.8,
       "pauseSec": 0.4,
-      "intendedSpeakingSecA": 8.3,
-      "intendedSpeakingSecB": 6.5,
+      "intendedSpeakingSecA": 7.6,
+      "intendedSpeakingSecB": 12.0,
       "targetDurationA": 10,
-      "targetDurationB": 10,
+      "targetDurationB": 12,
       "nextAction": "Bấm [→] sau '...Adrian Mærsk.' để bật mô phỏng 3D 385 containers (Ver A) hoặc Sealed Steel Unit (Ver B).",
       "pauseGuidance": "Nói vế 1 khi container đang lắp ráp (0.8–5.0s); nói 'In 1975...' đúng khi ảnh tàu Adrian Mærsk hiện lên (6.5–8.0s)!",
       "recovery": {
@@ -1789,16 +2107,16 @@
       "chapterIndex": 5,
       "chapter": "CHAPTER 05 — CHANGING WITH THE WORLD",
       "chapterVi": "CHƯƠNG 05 — THAY ĐỔI CÙNG THẾ GIỚI (TRỌNG TÂM LOGISTICS)",
-      "title": "385 Containers — First Inaugural Voyage Scale [VER A ONLY]",
+      "title": "385 Containers — First Inaugural Voyage Scale",
       "keywordCue": "5 Sept 1975 · 385 containers (NOT TEU!)",
-      "actualBeatIndex": 18,
+      "actualBeatIndex": 19,
       "versionA": true,
-      "versionB": false,
-      "verBIndex": null,
+      "versionB": true,
+      "verBIndex": 19,
       "englishScriptA": "On that first voyage in 1975, Adrian Mærsk carried 385 containers—scaling one standard unit across a whole vessel.",
-      "englishScriptB": "",
-      "wordCountA": 19,
-      "wordCountB": 0,
+      "englishScriptB": "On its inaugural voyage on 5 September 1975, Adrian Mærsk departed with 385 containers—a breakthrough in modular shipping scale that paved the way for modern mega-vessels.",
+      "wordCountA": 18,
+      "wordCountB": 26,
       "phrasesA": [
         {
           "id": "p1",
@@ -1828,17 +2146,27 @@
           "pauseLabel": "Chờ số 385 hiện rõ trên ảnh tàu → bấm →"
         }
       ],
-      "phrasesB": [],
+      "phrasesB": [
+        {
+          "id": "p1",
+          "en": "On its inaugural voyage on 5 September 1975, Adrian Mærsk departed with 385 containers—a breakthrough in modular shipping scale that paved the way for modern mega-vessels.",
+          "enStress": "On its inaugural voyage on 5 September 1975, Adrian Mærsk departed with 385 containers—a breakthrough in modular shipping scale that paved the way for modern mega-vessels.",
+          "pron": "On đát phơ-xt VOI-ij in NAIN-tin XÉ-vần-ti PHAIV, ÂY-đri-ần Mơ-sk KE-ri-đ THRI HĂN-đrợt èn ÂY-ti PHAIV cần-TÂY-nơ-z — X-KÂY-ling oăn XTEN-đơ-đ DIU-nịt ơ-CRÓ-x ờ hâu-l VÉ-xồ.",
+          "vi": "Trên chuyến hải trình đầu tiên năm 1975 đó, tàu Adrian Mærsk đã chở 385 container — mở rộng một đơn vị tiêu chuẩn ra toàn bộ con tàu.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
+        }
+      ],
       "stress": "FIRST VOYAGE — 385 CONTAINERS — ONE STANDARD UNIT — VESSEL",
       "visualDescription": "Mô phỏng 3D ngay từ giây 0: 1 container trong khoang Bay 4 → máy quay lùi dần qua mặt cắt hầm hàng đầy container xếp chồng → hiện đủ 385 containers trên tàu (5.0s) → khớp sang ảnh Adrian Mærsk & con số lớn '385 CONTAINERS · INAUGURAL VOYAGE CARGO' (6.5s).",
       "actionSummary": "[CLICK] → [WAIT 0.9s] để máy quay lùi ra hầm hàng 3D → [SPEAK] giải thích CHÍNH XÁC con số 385 (chuyến đầu tiên, KHÔNG nói TEU hay kỷ lục!) → [NEXT]",
       "revealSec": 6.5,
       "waitSec": 0.9,
       "pauseSec": 0.4,
-      "intendedSpeakingSecA": 8.8,
-      "intendedSpeakingSecB": 0,
+      "intendedSpeakingSecA": 8.0,
+      "intendedSpeakingSecB": 11.6,
       "targetDurationA": 10,
-      "targetDurationB": 0,
+      "targetDurationB": 11,
       "nextAction": "Bấm [→] sau khi con số 385 hiện trọn vẹn trên ảnh tàu Adrian Mærsk.",
       "pauseGuidance": "Chú ý học thuật: nói rõ '385 containers' (KHÔNG nói '385 TEU' hay 'max capacity'). Đợi số 385 hiện rõ (6.5s) rồi bấm.",
       "recovery": {
@@ -1888,14 +2216,14 @@
       "chapterVi": "CHƯƠNG 05 — THAY ĐỔI CÙNG THẾ GIỚI (TRỌNG TÂM LOGISTICS)",
       "title": "One Sealed Standardised Steel Unit",
       "keywordCue": "Sealed · Protected · Standardised steel unit",
-      "actualBeatIndex": 19,
+      "actualBeatIndex": 20,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 17,
+      "verBIndex": 20,
       "englishScriptA": "Once packed, goods stayed sealed and protected inside one standardised steel unit.",
-      "englishScriptB": "Goods stayed sealed and protected inside one standardised steel unit.",
+      "englishScriptB": "Once loaded and locked inside a standardised steel container, goods stayed protected from damage, weather, and repeated manual handling from origin to destination.",
       "wordCountA": 12,
-      "wordCountB": 10,
+      "wordCountB": 23,
       "phrasesA": [
         {
           "id": "p1",
@@ -1919,12 +2247,12 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "Goods stayed sealed and protected inside one standardised steel unit.",
-          "enStress": "Goods stayed **sealed** and **protected** inside one **standardised steel unit**.",
-          "pron": "Gút-z xtây-đ XIL-đ èn prờ-TÉC-tịt in-XAI-đ oăn XTEN-đơ-đai-zđ xtil DIU-nịt.",
-          "vi": "Hàng hóa được niêm phong và bảo vệ trong một đơn vị thép tiêu chuẩn.",
-          "pauseAfterSec": 0.4,
-          "pauseLabel": "Bấm → cần cẩu cảng"
+          "en": "Once loaded and locked inside a standardised steel container, goods stayed protected from damage, weather, and repeated manual handling from origin to destination.",
+          "enStress": "Once loaded and locked inside a standardised steel container, goods stayed protected from damage, weather, and repeated manual handling from origin to destination.",
+          "pron": "Oăn-x pẹk-t, gút-z xtây-đ XIL-đ èn prờ-TÉC-tịt in-XAI-đ oăn XTEN-đơ-đai-zđ xtil DIU-nịt.",
+          "vi": "Một khi đã đóng hàng, hàng hóa được niêm phong và bảo vệ an toàn bên trong một đơn vị thép tiêu chuẩn.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "SEALED — PROTECTED — STANDARDISED STEEL UNIT",
@@ -1933,10 +2261,10 @@
       "revealSec": 2.5,
       "waitSec": 0.5,
       "pauseSec": 0.4,
-      "intendedSpeakingSecA": 5.5,
-      "intendedSpeakingSecB": 4.6,
+      "intendedSpeakingSecA": 5.3,
+      "intendedSpeakingSecB": 10.2,
       "targetDurationA": 7,
-      "targetDurationB": 6,
+      "targetDurationB": 10,
       "nextAction": "Bấm [→] sau '...steel unit.' để cần cẩu cảng nhấc chính container đó khỏi tàu.",
       "pauseGuidance": "Ngừng nhẹ 0.4s ngay khi cửa container khóa chốt xong.",
       "recovery": {
@@ -1969,14 +2297,14 @@
       "chapterVi": "CHƯƠNG 05 — THAY ĐỔI CÙNG THẾ GIỚI (TRỌNG TÂM LOGISTICS)",
       "title": "Intermodal Transfer — Ship to Port Crane",
       "keywordCue": "Intermodal · Ship → Port crane",
-      "actualBeatIndex": 20,
+      "actualBeatIndex": 21,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 18,
+      "verBIndex": 21,
       "englishScriptA": "This enabled intermodal transport: the same sealed container moves smoothly from ship to port crane...",
-      "englishScriptB": "With intermodal transport, one sealed container moves from ship to port crane...",
+      "englishScriptB": "That standardisation unlocked intermodal transport: the exact same sealed steel unit lifts seamlessly from vessel to port gantry crane without ever opening the cargo inside.",
       "wordCountA": 15,
-      "wordCountB": 12,
+      "wordCountB": 25,
       "phrasesA": [
         {
           "id": "p1",
@@ -2000,12 +2328,12 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "With intermodal transport, one sealed container moves from ship to port crane...",
-          "enStress": "With **intermodal transport**, one **sealed container** moves from **ship** to **port crane**...",
-          "pron": "Uýt IN-tơ-MÂU-đồ TREN-x-poót, oăn XIL-đ cần-TÂY-nơ mu-vz phrọm SÍP tu POÓT crây-n...",
-          "vi": "Với vận tải đa phương thức, một container niêm phong chuyển từ tàu sang cẩu cảng...",
-          "pauseAfterSec": 0.2,
-          "pauseLabel": "Bấm → xe tải & tàu hỏa"
+          "en": "That standardisation unlocked intermodal transport: the exact same sealed steel unit lifts seamlessly from vessel to port gantry crane without ever opening the cargo inside.",
+          "enStress": "That standardisation unlocked intermodal transport: the exact same sealed steel unit lifts seamlessly from vessel to port gantry crane without ever opening the cargo inside.",
+          "pron": "Đít i-NÂY-bồ-đ IN-tơ-MÂU-đồ TREN-x-poót: đờ xêm XIL-đ cần-TÂY-nơ mu-vz X-MU-đ-li phrọm SÍP tu POÓT crây-n...",
+          "vi": "Điều này mở ra vận tải đa phương thức: chính chiếc container niêm phong đó di chuyển trơn tru từ tàu biển sang cần cẩu cảng...",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "INTERMODAL TRANSPORT — SEALED CONTAINER — SHIP — PORT CRANE",
@@ -2014,10 +2342,10 @@
       "revealSec": 3.7,
       "waitSec": 0.4,
       "pauseSec": 0.2,
-      "intendedSpeakingSecA": 6.9,
-      "intendedSpeakingSecB": 5.5,
+      "intendedSpeakingSecA": 6.7,
+      "intendedSpeakingSecB": 11.1,
       "targetDurationA": 7,
-      "targetDurationB": 6,
+      "targetDurationB": 10,
       "nextAction": "Bấm [→] ngay sau '...port crane...' để container chạy tiếp trên xe đầu kéo và tàu hỏa!",
       "pauseGuidance": "Nói nối nhịp tự nhiên sang Beat 21 khi cần cẩu vừa hạ container xuống cầu cảng.",
       "recovery": {
@@ -2050,14 +2378,14 @@
       "chapterVi": "CHƯƠNG 05 — THAY ĐỔI CÙNG THẾ GIỚI (TRỌNG TÂM LOGISTICS)",
       "title": "Truck & Rail — Without Repacking",
       "keywordCue": "Truck & train · WITHOUT REPACKING",
-      "actualBeatIndex": 21,
+      "actualBeatIndex": 22,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 19,
+      "verBIndex": 22,
       "englishScriptA": "...then by truck or train—without repacking the cargo inside. That cuts port time and connects global trade.",
-      "englishScriptB": "...then by truck or train—without repacking the cargo, saving time across global trade.",
-      "wordCountA": 18,
-      "wordCountB": 14,
+      "englishScriptB": "From the quay, that same sealed container continues directly onto highway trucks or freight trains without repacking—forming the integrated door-to-door global logistics network we rely on today.",
+      "wordCountA": 17,
+      "wordCountB": 27,
       "phrasesA": [
         {
           "id": "p1",
@@ -2081,12 +2409,12 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "...then by truck or train—without repacking the cargo, saving time across global trade.",
-          "enStress": "...then by **truck** or **train**—**without repacking** the cargo, saving **time** across **global trade**.",
-          "pron": "...đen bai TRẮK o TRÂY-n — uýt-ĐAO-t ri-PÉC-king đờ CA-gâu, XÂY-ving thai-m ơ-CRÓ-x GLÂU-bồ trây-đ.",
-          "vi": "...rồi lên xe tải hoặc tàu hỏa mà không đóng gói lại hàng, tiết kiệm thời gian toàn cầu.",
-          "pauseAfterSec": 0.7,
-          "pauseLabel": "NGHỈ 0.7s — bấm → Chương kết"
+          "en": "From the quay, that same sealed container continues directly onto highway trucks or freight trains without repacking—forming the integrated door-to-door global logistics network we rely on today.",
+          "enStress": "From the quay, that same sealed container continues directly onto highway trucks or freight trains without repacking—forming the integrated door-to-door global logistics network we rely on today.",
+          "pron": "...đen bai TRẮK o TRÂY-n — uýt-ĐAO-t ri-PÉC-king đờ CA-gâu in-XAI-đ. Đát cắt-x POÓT thai-m èn cờ-NÉK-tx GLÂU-bồ trây-đ.",
+          "vi": "...rồi bằng xe tải hoặc tàu hỏa — mà không phải đóng gói lại hàng bên trong. Điều đó rút ngắn thời gian tại cảng và kết nối thương mại toàn cầu.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "TRUCK — TRAIN — WITHOUT REPACKING — PORT TIME — GLOBAL TRADE",
@@ -2095,10 +2423,10 @@
       "revealSec": 4.5,
       "waitSec": 0.4,
       "pauseSec": 0.7,
-      "intendedSpeakingSecA": 8.3,
-      "intendedSpeakingSecB": 6.5,
+      "intendedSpeakingSecA": 7.6,
+      "intendedSpeakingSecB": 12.0,
       "targetDurationA": 9,
-      "targetDurationB": 8,
+      "targetDurationB": 12,
       "nextAction": "Bấm [→] để mở Chương VI — hồi tưởng nhanh 4 thời kỳ.",
       "pauseGuidance": "Ngừng 0.7s sau '...global trade.' — khép lại phần nghiệp vụ logistics sắc nét để bước vào Chương kết điện ảnh.",
       "recovery": {
@@ -2131,14 +2459,14 @@
       "chapterVi": "CHƯƠNG 06 — NGÔI SAO VẪN CÒN ĐÓ (KẾT LUẬN)",
       "title": "The Four-Era Journey Returns",
       "keywordCue": "4 Eras: Sail → Steam → Liner → Containers",
-      "actualBeatIndex": 22,
+      "actualBeatIndex": 23,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 20,
+      "verBIndex": 23,
       "englishScriptA": "From wooden sailing ships... to steamships... from scheduled liner routes... to global container transport:",
-      "englishScriptB": "From sailing ships... to steamships... scheduled routes... and global containers:",
+      "englishScriptB": "Look back across more than a century of transformation: from wooden sailing barques to steam propulsion, from irregular tramp shipping to scheduled liners and global intermodal containers.",
       "wordCountA": 14,
-      "wordCountB": 10,
+      "wordCountB": 27,
       "phrasesA": [
         {
           "id": "p1",
@@ -2180,21 +2508,12 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "From sailing ships... to steamships...",
-          "enStress": "From **sailing ships**... to **steamships**...",
-          "pron": "Phrọm XÂY-ling SÍP-x... tu X-TIM-síp-x...",
-          "vi": "Từ tàu buồm... đến tàu hơi nước...",
-          "pauseAfterSec": 0.8,
-          "pauseLabel": "Khớp 2 khung hình đầu"
-        },
-        {
-          "id": "p2",
-          "en": "scheduled routes... and global containers:",
-          "enStress": "**scheduled routes**... and **global containers**:",
-          "pron": "XKÉ-chuồ-đ rao-tx... èn GLÂU-bồ cần-TÂY-nơ-z:",
-          "vi": "tuyến định tuyến... đến container toàn cầu:",
-          "pauseAfterSec": 0.5,
-          "pauseLabel": "Bấm → 'The world changed.'"
+          "en": "Look back across more than a century of transformation: from wooden sailing barques to steam propulsion, from irregular tramp shipping to scheduled liners and global intermodal containers.",
+          "enStress": "Look back across more than a century of transformation: from wooden sailing barques to steam propulsion, from irregular tramp shipping to scheduled liners and global intermodal containers.",
+          "pron": "Phrọm U-đần XÂY-ling SÍP-x... tu X-TIM-síp-x... phrọm XKÉ-chuồ-đ LAI-nơ rao-tx... tu GLÂU-bồ cần-TÂY-nơ TREN-x-poót:",
+          "vi": "Từ những con tàu buồm gỗ... đến tàu hơi nước... từ các tuyến định tuyến... đến vận tải container toàn cầu:",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "SAILING SHIPS — STEAMSHIPS — SCHEDULED LINER ROUTES — GLOBAL CONTAINER TRANSPORT",
@@ -2203,10 +2522,10 @@
       "revealSec": 8.5,
       "waitSec": 0.5,
       "pauseSec": 1.8,
-      "intendedSpeakingSecA": 6.5,
-      "intendedSpeakingSecB": 4.6,
+      "intendedSpeakingSecA": 6.2,
+      "intendedSpeakingSecB": 12.0,
       "targetDurationA": 9,
-      "targetDurationB": 9,
+      "targetDurationB": 12,
       "nextAction": "Bấm [→] ngay sau '...container transport:' (khi hình container đã hiện trọn ở giây 7.5–8.5).",
       "pauseGuidance": "Mỗi dấu '...' nghỉ 0.6s để mắt khán giả bắt nhịp đúng 4 khung hình chuyển đổi (0.5s / 2.4s / 4.5s / 6.8s)!",
       "recovery": {
@@ -2246,14 +2565,14 @@
       "chapterVi": "CHƯƠNG 06 — NGÔI SAO VẪN CÒN ĐÓ (KẾT LUẬN)",
       "title": "\"The world changed.\" — Living Harbour Evolution",
       "keywordCue": "THE WORLD CHANGED · Living 4-era harbour",
-      "actualBeatIndex": 23,
+      "actualBeatIndex": 24,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 21,
+      "verBIndex": 24,
       "englishScriptA": "The world changed.",
-      "englishScriptB": "The world changed.",
+      "englishScriptB": "Over that century, the entire maritime world changed—timber wharves evolved into automated container terminals.",
       "wordCountA": 3,
-      "wordCountB": 3,
+      "wordCountB": 14,
       "phrasesA": [
         {
           "id": "p1",
@@ -2269,13 +2588,12 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "The world changed.",
-          "enStress": "The **world** **changed**.",
+          "en": "Over that century, the entire maritime world changed—timber wharves evolved into automated container terminals.",
+          "enStress": "Over that century, the entire maritime world changed—timber wharves evolved into automated container terminals.",
           "pron": "Đờ UƠL-đ CHÂY-njđ.",
           "vi": "Thế giới đã thay đổi.",
-          "pauseAfterSec": 4.0,
-          "pauseLabel": "GIỮ IM LẶNG 4.0s — xem cảng biến đổi!",
-          "stateHint": "HOLD_AFTER"
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "WORLD — CHANGED",
@@ -2284,10 +2602,10 @@
       "revealSec": 6.3,
       "waitSec": 0.8,
       "pauseSec": 4.2,
-      "intendedSpeakingSecA": 1.4,
-      "intendedSpeakingSecB": 1.4,
+      "intendedSpeakingSecA": 1.3,
+      "intendedSpeakingSecB": 6.2,
       "targetDurationA": 7,
-      "targetDurationB": 7,
+      "targetDurationB": 9,
       "nextAction": "Bấm [→] đúng lúc cảng container hiện đại (Era IV) vừa hiện trọn vẹn ở giây 6.3.",
       "pauseGuidance": "TUYỆT ĐỐI KHÔNG NÓI THÊM LỜI THỪA! Chỉ 3 từ 'The world changed.' rồi im lặng cho hiệu ứng biến đổi thời đại tỏa sáng trọn vẹn.",
       "recovery": {
@@ -2310,14 +2628,14 @@
       "chapterVi": "CHƯƠNG 06 — NGÔI SAO VẪN CÒN ĐÓ (KẾT LUẬN)",
       "title": "\"Maersk changed with it.\" — System Adaptation",
       "keywordCue": "MAERSK CHANGED WITH IT · Ships/schedules/network",
-      "actualBeatIndex": 24,
+      "actualBeatIndex": 25,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 22,
+      "verBIndex": 25,
       "englishScriptA": "Maersk changed with it—adapting its ships, schedules, and global network.",
-      "englishScriptB": "Maersk changed with it.",
-      "wordCountA": 11,
-      "wordCountB": 4,
+      "englishScriptB": "And Maersk changed with it—continuously adapting its ships, systems, and logistics networks to each new era.",
+      "wordCountA": 10,
+      "wordCountB": 16,
       "phrasesA": [
         {
           "id": "p1",
@@ -2341,12 +2659,12 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "Maersk changed with it.",
-          "enStress": "**Maersk** **changed** with it.",
-          "pron": "MƠ-sk CHÂY-njđ uýt ít.",
-          "vi": "Maersk đã thay đổi cùng thế giới.",
-          "pauseAfterSec": 0.8,
-          "pauseLabel": "NGHỈ 0.8s — bấm → Cảnh kết ngôi sao!"
+          "en": "And Maersk changed with it—continuously adapting its ships, systems, and logistics networks to each new era.",
+          "enStress": "And Maersk changed with it—continuously adapting its ships, systems, and logistics networks to each new era.",
+          "pron": "MƠ-sk CHÂY-njđ uýt ít — ơ-ĐÉP-ting ít-x SÍP-x, XKÉ-chuồ-z, èn GLÂU-bồ NÉT-uơ-k.",
+          "vi": "Maersk đã thay đổi cùng thế giới — thích nghi từ con tàu, lịch trình cho đến mạng lưới toàn cầu.",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "MAERSK — CHANGED — SHIPS — SCHEDULES — GLOBAL NETWORK",
@@ -2355,10 +2673,10 @@
       "revealSec": 4.4,
       "waitSec": 0.7,
       "pauseSec": 0.8,
-      "intendedSpeakingSecA": 5.1,
-      "intendedSpeakingSecB": 1.8,
+      "intendedSpeakingSecA": 4.4,
+      "intendedSpeakingSecB": 7.1,
       "targetDurationA": 6,
-      "targetDurationB": 5,
+      "targetDurationB": 9,
       "nextAction": "Bấm [→] để vào cảnh kết biểu tượng: ngôi sao xuyên qua 1886 → 1904 → mũi tàu bình minh.",
       "pauseGuidance": "Ngừng 0.8s sau 'global network.' để tạo nhịp chờ cho câu chốt cuối cùng.",
       "recovery": {
@@ -2390,14 +2708,14 @@
       "chapterVi": "CHƯƠNG 06 — NGÔI SAO VẪN CÒN ĐÓ (KẾT LUẬN)",
       "title": "\"But the star remained.\" — Closing Thesis",
       "keywordCue": "BUT THE STAR REMAINED · Courage / Identity · Thank you",
-      "actualBeatIndex": 25,
+      "actualBeatIndex": 26,
       "versionA": true,
       "versionB": true,
-      "verBIndex": 23,
+      "verBIndex": 26,
       "englishScriptA": "But the star remained. Progress needs both: courage to change—and identity that endures. Thank you for listening.",
-      "englishScriptB": "But the star remained. Courage to change. Identity that endures. Thank you for listening.",
-      "wordCountA": 18,
-      "wordCountB": 14,
+      "englishScriptB": "Yet one thing endured: the white seven-pointed star. Its story reminds us that progress demands the courage to change, while identity gives that change lasting meaning. Thank you for listening.",
+      "wordCountA": 17,
+      "wordCountB": 30,
       "phrasesA": [
         {
           "id": "p1",
@@ -2432,32 +2750,30 @@
       "phrasesB": [
         {
           "id": "p1",
-          "en": "But the star remained.",
-          "enStress": "But the **star** **remained**.",
-          "pron": "Bật đờ STA ri-MÂY-nđ.",
-          "vi": "Nhưng ngôi sao vẫn còn đó.",
-          "pauseAfterSec": 1.0,
-          "pauseLabel": "NGHỈ 1.0s — nhìn lớp",
-          "stateHint": "HOLD_AFTER"
+          "en": "Yet one thing endured: the white seven-pointed star.",
+          "enStress": "Yet one thing endured: the white seven-pointed star.",
+          "pron": "Bật đờ STA ri-MÂY-nđ. PRO-grẹt-x ni-dz bâu-th: CƠ-rịt-j tu CHÂY-nj — èn ai-ĐEN-tơ-ti đát in-ĐIUA-z. THẸNG-kiu phơ LÍT-xờ-ning.",
+          "vi": "Nhưng ngôi sao vẫn còn đó. Sự tiến bộ cần cả hai điều: lòng dũng cảm để thay đổi — và bản sắc bền vững theo thời gian. Cảm ơn thầy cô và các bạn đã lắng nghe.",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Ngắt nhịp tự nhiên"
         },
         {
           "id": "p2",
-          "en": "Courage to change. Identity that endures.",
-          "enStress": "**Courage to change.** **Identity that endures.**",
-          "pron": "CƠ-rịt-j tu CHÂY-nj. Ai-ĐEN-tơ-ti đát in-ĐIUA-z.",
-          "vi": "Dũng cảm để thay đổi. Bản sắc bền vững theo thời gian.",
-          "pauseAfterSec": 0.8,
-          "pauseLabel": "NGHỈ 0.8s — mỉm cười",
-          "stateHint": "HOLD_AFTER"
+          "en": "Its story reminds us that progress demands the courage to change, while identity gives that change lasting meaning.",
+          "enStress": "Its story reminds us that progress demands the courage to change, while identity gives that change lasting meaning.",
+          "pron": "(Đọc tự nhiên theo nhịp Workshop)",
+          "vi": "Mở rộng bối cảnh Workshop",
+          "pauseAfterSec": 0.4,
+          "pauseLabel": "Ngắt nhịp tự nhiên"
         },
         {
           "id": "p3",
           "en": "Thank you for listening.",
-          "enStress": "**Thank you** for listening.",
-          "pron": "THẸNG-kiu phơ LÍT-xờ-ning.",
-          "vi": "Cảm ơn thầy cô và các bạn đã lắng nghe.",
-          "pauseAfterSec": 0.0,
-          "pauseLabel": "KẾT THÚC — GIỮ MÀN HÌNH CHO Q&A!"
+          "enStress": "Thank you for listening.",
+          "pron": "(Đọc tự nhiên theo nhịp Workshop)",
+          "vi": "Mở rộng bối cảnh Workshop",
+          "pauseAfterSec": 0.6,
+          "pauseLabel": "Sẵn sàng bấm →"
         }
       ],
       "stress": "STAR — REMAINED — COURAGE TO CHANGE — IDENTITY — ENDURES — THANK YOU",
@@ -2466,10 +2782,10 @@
       "revealSec": 4.8,
       "waitSec": 2.0,
       "pauseSec": 1.8,
-      "intendedSpeakingSecA": 8.3,
-      "intendedSpeakingSecB": 6.5,
+      "intendedSpeakingSecA": 7.6,
+      "intendedSpeakingSecB": 13.3,
       "targetDurationA": 13,
-      "targetDurationB": 11,
+      "targetDurationB": 14,
       "nextAction": "KẾT THÚC BÀI TRÌNH BÀY — Giữ nguyên màn hình kết (Hold) cho phần hỏi đáp Q&A.",
       "pauseGuidance": "KHÔNG vội tắt slide! Sau 'Thank you for listening.', giữ nguyên cảnh bình minh trên màn hình, cúi đầu nhẹ và sẵn sàng nhận câu hỏi từ giảng viên.",
       "recovery": {
@@ -2835,6 +3151,6 @@
     }
   ]
 };
+
   global.CIF_PRESENTER_DATA = DATA;
-  if (typeof module !== 'undefined' && module.exports) module.exports = DATA;
-})(typeof window !== 'undefined' ? window : globalThis);
+})(window);

@@ -1821,7 +1821,8 @@ body[data-cif-role="presenter-console"] .cif-viewport,
 body[data-cif-role="presenter-console"] .cif-cockpit,
 body[data-cif-role="presenter-console"] .cif-dock,
 body[data-cif-role="presenter-console"] .cif-progress-track,
-body[data-cif-role="presenter-console"] .cif-onboard-pill {
+body[data-cif-role="presenter-console"] .cif-onboard-pill,
+body[data-cif-role="audience-stage"] .cif-onboard-pill {
   display: none !important;
 }
 .cif-console-root {

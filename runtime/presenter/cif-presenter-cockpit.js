@@ -137,7 +137,7 @@
       // A. TOP STATUS BAR
       '<header class="pc-topbar" role="banner">',
       '  <div class="pc-top-left">',
-      '    <span class="pc-beat-pill" data-el="beat-pill">01 / 25 <span class="pc-ver-chip" data-el="ver-chip">Ver A</span></span>',
+      '    <span class="pc-beat-pill" data-el="beat-pill">01 / 26 <span class="pc-ver-chip" data-el="ver-chip">Ver A</span></span>',
       '    <span class="pc-chapter-label" data-el="chapter-label">CHAPTER 01</span>',
       '  </div>',
       '  <div class="pc-top-center" title="Thời gian thực tế / Mục tiêu">',
@@ -391,13 +391,25 @@
     // =========================================================================
     // RENDER FUNCTIONS (Fast, Targeted DOM Updates)
     // =========================================================================
+    function getVerMeta(v) {
+      var tm = (schema.data && schema.data.timing) ? (v === 'B' ? schema.data.timing.versionB : schema.data.timing.versionA) : null;
+      var beats = schema.getSequence(v).length;
+      var sec = schema.getTotalTargetSec(v);
+      var m = Math.floor(sec / 60), s = Math.round(sec % 60);
+      var durTxt = '~' + m + 'm' + (s < 10 ? '0' : '') + s + 's';
+      var shortLbl = (tm && tm.shortLabel) ? tm.shortLabel : ('Ver ' + v);
+      var fullLbl = (tm && tm.label) ? tm.label : ('Ver ' + v);
+      return { shortLabel: shortLbl, label: fullLbl, beats: beats, durTxt: durTxt };
+    }
+
     function renderTopBar() {
       var pos = getCurrentPos();
       var cue = pos.cue;
       var snap = timing.getSnapshot(app.sceneId, app.cueId, app.version);
+      var vm = getVerMeta(app.version);
 
       els['beat-pill'].innerHTML = 'BEAT ' + pad2(pos.displayNumber) + ' / ' + pad2(pos.total) +
-        ' <span class="pc-ver-chip">Ver ' + app.version + '</span>';
+        ' <span class="pc-ver-chip">' + esc(vm.shortLabel) + '</span>';
       els['chapter-label'].textContent = cue ? (cue.chapter + ' · ' + cue.title) : '';
 
       els['timer-val'].textContent = snap.elapsedText;
@@ -825,8 +837,11 @@
         '  <div class="pc-setting-group">',
         '    <div class="pc-setting-title">5. Phiên bản kịch bản (Cần xác nhận khi đổi)</div>',
         '    <div class="pc-choice-grid">',
-        '      <button type="button" class="pc-choice-btn ' + (app.version === 'A' ? 'is-active' : '') + '" data-action="request-ver" data-val="A">Ver A · 25 beats (~3m40s)</button>',
-        '      <button type="button" class="pc-choice-btn ' + (app.version === 'B' ? 'is-active' : '') + '" data-action="request-ver" data-val="B">Ver B · 23 beats (~3m05s)</button>',
+        (function () {
+          var vA = getVerMeta('A'), vB = getVerMeta('B');
+          return '      <button type="button" class="pc-choice-btn ' + (app.version === 'A' ? 'is-active' : '') + '" data-action="request-ver" data-val="A">' + esc(vA.label) + ' · ' + vA.beats + ' beats (' + vA.durTxt + ')</button>\n' +
+            '      <button type="button" class="pc-choice-btn ' + (app.version === 'B' ? 'is-active' : '') + '" data-action="request-ver" data-val="B">' + esc(vB.label) + ' · ' + vB.beats + ' beats (' + vB.durTxt + ')</button>';
+        })(),
         '    </div>',
         '  </div>',
 
@@ -852,12 +867,14 @@
       // Modal 1: Version Switch Confirmation Guard
       if (app.confirmVersionTarget) {
         var tv = app.confirmVersionTarget;
+        var curM = getVerMeta(app.version);
+        var tgtM = getVerMeta(tv);
         els['modal-box'].innerHTML = [
-          '<div class="pc-modal-head"><h2>Xác nhận chuyển sang Phiên bản ' + tv + '?</h2><button type="button" class="pc-mini-btn" data-action="cancel-ver">✕ Hủy</button></div>',
+          '<div class="pc-modal-head"><h2>Xác nhận chuyển sang ' + esc(tgtM.label) + '?</h2><button type="button" class="pc-mini-btn" data-action="cancel-ver">✕ Hủy</button></div>',
           '<div class="pc-modal-body">',
-          '  <div class="pc-setting-note" style="font-size:14px;color:var(--pc-text);">Bạn sắp đổi kịch bản trình chiếu từ <strong>Ver ' + app.version + '</strong> sang <strong>Ver ' + tv + ' (' + (tv === 'A' ? '25 beats · 3m40s' : '23 beats · 3m05s') + ')</strong>. Thao tác này sẽ đồng bộ sang màn hình Khán giả.</div>',
+          '  <div class="pc-setting-note" style="font-size:14px;color:var(--pc-text);">Bạn sắp đổi kịch bản trình chiếu từ <strong>' + esc(curM.label) + '</strong> sang <strong>' + esc(tgtM.label) + ' (' + tgtM.beats + ' beats · ' + tgtM.durTxt + ')</strong>. Thao tác này sẽ đồng bộ sang màn hình Khán giả.</div>',
           '  <div style="display:flex;gap:10px;justify-content:flex-end;">',
-          '    <button type="button" class="pc-dock-btn" data-action="cancel-ver">Giữ nguyên Ver ' + app.version + '</button>',
+          '    <button type="button" class="pc-dock-btn" data-action="cancel-ver">Giữ nguyên ' + esc(curM.shortLabel) + '</button>',
           '    <button type="button" class="pc-dock-btn pc-dock-next" style="flex:0 0 auto;" data-action="confirm-ver" data-val="' + tv + '">Xác nhận đổi sang Ver ' + tv + '</button>',
           '  </div>',
           '</div>'

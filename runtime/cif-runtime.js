@@ -34,7 +34,7 @@
 
   const params = new URLSearchParams(window.location.search);
   const isConsoleRole = params.get("role") === "presenter-console";
-  const isDualAudience = params.get("dual") === "audience" || params.get("role") === "audience";
+  const isDualAudience = params.get("dual") === "audience" || params.get("role") === "audience" || params.get("role") === "audience-stage";
   const isWebProtocol = window.location.protocol === "http:" || window.location.protocol === "https:";
   const revealAllSteps = params.get("allSteps") === "1";
   const earlyAdvanceImmediate = manifest.early_advance_policy === "immediate-next-beat";
@@ -54,7 +54,7 @@
     return "A";
   })();
   const forceHiddenChrome =
-    params.get("chrome") === "0" || params.get("audience") === "1" || isDualAudience;
+    params.get("chrome") === "0" || params.get("chrome") === "hidden" || params.get("audience") === "1" || isDualAudience;
   const startPresenterChrome =
     params.get("chrome") === "1" ||
     params.get("presenter") === "1" ||
@@ -72,6 +72,7 @@
   if (revealAllSteps) document.body.classList.add("cif-all-steps");
   if (reducedMotion) document.body.classList.add("cif-reduced-motion");
   if (isConsoleRole) document.body.setAttribute("data-cif-role", "presenter-console");
+  else if (isDualAudience || forceHiddenChrome) document.body.setAttribute("data-cif-role", "audience-stage");
   document.body.setAttribute("data-cif-interactive", interactiveEnabled ? "on" : "off");
   if (window.CIFInteract && typeof window.CIFInteract.setEnabled === "function") {
     window.CIFInteract.setEnabled(interactiveEnabled);
@@ -2198,7 +2199,7 @@
     if (resumePromptData && orch.mode !== "auto") {
       resumeBanner.classList.add("is-open");
     }
-    if (!onboardDismissed && orch.mode === "presenter" && !reducedMotion && !revealAllSteps && window.innerWidth > 1180) {
+    if (!onboardDismissed && !forceHiddenChrome && !isDualAudience && orch.mode === "presenter" && !reducedMotion && !revealAllSteps && window.innerWidth > 1180) {
       onboardPill.querySelector("[data-onboard-text]").innerHTML = t("onboardText");
       onboardPill.classList.add("is-open");
     }

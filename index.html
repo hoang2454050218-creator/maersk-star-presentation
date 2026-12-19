@@ -2624,7 +2624,8 @@ body[data-cif-role="presenter-console"] .cif-viewport,
 body[data-cif-role="presenter-console"] .cif-cockpit,
 body[data-cif-role="presenter-console"] .cif-dock,
 body[data-cif-role="presenter-console"] .cif-progress-track,
-body[data-cif-role="presenter-console"] .cif-onboard-pill {
+body[data-cif-role="presenter-console"] .cif-onboard-pill,
+body[data-cif-role="audience-stage"] .cif-onboard-pill {
   display: none !important;
 }
 .cif-console-root {
@@ -3893,18 +3894,18 @@ body.cif-all-steps .ms-audio-bar {
 }
 
   </style>
-  <link id="cif-mobile-styles" rel="stylesheet" href="runtime/mobile/cif-mobile-shell.css" />
+  <link id="cif-mobile-styles" rel="stylesheet" href="runtime/mobile/cif-mobile-shell.css?v=a5e21b0" />
   <script id="cif-mobile-flag">window.__CIF_MOBILE_SHELL_ENABLED__ = true;</script>
-  <script id="cif-canonical-data">window.CIF_DATA = {"schema_version":"cif-canonical-data/v0.1","project_id":"proj-maersk-star-solo","model_status":"VERIFIED_OFFICIAL_HISTORY_SOLO_EDITION","tokens":{"presentation_title":"The Story Behind the Maersk Star","presentation_subtitle":"One star. Many generations.","central_thesis":"The world changed. Maersk changed with it. But the star remained.","year_valkyrien":"1883","captain_name":"Peter Mærsk Møller","valkyrien_name":"Valkyrien","steam_master_age":"50","year_laura":"1886","laura_name":"LAURA","laura_letter_date":"6 October 1886","year_svendborg":"1904","svendborg_company":"Steamship Company Svendborg","year_ford_liner":"1928","ford_partner":"Ford Motor Company","year_container":"1975","adrian_maersk_name":"Adrian Mærsk","adrian_maersk_date":"5 September 1975","adrian_containers_count":"385 containers","canonical_star_ratio":"0.358625"},"consistency_checks":[{"id":"solo_scene_count","actual":6,"expected":6},{"id":"solo_semantic_group_count","actual":11,"expected":11},{"id":"solo_presentation_beat_count_version_a","actual":25,"expected":25},{"id":"solo_presentation_beat_count_version_b","actual":23,"expected":23},{"id":"solo_target_duration_sec","actual":225,"expected":225,"tolerance":15},{"id":"canonical_star_inner_outer_ratio","actual":0.358625,"expected":0.358625,"tolerance":0.0001}],"forbidden_drift_patterns":["385 TEU","385-TEU","invented the shipping container","invented the container","green methanol","carbon neutral 2040","Laura Mærsk (2023)","Take a quick quiz","Audience poll","Speaker 2","Speaker 3","18 minutes"],"scoped_metric_guards":[{"scene_ids":["scn-05-changing-with-the-world"],"metric_pattern":"385","required_scope_any":["containers","unit count"],"message":"385 must explicitly be qualified as containers (unit count), never TEU or vessel capacity."}],"required_disclosures":["Artistic reconstruction","Archival photograph","Illustrative"]};</script>
-  <script data-cif-addon="three-explode" src="runtime/addons/cif-three-explode.min.js"></script>
-  <script data-cif-module="modules/cif-optical-star-bridge.js" src="modules/cif-optical-star-bridge.js"></script>
-  <script data-cif-module="modules/cif-multiplane-gl.js" src="modules/cif-multiplane-gl.js"></script>
-  <script data-cif-module="modules/cif-maritime-cartography.js" src="modules/cif-maritime-cartography.js"></script>
-  <script data-cif-module="modules/cif-beat16-revolution-engine.js" src="modules/cif-beat16-revolution-engine.js"></script>
-  <script data-cif-module="modules/cif-385-scale-engine.js" src="modules/cif-385-scale-engine.js"></script>
-  <script data-cif-module="modules/cif-steam-causality.js" src="modules/cif-steam-causality.js"></script>
-  <script data-cif-module="modules/cif-intermodal-object-lock.js" src="modules/cif-intermodal-object-lock.js"></script>
-  <script data-cif-module="modules/cif-beat-audio.js" src="modules/cif-beat-audio.js"></script>
+  <script id="cif-canonical-data">window.CIF_DATA = {"schema_version":"cif-canonical-data/v0.1","project_id":"proj-maersk-star-solo","model_status":"VERIFIED_OFFICIAL_HISTORY_SOLO_EDITION","tokens":{"presentation_title":"The Story Behind the Maersk Star","presentation_subtitle":"One star. Many generations.","central_thesis":"The world changed. Maersk changed with it. But the star remained.","year_valkyrien":"1883","captain_name":"Peter Mærsk Møller","valkyrien_name":"Valkyrien","steam_master_age":"50","year_laura":"1886","laura_name":"LAURA","laura_letter_date":"6 October 1886","year_svendborg":"1904","svendborg_company":"Steamship Company Svendborg","year_ford_liner":"1928","ford_partner":"Ford Motor Company","year_container":"1975","adrian_maersk_name":"Adrian Mærsk","adrian_maersk_date":"5 September 1975","adrian_containers_count":"385 containers","canonical_star_ratio":"0.358625"},"consistency_checks":[{"id":"solo_scene_count","actual":6,"expected":6},{"id":"solo_semantic_group_count","actual":11,"expected":11},{"id":"solo_presentation_beat_count_version_a","actual":26,"expected":26},{"id":"solo_presentation_beat_count_version_b","actual":26,"expected":26},{"id":"solo_target_duration_sec","actual":230,"expected":230,"tolerance":20},{"id":"canonical_star_inner_outer_ratio","actual":0.358625,"expected":0.358625,"tolerance":0.0001}],"forbidden_drift_patterns":["385 TEU","385-TEU","invented the shipping container","invented the container","green methanol","carbon neutral 2040","Laura Mærsk (2023)","Take a quick quiz","Audience poll","Speaker 2","Speaker 3","18 minutes"],"scoped_metric_guards":[{"scene_ids":["scn-05-changing-with-the-world"],"metric_pattern":"385","required_scope_any":["containers","unit count"],"message":"385 must explicitly be qualified as containers (unit count), never TEU or vessel capacity."}],"required_disclosures":["Artistic reconstruction","Archival photograph","Illustrative"]};</script>
+  <script data-cif-addon="three-explode" src="runtime/addons/cif-three-explode.min.js?v=a5e21b0"></script>
+  <script data-cif-module="modules/cif-optical-star-bridge.js" src="modules/cif-optical-star-bridge.js?v=a5e21b0"></script>
+  <script data-cif-module="modules/cif-multiplane-gl.js" src="modules/cif-multiplane-gl.js?v=a5e21b0"></script>
+  <script data-cif-module="modules/cif-maritime-cartography.js" src="modules/cif-maritime-cartography.js?v=a5e21b0"></script>
+  <script data-cif-module="modules/cif-beat16-revolution-engine.js" src="modules/cif-beat16-revolution-engine.js?v=a5e21b0"></script>
+  <script data-cif-module="modules/cif-385-scale-engine.js" src="modules/cif-385-scale-engine.js?v=a5e21b0"></script>
+  <script data-cif-module="modules/cif-steam-causality.js" src="modules/cif-steam-causality.js?v=a5e21b0"></script>
+  <script data-cif-module="modules/cif-intermodal-object-lock.js" src="modules/cif-intermodal-object-lock.js?v=a5e21b0"></script>
+  <script data-cif-module="modules/cif-beat-audio.js" src="modules/cif-beat-audio.js?v=a5e21b0"></script>
   <script id="cif-preboot">
     window.__CIF_PREBOOT__ = [];
     window.CIFDeck = window.CIFDeck || { registerScene: function (id, h) { if (id && h) window.__CIF_PREBOOT__.push([id, h]); } };
@@ -5301,7 +5302,7 @@ body.cif-all-steps .ms-audio-bar {
 
         var BEAT_BY_SCENE_STEP = {
           'scn-01-familiar-symbol': ['beat-01-opening-star', 'beat-02-modern-world'],
-          'scn-02-courage-to-change': ['beat-03-arrival-1883', 'beat-04-lost-sailing-ship', 'beat-05-steam-engineering', 'beat-06-age-fifty'],
+          'scn-02-courage-to-change': ['beat-03-arrival-1883', 'beat-04-lost-sailing-ship', 'beat-04b-cost-and-decision', 'beat-05-steam-engineering', 'beat-06-age-fifty'],
           'scn-03-star-of-hope': ['beat-07-earlier-voyage', 'beat-08-the-prayer', 'beat-09-star-of-hope'],
           'scn-04-memory-to-identity': ['beat-10-1886-laura', 'beat-11-1904-company', 'beat-12-shared-identity'],
           'scn-05-changing-with-the-world': [
@@ -5400,6 +5401,14 @@ body.cif-all-steps .ms-audio-bar {
             } else {
               ensureLoop('ocean', 'ocean', 'ocean', spk ? 0.13 : 0.22, 0.35);
             }
+          } else if (beatKey === 'beat-04b-cost-and-decision') {
+            // Beat 04B: Quiet aftermath -> Personal consequence -> Turning decision toward steam!
+            stopLoop('port', 0.55);
+            stopLoop('vessel', 0.55);
+            ensureLoop('ocean', 'ocean', 'ocean', spk ? 0.11 : 0.19, 0.75);
+            if (!settled) {
+              scheduleInCue(gen, 2850, function () { playOneShot('CH2_DECISION_RISE', 'anticipation', 'motif', 0.44, 0.14); });
+            }
           } else if (beatKey === 'beat-05-steam-engineering') {
             // WP4/WP5 Storm-to-Steam Bridge: Cold storm ocean subsides -> warm coal firebox ignition (0.46s) -> rhythmic steam cadence!
             stopLoop('port', 0.35);
@@ -5410,8 +5419,8 @@ body.cif-all-steps .ms-audio-bar {
                 ensureLoop('vessel', 'vessel', 'vessel', spk ? 0.32 : 0.50, 0.55);
               });
               scheduleInCue(gen, 680, function () { playOneShot('CH2_STEAM_CUTAWAY', 'era_steam', 'transitions', 0.60, 0.08); });
-              scheduleInCue(gen, 1120, function () { playProceduralFoley('steam_piston_cadence'); });
-              scheduleInCue(gen, 3900, function () { ensureLoop('vessel', 'vessel', 'vessel', spk ? 0.22 : 0.36, 1.10); });
+              scheduleInCue(gen, 3300, function () { playProceduralFoley('steam_piston_cadence'); });
+              scheduleInCue(gen, 5600, function () { ensureLoop('vessel', 'vessel', 'vessel', spk ? 0.22 : 0.36, 1.10); });
             } else {
               ensureLoop('vessel', 'vessel', 'vessel', spk ? 0.22 : 0.36, 0.35);
             }
@@ -6317,8 +6326,8 @@ body.cif-all-steps .ms-audio-bar {
     .ms-s02-b0-copy {
       position: absolute;
       left: 84px;
-      top: 66px;
-      width: 680px;
+      top: 56px;
+      width: 780px;
       z-index: 12;
       text-align: left;
       pointer-events: none;
@@ -6327,40 +6336,59 @@ body.cif-all-steps .ms-audio-bar {
     .ms-s02-b0-year {
       margin: 0;
       font-family: var(--s02-serif);
-      font-size: 168px;
+      font-size: 162px;
       font-weight: 400;
       line-height: 0.86;
       letter-spacing: -0.036em;
       color: #FBF9F4;
-      text-shadow: 0 14px 46px rgba(2, 8, 16, 0.92);
+      text-shadow: 0 14px 46px rgba(2, 8, 16, 0.94);
     }
     .ms-s02-b0-sub {
-      margin: 18px 0 0;
+      margin: 16px 0 0;
       font-family: var(--s02-serif);
-      font-size: 48px;
+      font-size: 46px;
       font-weight: 400;
-      line-height: 1.16;
+      line-height: 1.14;
       letter-spacing: -0.014em;
       white-space: nowrap;
       color: #F8F5EE;
       text-shadow: 0 6px 26px rgba(2, 8, 16, 0.98);
     }
+    .ms-s02-b0-ctx {
+      margin: 10px 0 0;
+      font-family: var(--s02-sans);
+      font-size: 27px;
+      font-weight: 500;
+      line-height: 1.28;
+      color: #D9EAF6;
+      text-shadow: 0 4px 20px rgba(2, 8, 16, 0.98);
+    }
 
-    /* Beat 04: Scottish Storm Adversity Lockup in clean upper-right storm sky (zero redundant uppercase kicker!) */
+    /* Beat 04: Scottish Storm Adversity Lockup in clean upper-right storm sky */
     .ms-s02-b1-copy {
       position: absolute;
       right: 84px;
-      top: 86px;
-      width: 620px;
+      top: 74px;
+      width: 660px;
       z-index: 12;
       text-align: right;
       pointer-events: none;
       opacity: 0;
     }
+    .ms-s02-b1-kicker {
+      margin: 0 0 8px;
+      font-family: var(--s02-sans);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #EBC988;
+      text-shadow: 0 4px 18px rgba(2, 8, 16, 0.98);
+    }
     .ms-s02-b1-head {
       margin: 0;
       font-family: var(--s02-serif);
-      font-size: 90px;
+      font-size: 88px;
       font-weight: 400;
       line-height: 0.96;
       letter-spacing: -0.026em;
@@ -6374,16 +6402,93 @@ body.cif-all-steps .ms-audio-bar {
       font-size: 34px;
       font-weight: 400;
       line-height: 1.24;
-      color: #DCEAF4;
+      color: #E2F0FA;
       text-shadow: 0 4px 22px rgba(2, 8, 16, 0.98);
     }
 
-    /* Beat 05: Stage-Optimized Steam Propulsion Hero Statement */
+    /* BEAT 04B: LIVING CAPTAIN'S DESK CINEMA — Left (Loss on Scotland Chart) -> Right (Warm Oil Lamp on Steam Blueprint) */
+    .ms-s02-b1b-copy {
+      position: absolute;
+      inset: 0;
+      z-index: 12;
+      pointer-events: none;
+      opacity: 0;
+    }
+    .ms-s02-b1b-act1 {
+      position: absolute;
+      left: 76px;
+      top: 40px;
+      width: 680px;
+      text-align: left;
+      opacity: 0;
+    }
+    .ms-s02-b1b-kicker {
+      margin: 0 0 8px;
+      font-family: var(--s02-sans);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #E8C684;
+      text-shadow: 0 3px 16px rgba(2, 8, 16, 0.98);
+    }
+    .ms-s02-b1b-head {
+      margin: 0;
+      font-family: var(--s02-serif);
+      font-size: 52px;
+      font-weight: 400;
+      line-height: 1.06;
+      letter-spacing: -0.022em;
+      color: #FCF9F2;
+      text-shadow: 0 10px 34px rgba(2, 8, 16, 0.98);
+    }
+    .ms-s02-b1b-conseq {
+      margin: 12px 0 0;
+      font-family: var(--s02-sans);
+      font-size: 25px;
+      font-weight: 400;
+      line-height: 1.32;
+      color: #DCE9F4;
+      max-width: 660px;
+      text-shadow: 0 4px 18px rgba(2, 8, 16, 0.98);
+    }
+    .ms-s02-b1b-act2 {
+      position: absolute;
+      left: 790px;
+      top: 52px;
+      width: 620px;
+      text-align: left;
+      padding-left: 26px;
+      border-left: 2px solid rgba(244, 206, 130, 0.58);
+      opacity: 0;
+    }
+    .ms-s02-b1b-dec-kicker {
+      margin: 0 0 8px;
+      font-family: var(--s02-sans);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #FAD88E;
+      text-shadow: 0 3px 16px rgba(2, 8, 16, 0.98);
+    }
+    .ms-s02-b1b-dec {
+      margin: 0;
+      font-family: var(--s02-serif);
+      font-size: 46px;
+      font-weight: 400;
+      line-height: 1.10;
+      letter-spacing: -0.018em;
+      color: #FDE7B4;
+      text-shadow: 0 8px 28px rgba(2, 8, 16, 0.98);
+    }
+
+    /* Beat 05: Clean Compact Editorial Title Strictly Above Live Sail vs. Steam Duel (y=20..116) */
     .ms-s02-mech-tag {
       position: absolute;
-      left: 72px;
-      top: 42px;
-      max-width: 740px;
+      left: 64px;
+      top: 22px;
+      max-width: 660px;
       z-index: 12;
       pointer-events: none;
       opacity: 0;
@@ -6391,7 +6496,7 @@ body.cif-all-steps .ms-audio-bar {
     .ms-s02-mech-chain {
       margin: 0;
       font-family: var(--s02-serif);
-      font-size: 68px;
+      font-size: 50px;
       font-weight: 400;
       line-height: 1.04;
       letter-spacing: -0.02em;
@@ -6401,23 +6506,25 @@ body.cif-all-steps .ms-audio-bar {
       text-shadow: 0 10px 36px rgba(2, 8, 16, 0.98);
     }
     .ms-s02-mech-head {
-      margin: 10px 0 0;
+      margin: 8px 0 0;
+      max-width: 620px;
       font-family: var(--s02-sans);
-      font-size: 35px;
+      font-size: 24px;
       font-weight: 500;
-      line-height: 1.22;
+      line-height: 1.24;
       letter-spacing: -0.005em;
       white-space: nowrap;
-      color: #9CE2FB;
+      color: #9EE5FC;
       text-shadow: 0 4px 22px rgba(2, 8, 16, 0.98);
+      opacity: 0;
     }
 
-    /* Beat 06: Unified Historical Documentary Composition — AGE 50 · A steamship captain. */
+    /* Beat 06: Unified Historical Documentary Composition Above Animated Brass Bridge Telegraph */
     .ms-s02-b3-copy {
       position: absolute;
-      left: 96px;
-      top: 256px;
-      width: 720px;
+      left: 88px;
+      top: 96px;
+      width: 660px;
       z-index: 12;
       display: flex;
       flex-direction: column;
@@ -6425,27 +6532,47 @@ body.cif-all-steps .ms-audio-bar {
       pointer-events: none;
       opacity: 0;
     }
+    .ms-s02-age-kicker {
+      margin: 0 0 10px;
+      font-family: var(--s02-sans);
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #EBC988;
+      text-shadow: 0 4px 18px rgba(2, 8, 16, 0.98);
+    }
     .ms-s02-age-num {
       margin: 0;
       font-family: var(--s02-serif);
-      font-size: 148px;
+      font-size: 132px;
       font-weight: 400;
-      line-height: 0.94;
+      line-height: 0.92;
       letter-spacing: -0.032em;
       white-space: nowrap;
       color: #F4D79C;
       text-shadow: 0 14px 44px rgba(2, 8, 16, 0.96);
     }
     .ms-s02-age-title {
-      margin: 18px 0 0;
+      margin: 14px 0 0;
       font-family: var(--s02-serif);
-      font-size: 64px;
+      font-size: 44px;
       font-weight: 400;
       line-height: 1.14;
       letter-spacing: -0.02em;
       white-space: nowrap;
       color: #FBF9F4;
       text-shadow: 0 8px 28px rgba(2, 8, 16, 0.96);
+    }
+    .ms-s02-age-bridge {
+      margin: 12px 0 0;
+      max-width: 580px;
+      font-family: var(--s02-sans);
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.34;
+      color: #DCECF8;
+      text-shadow: 0 4px 20px rgba(2, 8, 16, 0.98);
     }
 
     .ms-s02-scene .ms-solo-disclosure {
@@ -6454,15 +6581,23 @@ body.cif-all-steps .ms-audio-bar {
       bottom: 24px;
     }
 
-    /* Properly act-scoped reduced-motion / all-steps overrides (ZERO cross-beat text bleed!) */
+    /* Properly act-scoped reduced-motion / all-steps overrides (5 acts: 0..4, ZERO cross-beat text bleed!) */
     body.cif-reduced-motion .ms-s02-scene.is-active .ms-s02-root[data-act="0"] .ms-s02-b0-copy,
     body.cif-all-steps .ms-s02-scene.is-active .ms-s02-root[data-act="0"] .ms-s02-b0-copy,
     body.cif-reduced-motion .ms-s02-scene.is-active .ms-s02-root[data-act="1"] .ms-s02-b1-copy,
     body.cif-all-steps .ms-s02-scene.is-active .ms-s02-root[data-act="1"] .ms-s02-b1-copy,
-    body.cif-reduced-motion .ms-s02-scene.is-active .ms-s02-root[data-act="2"] .ms-s02-mech-tag,
-    body.cif-all-steps .ms-s02-scene.is-active .ms-s02-root[data-act="2"] .ms-s02-mech-tag,
-    body.cif-reduced-motion .ms-s02-scene.is-active .ms-s02-root[data-act="3"] .ms-s02-b3-copy,
-    body.cif-all-steps .ms-s02-scene.is-active .ms-s02-root[data-act="3"] .ms-s02-b3-copy {
+    body.cif-reduced-motion .ms-s02-scene.is-active .ms-s02-root[data-act="2"] .ms-s02-b1b-copy,
+    body.cif-all-steps .ms-s02-scene.is-active .ms-s02-root[data-act="2"] .ms-s02-b1b-copy,
+    body.cif-reduced-motion .ms-s02-scene.is-active .ms-s02-root[data-act="2"] .ms-s02-b1b-act1,
+    body.cif-all-steps .ms-s02-scene.is-active .ms-s02-root[data-act="2"] .ms-s02-b1b-act1,
+    body.cif-reduced-motion .ms-s02-scene.is-active .ms-s02-root[data-act="2"] .ms-s02-b1b-act2,
+    body.cif-all-steps .ms-s02-scene.is-active .ms-s02-root[data-act="2"] .ms-s02-b1b-act2,
+    body.cif-reduced-motion .ms-s02-scene.is-active .ms-s02-root[data-act="3"] .ms-s02-mech-tag,
+    body.cif-all-steps .ms-s02-scene.is-active .ms-s02-root[data-act="3"] .ms-s02-mech-tag,
+    body.cif-reduced-motion .ms-s02-scene.is-active .ms-s02-root[data-act="3"] .ms-s02-mech-head,
+    body.cif-all-steps .ms-s02-scene.is-active .ms-s02-root[data-act="3"] .ms-s02-mech-head,
+    body.cif-reduced-motion .ms-s02-scene.is-active .ms-s02-root[data-act="4"] .ms-s02-b3-copy,
+    body.cif-all-steps .ms-s02-scene.is-active .ms-s02-root[data-act="4"] .ms-s02-b3-copy {
       opacity: 1 !important;
       transform: none !important;
     }
@@ -6495,33 +6630,52 @@ body.cif-all-steps .ms-audio-bar {
       <img id="msS02StCrank" src="assets/ultra/ultra-b05-crank.png" alt="" />
       <img id="msS02StProp" src="assets/ultra/ultra-b05-propeller.png" alt="" />
       <img id="msS02BogoArchival" src="assets/ch02/bogo-navigation-school-1908.jpg" alt="" />
+      <img id="msS02PeterArchival" src="assets/ch04/peter-maersk-moller-archival-1914.jpg" alt="" />
+      <img id="msS02DeskMaster" src="assets/ch02/b04b-captains-desk-master.jpg" alt="" />
     </div>
 
-    <canvas class="ms-s02-canvas" id="msS02Can" width="1600" height="900" aria-label="1883 passage of time spatial paper-wipe transition, Scottish storm barque, marine steam propulsion cutaway and Age 50 steamship"></canvas>
+    <canvas class="ms-s02-canvas" id="msS02Can" width="1600" height="900" aria-label="1883 passage of time spatial paper-wipe transition, Scottish storm barque, consequence and turning decision, sequential marine steam propulsion cutaway and Age 50 steamship"></canvas>
     <canvas class="ms-s02-gl" id="msS02Gl" width="1600" height="900" aria-hidden="true"></canvas>
 
-    <!-- BEAT 03: Single Graphic-Matched 1883 + Captain Peter Maersk Moller -->
+    <!-- BEAT 03 (A1): Single Graphic-Matched 1883 + Captain Peter Maersk Moller -->
     <div class="ms-s02-b0-copy" id="msS02B0Copy" data-bg-scrim="dark">
       <h1 class="ms-s02-b0-year cif-num" data-cif-role="hero-metric" data-cif-bind="year_valkyrien">1883</h1>
       <p class="ms-s02-b0-sub" data-cif-role="body">Captain Peter Mærsk Møller</p>
+      <p class="ms-s02-b0-ctx" data-cif-role="body">Sailing captain · His livelihood depended on wind and sail.</p>
     </div>
 
-    <!-- BEAT 04: Scottish Storm Adversity (triggered strictly on presenter click!) -->
+    <!-- BEAT 04 (A2): Scottish Storm Adversity -->
     <div class="ms-s02-b1-copy" id="msS02B1Copy" data-bg-scrim="dark">
+      <p class="ms-s02-b1-kicker" data-cif-role="annotation">1883 · SCOTLAND</p>
       <h2 class="ms-s02-b1-head" data-cif-role="standard-headline"><em>Valkyrien</em></h2>
-      <p class="ms-s02-b1-sub" data-cif-role="body">Lost in a storm off Scotland.</p>
+      <p class="ms-s02-b1-sub" data-cif-role="body">Wrecked in a storm off Scotland.</p>
     </div>
 
-    <!-- BEAT 05: Stage-Readable Steam Propulsion Statement -->
+    <!-- BEAT 04B (Living Captain's Desk: Broken Scotland Route -> Warm Oil Lamp on Steam Blueprint) -->
+    <div class="ms-s02-b1b-copy" id="msS02B1bCopy" data-bg-scrim="dark">
+      <div class="ms-s02-b1b-act1" id="msS02B1bAct1">
+        <p class="ms-s02-b1b-kicker" data-cif-role="annotation">AFTER THE WRECK · 1883</p>
+        <h2 class="ms-s02-b1b-head" data-cif-role="standard-headline">He lost his ship — and his livelihood.</h2>
+        <p class="ms-s02-b1b-conseq" data-cif-role="body">The family sailing business closed. His wife and ten children still depended on him.</p>
+      </div>
+      <div class="ms-s02-b1b-act2" id="msS02B1bAct2">
+        <p class="ms-s02-b1b-dec-kicker" data-cif-role="annotation">THE TURNING DECISION  →  WHY STEAM?</p>
+        <p class="ms-s02-b1b-dec" data-cif-role="standard-headline">Instead of giving up, he chose to learn steam.</p>
+      </div>
+    </div>
+
+    <!-- BEAT 05 (B): Compact Editorial Lockup Above Living Sail-vs-Steam Duel -->
     <div class="ms-s02-mech-tag" id="msS02MechTag" data-bg-scrim="dark">
       <p class="ms-s02-mech-chain" id="msS02MechChain" data-cif-role="standard-headline">Heat → Steam → Motion.</p>
-      <p class="ms-s02-mech-head" id="msS02MechHead" data-cif-role="body">Independent of wind.</p>
+      <p class="ms-s02-mech-head" id="msS02MechHead" data-cif-role="body">Less dependence on wind · More predictable voyages.</p>
     </div>
 
-    <!-- BEAT 06: Sculptural Editorial Achievement (AGE 50 · Concise Stage Lockup) -->
+    <!-- BEAT 06 (C): Sculptural Editorial Achievement Above Animated Brass Bridge Telegraph -->
     <div class="ms-s02-b3-copy" id="msS02B3Copy" data-bg-scrim="dark">
-      <p class="ms-s02-age-num cif-num" data-cif-role="hero-metric">AGE <span data-cif-bind="steam_master_age">50</span></p>
-      <h2 class="ms-s02-age-title" data-cif-role="standard-headline">A steamship captain.</h2>
+      <p class="ms-s02-age-kicker" data-cif-role="annotation">HE DID NOT INVENT STEAM — HE LEARNED IT</p>
+      <p class="ms-s02-age-num cif-num" data-cif-role="hero-metric">AGE <span id="msS02AgeNumSpan" data-cif-bind="steam_master_age">50</span></p>
+      <h2 class="ms-s02-age-title" data-cif-role="standard-headline">Sail Captain → Steamship Master</h2>
+      <p class="ms-s02-age-bridge" data-cif-role="body">Passed his steamship exams · Bought his first steamship, <em>LAURA</em> (1886).</p>
     </div>
 
     <p class="ms-solo-disclosure" id="msS02Foot" data-cif-role="metadata" data-bg-scrim="dark">Artistic reconstruction · 19th-century North Sea sailing barque</p>
@@ -6548,7 +6702,7 @@ body.cif-all-steps .ms-audio-bar {
       var imStProp   = document.getElementById('msS02StProp');
       var steamParts = { piston: imStPiston, conrod: imStConrod, crank: imStCrank, propeller: imStProp };
       function decodeS02Lazy() {
-        [imCal2026, imCal1975, imCal1928, imCal1883, imStPiston, imStConrod, imStCrank, imStProp, imSail, imSailMask, imSteamSea].forEach(function (im) {
+        [imCal2026, imCal1975, imCal1928, imCal1883, imStPiston, imStConrod, imStCrank, imStProp, imSail, imSailMask, imSteamSea, imPeterArchival, imChart1862, imBogoArchival, imDeskMaster].forEach(function (im) {
           if (im && !im.__cifS02Decoded && typeof im.decode === 'function') {
             im.__cifS02Decoded = true;
             im.decode().catch(function () {});
@@ -6581,9 +6735,15 @@ body.cif-all-steps .ms-audio-bar {
       var imSteamSea = document.getElementById('msS02SteamSea');
       var imChart1862 = document.getElementById('msS02Chart1862');
       var imBogoArchival = document.getElementById('msS02BogoArchival');
+      var imPeterArchival = document.getElementById('msS02PeterArchival');
+      var imDeskMaster = document.getElementById('msS02DeskMaster');
+      var ageNumSpan = document.getElementById('msS02AgeNumSpan');
 
       var b0Copy = document.getElementById('msS02B0Copy');
       var b1Copy = document.getElementById('msS02B1Copy');
+      var b1bCopy = document.getElementById('msS02B1bCopy');
+      var b1bAct1 = document.getElementById('msS02B1bAct1');
+      var b1bAct2 = document.getElementById('msS02B1bAct2');
       var mechTag = document.getElementById('msS02MechTag');
       var mechChain = document.getElementById('msS02MechChain');
       var mechHead = document.getElementById('msS02MechHead');
@@ -6598,12 +6758,12 @@ body.cif-all-steps .ms-audio-bar {
           groupId: 'G02',
           chapterLabel: 'Chapter II · The Courage to Change',
           scriptModes: ['A', 'B'],
-          label: 'Beat 03 — 1883 · Physical Tear-Off Calendar Arrival',
-          narration: 'In 1883, Danish captain Peter Mærsk Møller...',
-          narrationB: 'In 1883, Danish captain Peter Mærsk Møller...',
+          label: 'Beat 03 — 1883 · Captain Peter Mærsk Møller (Sail Era)',
+          narration: 'In 1883, Danish captain Peter Mærsk Møller commanded a wooden sailing ship. His family’s livelihood depended on wind and sail.',
+          narrationB: 'In 1883, Danish captain Peter Mærsk Møller commanded a sailing barque in an era when trade still relied on wind and canvas.',
           triggerPhrase: 'In 1883...',
           triggerPhraseB: 'In 1883...',
-          nextVisual: 'Scottish gale surge & Valkyrien lost at sea',
+          nextVisual: 'Scottish gale surge & Valkyrien wrecked off Scotland',
           suggestedSpeakingDuration: 9,
           requiredRevealMs: 5600,
           ambientPolicy: 'north-sea-sail',
@@ -6624,12 +6784,12 @@ body.cif-all-steps .ms-audio-bar {
           groupId: 'G02',
           chapterLabel: 'Chapter II · The Courage to Change',
           scriptModes: ['A', 'B'],
-          label: 'Beat 04 — Valkyrien · Lost off Scotland',
-          narration: '...lost his sailing ship, Valkyrien, in a storm off Scotland.',
-          narrationB: '...lost his sailing ship at sea.',
-          triggerPhrase: '...lost his sailing ship...',
-          triggerPhraseB: '...lost his sailing ship at sea.',
-          nextVisual: 'Compound marine steam propulsion cutaway',
+          label: 'Beat 04 — 1883 · Valkyrien Wrecked off Scotland',
+          narration: 'Then disaster struck. His sailing ship, Valkyrien, was wrecked in a severe storm off Scotland.',
+          narrationB: 'In December 1883, while sailing from Newport to Glasgow, his barque Valkyrien was wrecked in rough weather off Scotland.',
+          triggerPhrase: 'Then disaster struck...',
+          triggerPhraseB: 'In December 1883...',
+          nextVisual: 'Aftermath: Career lost & decision to study steam at 50',
           suggestedSpeakingDuration: 10.5,
           requiredRevealMs: 8700,
           ambientPolicy: 'storm-swell',
@@ -6642,49 +6802,73 @@ body.cif-all-steps .ms-audio-bar {
           ]
         },
         {
-          cueId: 'beat-05-steam-engineering',
+          cueId: 'beat-04b-cost-and-decision',
           sceneId: 'scn-02-courage-to-change',
           stepIndex: 2,
-          groupId: 'G03',
+          groupId: 'G02',
           chapterLabel: 'Chapter II · The Courage to Change',
           scriptModes: ['A', 'B'],
-          label: 'Beat 05 — Compound Marine Steam Engineering',
-          narration: 'Instead of giving up, he studied steam engineering...',
-          narrationB: 'Instead of giving up, he studied steam power...',
-          triggerPhrase: 'Instead of giving up...',
-          triggerPhraseB: 'Instead of giving up...',
-          nextVisual: 'Stern-propeller match-cut into Age 50 steamship at sea',
-          suggestedSpeakingDuration: 9,
+          label: 'Beat 04B — Consequence & Decision (Why Change?)',
+          narration: 'He lost his ship and his livelihood. With a wife and ten children to support, he decided to learn steam power instead of giving up.',
+          narrationB: 'The wreck was more than losing one vessel. His father-in-law’s sailing business closed, leaving Peter without a livelihood—yet responsible for his wife and ten children. At fifty, he decided to retrain for the future: steam.',
+          triggerPhrase: 'He lost his ship and his livelihood...',
+          triggerPhraseB: 'The wreck was more than losing one vessel...',
+          nextVisual: 'Sequential marine steam engine: Heat -> Steam -> Pistons -> Propeller',
+          suggestedSpeakingDuration: 10,
           requiredRevealMs: 5400,
-          ambientPolicy: 'steam-cadence',
+          ambientPolicy: 'aftermath-decision',
           holdPolicy: 'unlimited',
           beats: [
-            { beatId: 'boiler',    label: '00.8 · Boiler Heat',        timeSec: 0.85 },
-            { beatId: 'piston',    label: '02.3 · Twin Pistons',       timeSec: 2.35 },
-            { beatId: 'propeller', label: '03.9 · Propeller Drive',    timeSec: 3.90 },
-            { beatId: 'settled',   label: '05.4 · Full Steam Chain',   timeSec: 5.40 }
+            { beatId: 'consequence', label: '01.6 · Ship & Livelihood Lost', timeSec: 1.60 },
+            { beatId: 'decision',    label: '03.8 · Chose to Learn Steam',   timeSec: 3.80 },
+            { beatId: 'settled',     label: '05.4 · Bridge to Why Steam',    timeSec: 5.40 }
           ]
         },
         {
-          cueId: 'beat-06-age-fifty',
+          cueId: 'beat-05-steam-engineering',
           sceneId: 'scn-02-courage-to-change',
           stepIndex: 3,
           groupId: 'G03',
           chapterLabel: 'Chapter II · The Courage to Change',
           scriptModes: ['A', 'B'],
-          label: 'Beat 06 — Age 50 · Steamship Captain',
-          narration: '...and qualified as a steamship captain at the age of fifty.',
-          narrationB: '...and became a steamship captain at age fifty.',
-          triggerPhrase: '...at the age of fifty.',
-          triggerPhraseB: '...at age fifty.',
-          nextVisual: 'Chapter III · Rainy ship cabin during an earlier voyage',
-          suggestedSpeakingDuration: 8,
+          label: 'Beat 05 — Why Steam Changed Shipping (Sequential Cutaway)',
+          narration: 'Why steam? Heat boils water into steam, steam drives pistons and a shaft, and the propeller pushes the ship forward—less dependent on wind and more predictable.',
+          narrationB: 'Why was steam revolutionary? Unlike sailing ships driven solely by wind, a steam engine turns coal heat into pressurized steam, driving pistons, rotating a shaft, and turning a propeller—giving ships less dependence on wind and far more predictable voyages.',
+          triggerPhrase: 'Why steam? Heat boils water...',
+          triggerPhraseB: 'Why was steam revolutionary?',
+          nextVisual: 'Stern-propeller match-cut into Age 50 steamship master',
+          suggestedSpeakingDuration: 12,
+          requiredRevealMs: 7100,
+          ambientPolicy: 'steam-cadence',
+          holdPolicy: 'unlimited',
+          beats: [
+            { beatId: 'heat',      label: '01.2 · 1. Heat Boils Water',      timeSec: 1.25 },
+            { beatId: 'steam',     label: '02.7 · 2. Steam Flows in Pipe',   timeSec: 2.75 },
+            { beatId: 'piston',    label: '04.2 · 3. Pistons & Crank Turn',  timeSec: 4.20 },
+            { beatId: 'propeller', label: '05.7 · 4. Propeller Thrust',      timeSec: 5.70 },
+            { beatId: 'settled',   label: '07.1 · Predictable Voyages Hold', timeSec: 7.10 }
+          ]
+        },
+        {
+          cueId: 'beat-06-age-fifty',
+          sceneId: 'scn-02-courage-to-change',
+          stepIndex: 4,
+          groupId: 'G03',
+          chapterLabel: 'Chapter II · The Courage to Change',
+          scriptModes: ['A', 'B'],
+          label: 'Beat 06 — Age 50 · Sail Captain to Steamship Master',
+          narration: 'Peter did not invent steam—he learned it. At age fifty, he passed his steamship exams and soon bought his first steamship, Laura.',
+          narrationB: 'Peter did not invent the steam engine—he had the courage to master it late in life. At fifty, he passed his steamship master exams and went on to buy his first steamship, Laura, in 1886.',
+          triggerPhrase: 'Peter did not invent steam...',
+          triggerPhraseB: 'Peter did not invent the steam engine...',
+          nextVisual: 'Chapter III · Earlier voyage before 1883: Anna at sea',
+          suggestedSpeakingDuration: 9,
           requiredRevealMs: 2200,
           ambientPolicy: 'steam-headway',
           holdPolicy: 'unlimited',
           beats: [
             { beatId: 'headway', label: '00.9 · Stern Wake Match-Cut', timeSec: 0.90 },
-            { beatId: 'settled', label: '02.2 · Age 50 Lockup',        timeSec: 2.20 }
+            { beatId: 'settled', label: '02.2 · Age 50 Transformation', timeSec: 2.20 }
           ]
         }
       ];
@@ -8049,10 +8233,6 @@ body.cif-all-steps .ms-audio-bar {
 
       function drawIronSteamshipAge50(localT, clk, rm) {
         if (!ready(imSteamSea)) return;
-        // Unified Historical Documentary Composition (ZERO pasted white-bordered photo card collage!):
-        // Center-right open North Sea carries the operating 1880s iron screw-steamer driving forward,
-        // while the left editorial zone softly integrates an atmospheric archival silhouette of Bogø
-        // Navigation School (dated c. 1908 in footnote) & etched meridian lines behind monumental AGE 50!
         // Heavy iron steamship headway: rock-steady horizon (ZERO vertical horizon bobbing!)
         var pullP = rm ? 1.0 : easeOutQuart(seg(localT, 0.0, 2.2));
         var zoom = rm ? 1.05 : lerp(1.11, 1.045, pullP);
@@ -8062,85 +8242,143 @@ body.cif-all-steps .ms-audio-bar {
         var sternShiftX = rm ? baseRightShift : lerp(baseRightShift + 32, baseRightShift, pullP);
         ctx.drawImage(imSteamSea, (1600 - dw) * 0.5 + sternShiftX, (900 - dh) * 0.5, dw, dh);
 
-        // Restrained left editorial tone leaving the 1880s iron steamship bright & crisp on right
-        var leftSanct = ctx.createLinearGradient(0, 0, 880, 0);
-        leftSanct.addColorStop(0.00, 'rgba(7, 17, 29, 0.90)');
-        leftSanct.addColorStop(0.46, 'rgba(8, 19, 32, 0.72)');
-        leftSanct.addColorStop(0.76, 'rgba(8, 19, 32, 0.24)');
-        leftSanct.addColorStop(1.00, 'rgba(8, 19, 32, 0.00)');
-        ctx.fillStyle = leftSanct; ctx.fillRect(0, 0, 880, 900);
+        // Clean high-contrast left editorial cradle (zero faint ghost overlap behind AGE 50!)
+        var leftSanct = ctx.createLinearGradient(0, 0, 860, 0);
+        leftSanct.addColorStop(0.00, 'rgba(6, 15, 26, 0.94)');
+        leftSanct.addColorStop(0.48, 'rgba(7, 17, 30, 0.80)');
+        leftSanct.addColorStop(0.78, 'rgba(7, 17, 30, 0.30)');
+        leftSanct.addColorStop(1.00, 'rgba(7, 17, 30, 0.00)');
+        ctx.fillStyle = leftSanct; ctx.fillRect(0, 0, 860, 900);
 
-        // Borderless atmospheric archival integration of Bogø Navigation School (c. 1908) softly dissolved
-        // seamlessly into the upper-left slate field (using smooth canvas feather — ZERO vertical seam!)
-        var bogoP = rm ? 1.0 : easeOutCubic(seg(localT, 0.42, 1.48));
-        if (bogoP > 0.01 && ready(imBogoArchival)) {
-          var bsc = Math.max(760 / imBogoArchival.naturalWidth, 580 / imBogoArchival.naturalHeight);
-          var bdw = imBogoArchival.naturalWidth * bsc, bdh = imBogoArchival.naturalHeight * bsc;
-          if (!drawIronSteamshipAge50._bogoCv) {
-            var bc = document.createElement('canvas');
-            bc.width = 820; bc.height = 680;
-            var bg = bc.getContext('2d');
-            bg.filter = 'grayscale(1) sepia(0.28) contrast(1.06)';
-            bg.drawImage(imBogoArchival, -20, 40, bdw, bdh);
-            bg.filter = 'none';
-            bg.globalCompositeOperation = 'destination-in';
-            // Elliptical soft feather strictly vanishing BEFORE top/bottom/right borders (closes P2-07 hairline completely!)
-            var mRad = bg.createRadialGradient(255, 310, 48, 255, 310, 290);
-            mRad.addColorStop(0.0, 'rgba(0,0,0,1.0)');
-            mRad.addColorStop(0.55, 'rgba(0,0,0,0.46)');
-            mRad.addColorStop(1.0, 'rgba(0,0,0,0.0)');
-            bg.fillStyle = mRad;
-            bg.fillRect(0, 0, 820, 680);
-            drawIronSteamshipAge50._bogoCv = bc;
-          }
-          ctx.save();
-          ctx.globalAlpha = 0.24 * bogoP;
-          ctx.drawImage(drawIronSteamshipAge50._bogoCv, 0, 0);
-          ctx.restore();
-        }
-
-        // Subtle living maritime motion on the 1880s iron steamship (coal smoke plume + North Sea bow-wake glint!)
+        // Lively maritime motion on the 1880s iron steamship (rolling coal smoke + sparkling North Sea bow foam!)
         if (!rm) {
           ctx.save();
           ctx.globalCompositeOperation = 'screen';
-          for (var sm = 0; sm < 5; sm++) {
-            var uSm = ((clk * 0.22 + sm * 0.20) % 1.0);
-            var smx = lerp(1112, 850, uSm);
-            var smy = lerp(312, 232, uSm) + Math.sin(clk * 1.4 + sm) * 10;
-            var smr = lerp(16, 62, uSm);
-            var smg = ctx.createRadialGradient(smx, smy, 3, smx, smy, smr);
-            smg.addColorStop(0.0, 'rgba(185, 200, 212, ' + (0.14 * Math.sin(uSm * Math.PI)).toFixed(3) + ')');
+          for (var sm = 0; sm < 8; sm++) {
+            var uSm = ((clk * 0.25 + sm * 0.125) % 1.0);
+            var smx = lerp(1096, 760, uSm);
+            var smy = lerp(304, 212, uSm) + Math.sin(clk * 1.5 + sm) * 12;
+            var smr = lerp(18, 76, uSm);
+            var smg = ctx.createRadialGradient(smx, smy, 4, smx, smy, smr);
+            smg.addColorStop(0.0, 'rgba(198, 214, 228, ' + (0.20 * Math.sin(uSm * Math.PI)).toFixed(3) + ')');
             smg.addColorStop(1.0, 'rgba(160, 180, 198, 0.0)');
             ctx.fillStyle = smg; ctx.beginPath(); ctx.arc(smx, smy, smr, 0, Math.PI * 2); ctx.fill();
           }
-          for (var wg = 0; wg < 10; wg++) {
-            var wgu = ((clk * 0.34 + wg * 0.10) % 1.0);
-            var wgx = lerp(1365, 760, wgu);
-            var wgy = 595 + (wg % 4) * 26 + Math.sin(clk * 2.1 + wg) * 3;
-            ctx.fillStyle = 'rgba(218, 236, 248, ' + (0.16 * Math.sin(wgu * Math.PI)).toFixed(3) + ')';
-            ctx.fillRect(wgx, wgy, 22 + (wg % 3) * 12, 1.6);
+          for (var wg = 0; wg < 14; wg++) {
+            var wgu = ((clk * 0.38 + wg * (1.0 / 14.0)) % 1.0);
+            var wgx = lerp(1410, 740, wgu);
+            var wgy = 590 + (wg % 4) * 24 + Math.sin(clk * 2.4 + wg) * 3;
+            ctx.fillStyle = 'rgba(226, 242, 252, ' + (0.24 * Math.sin(wgu * Math.PI)).toFixed(3) + ')';
+            ctx.fillRect(wgx, wgy, 26 + (wg % 3) * 14, 1.9);
           }
           ctx.restore();
         }
 
-        // Delicate hydrographic latitude & meridian hairlines grounding navigation training context
-        var lineA = (rm ? 1.0 : easeOutCubic(seg(localT, 0.35, 1.35))) * 0.14;
-        if (lineA > 0.005) {
+        // AUTHENTIC 1880s BRASS SHIP'S BRIDGE ENGINE-ORDER TELEGRAPH DIAL (Lower-Left Visual Storytelling Anchor!)
+        // Visually sweeps from SAIL CAPTAIN -> EXAMS AT 50 -> STEAMSHIP MASTER (LAURA 1886)!
+        var dialOp = rm ? 1.0 : easeOutCubic(seg(localT, 0.55, 1.35));
+        var sweepP = rm ? 1.0 : easeInOutCubic(seg(localT, 0.72, 2.05));
+        if (dialOp > 0.01) {
+          var cx = 330, cy = 778, R = 144;
           ctx.save();
-          ctx.strokeStyle = 'rgba(226, 198, 143, ' + lineA.toFixed(3) + ')';
-          ctx.lineWidth = 1;
+          ctx.globalAlpha = dialOp;
+
+          // Recessed dark-enamel bridge dial face semicircle
+          var faceG = ctx.createRadialGradient(cx, cy - 20, 18, cx, cy, R);
+          faceG.addColorStop(0.0, '#132232');
+          faceG.addColorStop(0.78, '#0B1520');
+          faceG.addColorStop(1.0, '#070E16');
+          ctx.fillStyle = faceG;
           ctx.beginPath();
-          ctx.moveTo(96, 148); ctx.lineTo(660, 148);
-          ctx.moveTo(96, 684); ctx.lineTo(660, 684);
+          ctx.arc(cx, cy, R, Math.PI, Math.PI * 2);
+          ctx.closePath();
+          ctx.fill();
+
+          // Swept golden progress arc tracing Peter's real-life transformation from Sail -> Steam!
+          var angStart = Math.PI + 0.16;
+          var angEnd   = Math.PI * 2 - 0.16;
+          var angCur   = lerp(angStart, angEnd, sweepP);
+          var arcG = ctx.createLinearGradient(cx - R, cy, cx + R, cy);
+          arcG.addColorStop(0.0, 'rgba(148, 186, 214, 0.45)');
+          arcG.addColorStop(0.5, 'rgba(242, 206, 130, 0.85)');
+          arcG.addColorStop(1.0, 'rgba(138, 224, 255, 0.95)');
+          ctx.strokeStyle = arcG;
+          ctx.lineWidth = 9;
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.arc(cx, cy, R - 18, angStart, angCur);
           ctx.stroke();
+
+          // Outer tarnished cast-brass telegraph bezel rim & degree ticks
+          var rimG = ctx.createLinearGradient(cx - R, cy - R, cx + R, cy);
+          rimG.addColorStop(0.0, '#B9924E');
+          rimG.addColorStop(0.45, '#F2D696');
+          rimG.addColorStop(1.0, '#785B2B');
+          ctx.strokeStyle = rimG;
+          ctx.lineWidth = 5.0;
+          ctx.beginPath();
+          ctx.arc(cx, cy, R, Math.PI, Math.PI * 2);
+          ctx.stroke();
+          ctx.strokeStyle = 'rgba(236, 206, 146, 0.35)';
+          ctx.lineWidth = 1.5;
+          ctx.beginPath(); ctx.moveTo(cx - R - 4, cy); ctx.lineTo(cx + R + 4, cy); ctx.stroke();
+
+          for (var tk = 0; tk <= 12; tk++) {
+            var ta = lerp(angStart, angEnd, tk / 12);
+            var isMaj = (tk === 0 || tk === 6 || tk === 12);
+            ctx.strokeStyle = isMaj ? '#FAD98C' : 'rgba(216, 200, 166, 0.42)';
+            ctx.lineWidth = isMaj ? 2.6 : 1.2;
+            ctx.beginPath();
+            ctx.moveTo(cx + Math.cos(ta) * (R - (isMaj ? 30 : 24)), cy + Math.sin(ta) * (R - (isMaj ? 30 : 24)));
+            ctx.lineTo(cx + Math.cos(ta) * (R - 9), cy + Math.sin(ta) * (R - 9));
+            ctx.stroke();
+          }
+
+          // Three engraved milestone stations positioned cleanly OUTSIDE the brass bezel (ZERO needle overlap!)
+          ctx.font = '700 17px "IBM Plex Sans", sans-serif';
+          ctx.textBaseline = 'middle';
+          ctx.textAlign = 'right';
+          ctx.fillStyle = sweepP < 0.3 ? '#FAD98C' : '#CBDCEB';
+          ctx.fillText('1883 SAIL', cx - R - 16, cy - 10);
+
+          ctx.textAlign = 'center';
+          ctx.fillStyle = '#F7DBA0';
+          ctx.fillText('EXAMS · AGE 50', cx, cy - R - 20);
+
+          ctx.textAlign = 'left';
+          ctx.fillStyle = sweepP >= 0.85 ? '#A6EBFF' : '#CBDCEB';
+          ctx.fillText('1886 STEAM', cx + R + 16, cy - 10);
+
+          // Weighted brass telegraph pointer arm sweeping smoothly to FULL STEAM AHEAD!
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.rotate(angCur);
+          ctx.shadowColor = 'rgba(0, 0, 0, 0.65)'; ctx.shadowBlur = 10;
+          ctx.strokeStyle = '#F7DBA0';
+          ctx.lineWidth = 4.5;
+          ctx.lineCap = 'round';
+          ctx.beginPath(); ctx.moveTo(-14, 0); ctx.lineTo(R - 28, 0); ctx.stroke();
+          ctx.fillStyle = '#FFF0C2';
+          ctx.beginPath();
+          ctx.moveTo(R - 18, 0); ctx.lineTo(R - 34, -7); ctx.lineTo(R - 34, 7); ctx.closePath(); ctx.fill();
+          ctx.restore();
+
+          // Forged brass pivot boss hub
+          var hubG = ctx.createRadialGradient(cx - 4, cy - 4, 2, cx, cy, 18);
+          hubG.addColorStop(0.0, '#FFF1C8');
+          hubG.addColorStop(0.5, '#C49A52');
+          hubG.addColorStop(1.0, '#4E3814');
+          ctx.fillStyle = hubG;
+          ctx.beginPath(); ctx.arc(cx, cy, 16, 0, Math.PI * 2); ctx.fill();
+
           ctx.restore();
         }
 
         // Gentle bottom dock safety shadow
-        var bSc = ctx.createLinearGradient(0, 690, 0, 900);
+        var bSc = ctx.createLinearGradient(0, 740, 0, 900);
         bSc.addColorStop(0.0, 'rgba(5, 13, 23, 0.0)');
-        bSc.addColorStop(1.0, 'rgba(5, 13, 23, 0.68)');
-        ctx.fillStyle = bSc; ctx.fillRect(0, 690, 1600, 210);
+        bSc.addColorStop(1.0, 'rgba(5, 13, 23, 0.65)');
+        ctx.fillStyle = bSc; ctx.fillRect(0, 740, 1600, 160);
       }
 
       function renderBeat06Age50(tEff, clk, rm) {
@@ -8203,17 +8441,191 @@ body.cif-all-steps .ms-audio-bar {
       }
 
       /* ==========================================================================
-         UNIFIED 4-BEAT LIFECYCLE + LIVE rAF + DETERMINISTIC seekCue
+         BEAT 04B: LIVING CAPTAIN'S DESK — BROKEN SCOTLAND ROUTE -> WARM STEAM BLUEPRINT
+         Replaces static text/pill slide with tactile 35mm maritime storytelling:
+           - Act I (0.00..2.50s): Cold North Sea light on Scotland sea chart; crimson voyage
+             route traces to coast & fractures with an etched 'x 1883' wreck mark while
+             the brass pocket compass needle shivers & stalls dead.
+           - Act II (2.45..5.60s): Antique brass oil lamp flares warmly on the right, rolling
+             amber light across the steam-engine blueprint as golden drafting lines highlight
+             the twin cylinders & flywheel and warm embers drift toward Beat 05's boiler!
+         ========================================================================== */
+      function renderBeat04bConsequence(tEff, clk, rm) {
+        ctx.clearRect(0, 0, 1600, 900);
+        if (glCanvas) glCanvas.style.opacity = '0';
+
+        ctx.fillStyle = '#070E16';
+        ctx.fillRect(0, 0, 1600, 900);
+
+        var zoom = rm ? 1.012 : lerp(1.048, 1.008, easeOutCubic(seg(tEff, 0.0, 5.2)));
+        var panX = rm ? 0 : lerp(-14, 14, easeInOutCubic(seg(tEff, 2.2, 4.8)));
+        if (ready(imDeskMaster)) {
+          var dsc = Math.max(1600 / imDeskMaster.naturalWidth, 900 / imDeskMaster.naturalHeight) * zoom;
+          var ddw = imDeskMaster.naturalWidth * dsc, ddh = imDeskMaster.naturalHeight * dsc;
+          ctx.drawImage(imDeskMaster, (1600 - ddw) * 0.5 - panX, (900 - ddh) * 0.5, ddw, ddh);
+        }
+
+        // Seamless 0.55s dissolve from Beat 04 empty North Sea into the Captain's Desk!
+        if (!rm && tEff < 0.58 && ready(imValkEmpty)) {
+          var seaOut = 1.0 - smoothstep(0.0, 0.58, tEff);
+          var esc = Math.max(1600 / imValkEmpty.naturalWidth, 900 / imValkEmpty.naturalHeight) * 1.02;
+          ctx.save();
+          ctx.globalAlpha = seaOut;
+          ctx.drawImage(imValkEmpty, (1600 - imValkEmpty.naturalWidth * esc) * 0.5, (900 - imValkEmpty.naturalHeight * esc) * 0.5, imValkEmpty.naturalWidth * esc, imValkEmpty.naturalHeight * esc);
+          ctx.restore();
+        }
+
+        // Upper atmospheric oak shadow cradle guaranteeing razor-crisp projector typography across y=0..255
+        var topSc = ctx.createLinearGradient(0, 0, 0, 290);
+        topSc.addColorStop(0.00, 'rgba(5, 10, 18, 0.90)');
+        topSc.addColorStop(0.62, 'rgba(6, 12, 20, 0.66)');
+        topSc.addColorStop(1.00, 'rgba(6, 12, 20, 0.00)');
+        ctx.fillStyle = topSc; ctx.fillRect(0, 0, 1600, 290);
+
+        // Act I focus shadow over right half until Act II oil lamp sweeps warm light across the steam blueprint!
+        var lampP = rm ? 1.0 : easeInOutCubic(seg(tEff, 2.35, 3.85));
+        if (lampP < 0.99) {
+          var rightShade = ctx.createLinearGradient(680, 0, 1520, 0);
+          rightShade.addColorStop(0.0, 'rgba(4, 9, 16, 0.0)');
+          rightShade.addColorStop(0.35, 'rgba(4, 9, 16, ' + (0.68 * (1 - lampP)).toFixed(3) + ')');
+          rightShade.addColorStop(1.0, 'rgba(4, 9, 16, ' + (0.82 * (1 - lampP)).toFixed(3) + ')');
+          ctx.fillStyle = rightShade;
+          ctx.fillRect(680, 0, 920, 900);
+        }
+
+        // ACT I VISUAL METAPHOR: Animated Crimson Voyage Track Across Real Scotland Sea Chart -> Wreck 'X' (1883)!
+        var routeP = rm ? 1.0 : easeOutCubic(seg(tEff, 0.45, 1.75));
+        var wreckP = rm ? 1.0 : easeOutQuart(seg(tEff, 1.55, 2.15));
+        if (routeP > 0.01) {
+          var pts = [[268 - panX, 588], [338 - panX, 536], [418 - panX, 492], [516 - panX, 434]];
+          ctx.save();
+          ctx.strokeStyle = 'rgba(176, 44, 34, 0.90)';
+          ctx.lineWidth = 3.4;
+          ctx.setLineDash([9, 7]);
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.moveTo(pts[0][0], pts[0][1]);
+          var segsTotal = pts.length - 1;
+          for (var si = 0; si < segsTotal; si++) {
+            var segU = clamp01(routeP * segsTotal - si);
+            if (segU <= 0) break;
+            ctx.lineTo(lerp(pts[si][0], pts[si + 1][0], segU), lerp(pts[si][1], pts[si + 1][1], segU));
+          }
+          ctx.stroke();
+          ctx.setLineDash([]);
+
+          if (wreckP > 0.01) {
+            var wx = pts[pts.length - 1][0], wy = pts[pts.length - 1][1];
+            // Soft pulsing wreck ripple on the Scottish coast
+            var rPulse = rm ? 22 : (16 + ((clk * 18) % 24));
+            var rAlpha = rm ? 0.45 : (1.0 - ((clk * 18) % 24) / 24) * 0.65;
+            ctx.strokeStyle = 'rgba(208, 62, 48, ' + (rAlpha * wreckP).toFixed(3) + ')';
+            ctx.lineWidth = 2.0;
+            ctx.beginPath(); ctx.arc(wx, wy, rPulse, 0, Math.PI * 2); ctx.stroke();
+
+            // Bold hand-inked crimson 'X' wreck marker
+            var xr = 11 * wreckP;
+            ctx.strokeStyle = 'rgba(184, 34, 24, ' + (0.95 * wreckP).toFixed(3) + ')';
+            ctx.lineWidth = 4.2;
+            ctx.beginPath();
+            ctx.moveTo(wx - xr, wy - xr); ctx.lineTo(wx + xr, wy + xr);
+            ctx.moveTo(wx + xr, wy - xr); ctx.lineTo(wx - xr, wy + xr);
+            ctx.stroke();
+
+            // Perspective-matched inked chart stamp: 'VALKYRIEN · LOST 1883'
+            ctx.save();
+            ctx.translate(wx - 42, wy + 52);
+            ctx.rotate(-0.14);
+            ctx.globalAlpha = 0.90 * wreckP;
+            ctx.fillStyle = 'rgba(24, 18, 14, 0.82)';
+            ctx.beginPath();
+            ctx.roundRect ? ctx.roundRect(-130, -19, 260, 38, 5) : ctx.rect(-130, -19, 260, 38);
+            ctx.fill();
+            ctx.strokeStyle = 'rgba(214, 88, 72, 0.85)';
+            ctx.lineWidth = 1.4;
+            ctx.stroke();
+            ctx.font = '700 16px "IBM Plex Sans", sans-serif';
+            ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+            ctx.fillStyle = '#FCD8D0';
+            ctx.fillText('VALKYRIEN · WRECKED 1883', 0, 0);
+            ctx.restore();
+          }
+          ctx.restore();
+        }
+
+        // ACT II VISUAL METAPHOR: Brass Oil Lamp Flares Warmly -> Golden Drafting Light & Dust Motes Across Steam Blueprint!
+        if (lampP > 0.01) {
+          var flickL = rm ? 1.0 : (0.90 + 0.06 * Math.sin(clk * 3.4) + 0.04 * Math.cos(clk * 7.1));
+          ctx.save();
+          ctx.globalCompositeOperation = 'screen';
+          // Warm sweeping 2400K oil-lamp halo centered on the real antique brass lamp flame (1576, 195)!
+          var lHalo = ctx.createRadialGradient(1560 - panX, 200, 20, 1340 - panX, 460, 760);
+          lHalo.addColorStop(0.00, 'rgba(255, 208, 114, ' + (0.48 * lampP * flickL).toFixed(3) + ')');
+          lHalo.addColorStop(0.42, 'rgba(238, 146, 52, ' + (0.24 * lampP * flickL).toFixed(3) + ')');
+          lHalo.addColorStop(1.00, 'rgba(180, 76, 18, 0.00)');
+          ctx.fillStyle = lHalo;
+          ctx.fillRect(620, 0, 980, 900);
+
+          // Glowing golden drafting-ink schematic ring tracing gently around the real blueprint flywheel (1492, 770)!
+          var traceP = rm ? 1.0 : easeOutCubic(seg(tEff, 2.95, 4.35));
+          if (traceP > 0.02) {
+            ctx.strokeStyle = 'rgba(255, 226, 148, ' + (0.68 * traceP).toFixed(3) + ')';
+            ctx.lineWidth = 2.6;
+            ctx.beginPath();
+            ctx.arc(1494 - panX, 768, 86, -Math.PI * 0.65, -Math.PI * 0.65 + Math.PI * 1.65 * traceP);
+            ctx.stroke();
+
+            // Subtle golden highlight callout anchored right over the real steam-engine blueprint drawing!
+            ctx.save();
+            ctx.globalCompositeOperation = 'source-over';
+            ctx.translate(1204 - panX, 444);
+            ctx.rotate(0.11);
+            ctx.globalAlpha = 0.94 * traceP;
+            ctx.fillStyle = 'rgba(22, 16, 10, 0.84)';
+            ctx.beginPath();
+            ctx.roundRect ? ctx.roundRect(-148, -21, 296, 42, 5) : ctx.rect(-148, -21, 296, 42);
+            ctx.fill();
+            ctx.strokeStyle = 'rgba(248, 208, 126, 0.85)';
+            ctx.lineWidth = 1.5;
+            ctx.stroke();
+            ctx.font = '700 17px "IBM Plex Sans", sans-serif';
+            ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+            ctx.fillStyle = '#FCE2A6';
+            ctx.fillText('NEW PATH: STEAM ENGINEERING', 0, 0);
+            ctx.restore();
+          }
+
+          // Floating warm golden dust motes & ember sparks drifting right toward Beat 05's boiler!
+          if (!rm) {
+            for (var dm = 0; dm < 18; dm++) {
+              var du = (clk * (0.20 + (dm % 4) * 0.05) + dm * 0.13) % 1.0;
+              var dmx = 960 + ((dm * 97) % 580) + Math.sin(clk * 1.4 + dm) * 18;
+              var dmy = lerp(820, 240, du);
+              var dma = Math.sin(du * Math.PI) * 0.55 * lampP;
+              ctx.fillStyle = 'rgba(255, 224, 150, ' + dma.toFixed(3) + ')';
+              ctx.beginPath(); ctx.arc(dmx, dmy, 1.5 + (dm % 3) * 0.8, 0, Math.PI * 2); ctx.fill();
+            }
+          }
+          ctx.restore();
+        }
+      }
+
+      /* ==========================================================================
+         UNIFIED 5-BEAT LIFECYCLE + LIVE rAF + DETERMINISTIC seekCue
          ========================================================================== */
       var active = false, paused = false, step = 0, elapsed = 0, clock = 0, lastTs = 0, rafId = null;
       var activeCtx = null, narrativeDone = false;
-      var SETTLE_TIMES = [5.75, 9.00, 5.60, 2.35];
-      var REQUIRED_SECS = [5.60, 8.70, 5.40, 2.20];
+      var SETTLE_TIMES = [5.75, 9.00, 5.60, 7.40, 2.35];
+      var REQUIRED_SECS = [5.60, 8.70, 5.40, 7.10, 2.20];
 
       function hideAllCopy() {
         b0Copy.style.opacity = '0';
         b1Copy.style.opacity = '0';
+        if (b1bCopy) b1bCopy.style.opacity = '0';
+        if (b1bAct1) b1bAct1.style.opacity = '0';
+        if (b1bAct2) b1bAct2.style.opacity = '0';
         mechTag.style.opacity = '0';
+        if (mechHead) mechHead.style.opacity = '0';
         b3Copy.style.opacity = '0';
       }
 
@@ -8223,8 +8635,7 @@ body.cif-all-steps .ms-audio-bar {
         hideAllCopy();
 
         if (sIdx === 0) {
-          // BEAT 03: FINAL DIRECTOR'S MASTER — Full-Bleed 3D Cylindrical Layered Rag-Paper Tear-Off Chronicle
-          // (2026 -> 1975 -> 1928 -> HARD PHYSICAL STOP at 1883 -> Organic Copperplate Ink-to-Sea Bloom!)
+          // BEAT 03 (A1): Full-Bleed 3D Cylindrical Layered Rag-Paper Tear-Off Chronicle -> 1883 Living Barque
           var t0 = rm ? 5.75 : t;
           var cGl = ensureS02FinalChron();
           if (cGl && !rm) {
@@ -8241,17 +8652,15 @@ body.cif-all-steps .ms-audio-bar {
               } else if (t0 < 2.45) {
                 cGl.drawPaperChronicle(finalChronTex.l28, finalChronTex.l83, easeInOutCubic(seg(t0, 1.68, 2.42)), t0, 0.45);
               } else {
-                // HARD PHYSICAL STOP AT 1883 (2.45..3.45s): forged cast-iron clamp & deckled paper stack hold rock steady!
                 cGl.drawPaperChronicle(finalChronTex.l83, finalChronTex.l83, 0.0, t0, 0.22);
               }
             } else {
-              // Organic Copperplate Ink-to-Sea Bloom (3.45..5.10s) -> Hull-Masked Living 1883 North Sea Barque Hold!
               var bl = easeOutCubic(seg(t0, 3.45, 4.95));
               cGl.drawInkBloom(finalChronTex.l83, finalChronTex.sail, bl, clk, finalChronTex.sailMask);
               var ulA = smoothstep(4.30, 5.10, t0);
               if (ulA > 0.01) {
-                var ul = ctx.createRadialGradient(290, 175, 40, 290, 175, 520);
-                ul.addColorStop(0.0, 'rgba(4, 11, 20, ' + (0.64 * ulA).toFixed(3) + ')');
+                var ul = ctx.createRadialGradient(340, 195, 60, 340, 195, 580);
+                ul.addColorStop(0.0, 'rgba(4, 11, 20, ' + (0.72 * ulA).toFixed(3) + ')');
                 ul.addColorStop(1.0, 'rgba(4, 11, 20, 0.0)');
                 ctx.fillStyle = ul; ctx.fillRect(0, 0, 1600, 900);
               }
@@ -8278,12 +8687,11 @@ body.cif-all-steps .ms-audio-bar {
             }
           }
         } else if (sIdx === 1) {
-          // BEAT 04: Final Cinematic Edition (Act I Vessel -> Act II Storm Builds -> Act III Lost From View -> Act IV Absence!)
+          // BEAT 04 (A2): Valkyrien Scottish Gale Loss -> Empty North Sea Aftermath
           var t1 = rm ? 9.00 : t;
           renderBeat04Storm(t1, rm ? 0 : clk, rm);
 
-          // Dignified historical loss typography resolves cleanly AFTER Act IV Empty Sea breathes (7.90s -> 8.65s)!
-          var op1 = rm ? 1.0 : easeOutCubic(seg(t1, 7.90, 8.65));
+          var op1 = rm ? 1.0 : easeOutCubic(seg(t1, 7.80, 8.55));
           b1Copy.style.opacity = op1.toFixed(3);
           b1Copy.style.transform = op1 < 0.995 ? ('translate3d(0,' + lerp(10, 0, op1).toFixed(1) + 'px,0)') : 'none';
           footEl.textContent = 'Artistic 3D reconstruction · 1883 Scottish North Sea storm (exact shipwreck undocumented; vessel base CC BY 4.0)';
@@ -8298,72 +8706,99 @@ body.cif-all-steps .ms-audio-bar {
             }
           }
         } else if (sIdx === 2) {
-          // BEAT 05 (WP4 + Steam v5.0): Clean Empty-Sea Cinema Fade -> Dark Iron Stillness -> Warm Coal Firebox Ignition -> Steam v5.0!
-          var t2 = rm ? 5.60 : t;
+          // BEAT 04B (A3 Consequence -> A4 Decision & Visual Bridge to Steam)
+          var t1b = rm ? 5.60 : t;
+          renderBeat04bConsequence(t1b, rm ? 0 : clk, rm);
+
+          if (b1bCopy) b1bCopy.style.opacity = '1';
+          var a1Op = rm ? 1.0 : easeOutQuart(seg(t1b, 0.45, 1.45));
+          var a2Op = rm ? 1.0 : easeOutQuart(seg(t1b, 2.75, 3.85));
+          if (b1bAct1) {
+            b1bAct1.style.opacity = a1Op.toFixed(3);
+            b1bAct1.style.transform = a1Op < 0.995 ? ('translate3d(0,' + lerp(14, 0, a1Op).toFixed(1) + 'px,0)') : 'none';
+          }
+          if (b1bAct2) {
+            b1bAct2.style.opacity = a2Op.toFixed(3);
+            b1bAct2.style.transform = a2Op < 0.995 ? ('translate3d(0,' + lerp(14, 0, a2Op).toFixed(1) + 'px,0)') : 'none';
+          }
+          footEl.textContent = 'Artistic reconstruction · 1880s Danish captain’s desk, North Sea chart & marine steam engineering blueprint';
+          footEl.style.opacity = (rm ? 1.0 : smoothstep(0.55, 1.35, t1b)).toFixed(3);
+
+          if (activeCtx && typeof activeCtx.reportProgress === 'function' && !rm) {
+            var b1b = t1b < 2.70 ? 'consequence' : (t1b < 4.90 ? 'decision' : 'settled');
+            activeCtx.reportProgress(clamp01(t1b / REQUIRED_SECS[2]), b1b, Number(t1b.toFixed(2)));
+            if (!narrativeDone && t1b >= REQUIRED_SECS[2]) {
+              narrativeDone = true;
+              if (typeof activeCtx.completeNarrative === 'function') activeCtx.completeNarrative({ ambient: true, beatId: 'settled' });
+            }
+          }
+        } else if (sIdx === 3) {
+          // BEAT 05 (Scene B): Living Sail-vs-Steam Headwind Duel + Strict 4-Step Mechanical Steam Causality (v7.0)
+          var t2 = rm ? 7.40 : t;
           if (glCanvas) glCanvas.style.opacity = '0';
           ctx.clearRect(0, 0, 1600, 900);
-          if (!rm && t2 < 0.46) {
-            // Phase 1 of Storm-to-Steam Bridge (0.00..0.46s): Seamless continuity from the EXACT Act IV empty 3D North Sea!
-            var closeP = easeInOutCubic(seg(t2, 0.00, 0.46));
-            drawEmptyStormSea2DFallback(lerp(1.005, 1.032, closeP), 0, 0, closeP * 0.96);
+          ctx.fillStyle = '#090D12';
+          ctx.fillRect(0, 0, 1600, 900);
+
+          var engineReveal = rm ? 1.0 : easeOutCubic(seg(t2, 0.16, 0.86));
+          var engT = rm ? 6.8 : Math.max(0.0, t2 - 0.28);
+          var bgSteam = s02Bitmaps.steamBg || imSteamVacant;
+          if (global.CIFSteamCausality && typeof global.CIFSteamCausality.render === 'function' && (s02Bitmaps.steamBg || ready(imSteamVacant))) {
+            global.CIFSteamCausality.render(ctx, bgSteam, engT, engineReveal, true, steamParts);
           } else {
-            // Phase 2 (0.48s+): Warm amber coal firebox ignites FIRST inside dark iron interior -> revealing full v5.0 steam engine!
-            if (glCanvas) glCanvas.style.opacity = '0';
-            ctx.fillStyle = '#090D12';
+            renderBeat05Steam(engT, rm ? 0.8 : clk, rm);
+          }
+
+          if (!rm && t2 < 0.96) {
+            var ignBell = Math.sin(seg(t2, 0.10, 0.96) * Math.PI);
+            ctx.save();
+            ctx.globalCompositeOperation = 'screen';
+            var igG = ctx.createRadialGradient(1256, 668, 18, 1256, 620, 460);
+            igG.addColorStop(0.0, 'rgba(255, 174, 68, ' + (0.52 * ignBell).toFixed(3) + ')');
+            igG.addColorStop(0.55, 'rgba(224, 92, 24, ' + (0.22 * ignBell).toFixed(3) + ')');
+            igG.addColorStop(1.0, 'rgba(180, 48, 8, 0.0)');
+            ctx.fillStyle = igG;
             ctx.fillRect(0, 0, 1600, 900);
-            var engineReveal = rm ? 1.0 : easeOutCubic(seg(t2, 0.48, 1.12));
-            var engT = rm ? 4.8 : Math.max(0.0, t2 - 0.42);
-            var bgSteam = s02Bitmaps.steamBg || imSteamVacant;
-            if (global.CIFSteamCausality && typeof global.CIFSteamCausality.render === 'function' && (s02Bitmaps.steamBg || ready(imSteamVacant))) {
-              global.CIFSteamCausality.render(ctx, bgSteam, engT, engineReveal, true, steamParts);
-            } else {
-              renderBeat05Steam(engT, rm ? 0.8 : clk, rm);
-            }
-            // Warm firebox ember ignition glow bridging dark iron into industrial warmth (0.40..1.14s)
-            if (!rm && t2 < 1.16) {
-              var ignBell = Math.sin(seg(t2, 0.40, 1.16) * Math.PI);
-              ctx.save();
-              ctx.globalCompositeOperation = 'screen';
-              var igG = ctx.createRadialGradient(1256, 668, 18, 1256, 620, 440);
-              igG.addColorStop(0.0, 'rgba(255, 174, 68, ' + (0.50 * ignBell).toFixed(3) + ')');
-              igG.addColorStop(0.55, 'rgba(224, 92, 24, ' + (0.20 * ignBell).toFixed(3) + ')');
-              igG.addColorStop(1.0, 'rgba(180, 48, 8, 0.0)');
-              ctx.fillStyle = igG;
-              ctx.fillRect(0, 0, 1600, 900);
-              ctx.restore();
-            }
+            ctx.restore();
           }
 
           mechChain.textContent = 'Heat → Steam → Motion.';
-          mechHead.textContent = 'Independent of wind.';
-          var mOp = rm ? 1.0 : easeOutCubic(seg(t2, 0.62, 1.18));
+          mechHead.textContent = 'Less dependence on wind · More predictable voyages.';
+          var mOp = rm ? 1.0 : easeOutCubic(seg(t2, 0.42, 1.05));
           mechTag.style.opacity = mOp.toFixed(3);
-          footEl.textContent = 'Technical visualization · Linked marine steam boiler, pistons, crankshaft & propeller';
-          footEl.style.opacity = (rm ? 1.0 : smoothstep(0.70, 1.25, t2)).toFixed(3);
+          var payOp = rm ? 1.0 : easeOutCubic(seg(t2, 4.95, 5.85));
+          if (mechHead) mechHead.style.opacity = payOp.toFixed(3);
+
+          footEl.textContent = 'Technical visualization · Sail vs. Steam headwind comparison & sequential propulsion: Heat → Steam → Pistons → Propeller';
+          footEl.style.opacity = (rm ? 1.0 : smoothstep(0.55, 1.15, t2)).toFixed(3);
 
           if (activeCtx && typeof activeCtx.reportProgress === 'function' && !rm) {
-            var b2 = t2 < 1.75 ? 'boiler' : (t2 < 3.45 ? 'piston' : (t2 < 4.90 ? 'propeller' : 'settled'));
-            activeCtx.reportProgress(clamp01(t2 / REQUIRED_SECS[2]), b2, Number(t2.toFixed(2)));
-            if (!narrativeDone && t2 >= REQUIRED_SECS[2]) {
+            var b2 = t2 < 1.90 ? 'heat' : (t2 < 3.25 ? 'steam' : (t2 < 4.70 ? 'piston' : (t2 < 6.20 ? 'propeller' : 'settled')));
+            activeCtx.reportProgress(clamp01(t2 / REQUIRED_SECS[3]), b2, Number(t2.toFixed(2)));
+            if (!narrativeDone && t2 >= REQUIRED_SECS[3]) {
               narrativeDone = true;
               if (typeof activeCtx.completeNarrative === 'function') activeCtx.completeNarrative({ ambient: true, beatId: 'settled' });
             }
           }
         } else {
-          // BEAT 06: Human Adaptation — AGE 50 · A steamship captain. (Bogø Navigation School + Operating Steamship)
+          // BEAT 06 (Scene C): Living Human Adaptation — Counting Age 47->50 + Animated Brass Telegraph Dial!
           if (glCanvas) glCanvas.style.opacity = '0';
           var t3 = rm ? 2.35 : t;
           renderBeat06Age50(t3, rm ? 0 : clk, rm);
 
-          var op3 = rm ? 1.0 : easeOutQuart(seg(t3, 0.72, 1.62));
+          if (ageNumSpan) {
+            var ageVal = rm ? 50 : Math.min(50, 47 + Math.floor(easeOutCubic(seg(t3, 0.68, 1.55)) * 3.99));
+            ageNumSpan.textContent = String(ageVal);
+          }
+          var op3 = rm ? 1.0 : easeOutQuart(seg(t3, 0.65, 1.50));
           b3Copy.style.opacity = op3.toFixed(3);
           b3Copy.style.transform = op3 < 0.995 ? ('translate3d(0,' + lerp(16, 0, op3).toFixed(1) + 'px,0)') : 'none';
-          footEl.textContent = 'Historical context · Bogø Navigation School archival view (c. 1908, Public Domain) · Artistic reconstruction: 1880s iron steamship';
+          footEl.textContent = 'Artistic reconstruction · 1880s iron steamship & brass bridge engine telegraph (Peter passed steamship exams at age 50)';
           footEl.style.opacity = (rm ? 1.0 : smoothstep(0.55, 1.25, t3)).toFixed(3);
 
           if (activeCtx && typeof activeCtx.reportProgress === 'function' && !rm) {
-            activeCtx.reportProgress(clamp01(t3 / REQUIRED_SECS[3]), t3 < 1.10 ? 'headway' : 'settled', Number(t3.toFixed(2)));
-            if (!narrativeDone && t3 >= REQUIRED_SECS[3]) {
+            activeCtx.reportProgress(clamp01(t3 / REQUIRED_SECS[4]), t3 < 1.10 ? 'headway' : 'settled', Number(t3.toFixed(2)));
+            if (!narrativeDone && t3 >= REQUIRED_SECS[4]) {
               narrativeDone = true;
               if (typeof activeCtx.completeNarrative === 'function') activeCtx.completeNarrative({ ambient: true, beatId: 'settled' });
             }
@@ -8384,7 +8819,7 @@ body.cif-all-steps .ms-audio-bar {
 
       function clampStep(s) {
         var n = Number(s) || 0;
-        return n < 0 ? 0 : (n > 3 ? 3 : n);
+        return n < 0 ? 0 : (n > 4 ? 4 : n);
       }
 
       function startCue(sIdx, settled, ctxObj) {
@@ -8582,31 +9017,31 @@ body.cif-all-steps .ms-audio-bar {
       z-index: 2;
     }
 
-    /* Cue 04 / Beat 07: Intimate Personal Maritime Memory Lockup (Anna Maersk Moller — ZERO invented date or portrait!) */
+    /* Cue 04 / Beat 07: Intimate Personal Maritime Memory Lockup (Anna — Peter's Wife, ZERO invented date or portrait!) */
     .ms-s03-c0-copy {
       position: absolute;
       left: 120px;
       right: 120px;
-      bottom: 108px;
+      bottom: 126px;
       z-index: 8;
       text-align: center;
       pointer-events: none;
       opacity: 0;
     }
     .ms-s03-c0-kicker {
-      margin: 0 0 10px;
+      margin: 0 0 12px;
       font-family: var(--s03-sans);
-      font-size: 18px;
-      font-weight: 600;
-      letter-spacing: 0.24em;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--s03-amber);
-      text-shadow: 0 2px 16px rgba(2, 7, 14, 0.98);
+      text-shadow: 0 3px 18px rgba(2, 7, 14, 0.98);
     }
     .ms-s03-c0-h2 {
       margin: 0;
       font-family: var(--s03-serif);
-      font-size: 74px;
+      font-size: 72px;
       font-weight: 400;
       line-height: 1.04;
       letter-spacing: -0.02em;
@@ -8614,13 +9049,44 @@ body.cif-all-steps .ms-audio-bar {
       text-shadow: 0 12px 42px rgba(2, 7, 14, 0.98);
     }
     .ms-s03-c0-sub {
-      margin: 12px 0 0;
+      margin: 14px 0 0;
+      font-family: var(--s03-sans);
+      font-size: 32px;
+      font-weight: 400;
+      line-height: 1.28;
+      color: #E4F0FA;
+      text-shadow: 0 4px 22px rgba(2, 7, 14, 0.98);
+    }
+
+    /* Beat 08: Quiet Prayer Lockup Under Overcast Sky (Hushed dignity — ZERO star yet!) */
+    .ms-s03-c1b-copy {
+      position: absolute;
+      left: 160px;
+      right: 160px;
+      bottom: 136px;
+      z-index: 8;
+      text-align: center;
+      pointer-events: none;
+      opacity: 0;
+    }
+    .ms-s03-c1b-h2 {
+      margin: 0;
+      font-family: var(--s03-serif);
+      font-size: 52px;
+      font-weight: 400;
+      line-height: 1.16;
+      letter-spacing: -0.016em;
+      color: #FBF9F4;
+      text-shadow: 0 10px 38px rgba(2, 7, 14, 0.98);
+    }
+    .ms-s03-c1b-sub {
+      margin: 14px 0 0;
       font-family: var(--s03-editorial);
       font-style: italic;
-      font-size: 34px;
+      font-size: 32px;
       font-weight: 400;
-      line-height: 1.24;
-      color: #DCEAF4;
+      line-height: 1.28;
+      color: #D9EBF7;
       text-shadow: 0 4px 22px rgba(2, 7, 14, 0.98);
     }
 
@@ -8629,7 +9095,7 @@ body.cif-all-steps .ms-audio-bar {
       position: absolute;
       left: 140px;
       right: 140px;
-      bottom: 112px;
+      bottom: 124px;
       z-index: 8;
       text-align: center;
       pointer-events: none;
@@ -8638,7 +9104,7 @@ body.cif-all-steps .ms-audio-bar {
     .ms-s03-c1-h1 {
       margin: 0;
       font-family: var(--s03-serif);
-      font-size: 94px;
+      font-size: 86px;
       font-weight: 400;
       line-height: 1.04;
       letter-spacing: -0.022em;
@@ -8647,12 +9113,21 @@ body.cif-all-steps .ms-audio-bar {
     }
     .ms-s03-c1-sub {
       margin: 14px 0 0;
+      font-family: var(--s03-sans);
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.26;
+      color: #EEF7FD;
+      text-shadow: 0 5px 26px rgba(2, 7, 14, 0.98);
+    }
+    .ms-s03-c1-meaning {
+      margin: 10px 0 0;
       font-family: var(--s03-editorial);
       font-style: italic;
-      font-size: 38px;
+      font-size: 30px;
       font-weight: 400;
-      line-height: 1.24;
-      color: #E6F2FA;
+      line-height: 1.26;
+      color: #EED59F;
       text-shadow: 0 5px 26px rgba(2, 7, 14, 0.98);
     }
     .ms-s03-scene .ms-solo-disclosure {
@@ -8663,6 +9138,8 @@ body.cif-all-steps .ms-audio-bar {
 
     body.cif-reduced-motion .ms-s03-scene.is-active .ms-s03-root[data-act="0"] .ms-s03-c0-copy,
     body.cif-all-steps .ms-s03-scene.is-active .ms-s03-root[data-act="0"] .ms-s03-c0-copy,
+    body.cif-reduced-motion .ms-s03-scene.is-active .ms-s03-root[data-act="1"] .ms-s03-c1b-copy,
+    body.cif-all-steps .ms-s03-scene.is-active .ms-s03-root[data-act="1"] .ms-s03-c1b-copy,
     body.cif-reduced-motion .ms-s03-scene.is-active .ms-s03-root[data-act="2"] .ms-s03-c1-copy,
     body.cif-all-steps .ms-s03-scene.is-active .ms-s03-root[data-act="2"] .ms-s03-c1-copy {
       opacity: 1 !important; transform: none !important;
@@ -8679,16 +9156,24 @@ body.cif-all-steps .ms-audio-bar {
 
     <canvas class="ms-s03-canvas" id="msS03Can" width="1600" height="900" aria-label="1880s wooden shipboard cabin overlooking dark grey North Sea, tilting upward into parting twilight clouds revealing one single natural astronomical star"></canvas>
 
-    <!-- Beat 07: Intimate Personal Maritime Memory (Pure Emotional Minimalism — ZERO museum-card eyebrow!) -->
+    <!-- Beat 07: Intimate Personal Maritime Memory (Clear Timeline Separation — Before 1883 Storm, ZERO invented date or portrait!) -->
     <div class="ms-s03-c0-copy" id="msS03C0Copy" data-bg-scrim="dark">
-      <h2 class="ms-s03-c0-h2" data-cif-role="standard-headline">Anna Mærsk Møller</h2>
-      <p class="ms-s03-c0-sub" data-cif-role="body">An earlier voyage at sea.</p>
+      <p class="ms-s03-c0-kicker" data-cif-role="annotation">AN EARLIER VOYAGE · BEFORE THE 1883 STORM</p>
+      <h2 class="ms-s03-c0-h2" data-cif-role="standard-headline">Anna — Peter’s Wife</h2>
+      <p class="ms-s03-c0-sub" data-cif-role="body">She fell seriously ill while sailing with him at sea.</p>
+    </div>
+
+    <!-- Beat 08: Quiet Prayer Under Closed Overcast Sky (Hushed clarity — ZERO star yet!) -->
+    <div class="ms-s03-c1b-copy" id="msS03C1bCopy" data-bg-scrim="dark">
+      <h2 class="ms-s03-c1b-h2" data-cif-role="standard-headline">Afraid for Anna, Peter prayed under the dark clouds.</h2>
+      <p class="ms-s03-c1b-sub" data-cif-role="body">He asked for one sign of hope in the overcast sky.</p>
     </div>
 
     <!-- Cue 05 / Beat 09: Emotional Sanctuary Resolution -->
     <div class="ms-s03-c1-copy" id="msS03C1Copy" data-bg-scrim="dark">
       <h1 class="ms-s03-c1-h1" data-cif-role="opening-headline">A Star of Hope</h1>
-      <p class="ms-s03-c1-sub" data-cif-role="body">One light through the dark North Sea clouds.</p>
+      <p class="ms-s03-c1-sub" data-cif-role="body">One star broke through the clouds. Anna recovered.</p>
+      <p class="ms-s03-c1-meaning" data-cif-role="body">That star became Peter’s lasting symbol of hope.</p>
     </div>
 
     <p class="ms-solo-disclosure" id="msS03Foot" data-cif-role="metadata" data-bg-scrim="dark">Artistic reconstruction · Overcast North Sea voyage (undated personal maritime memory)</p>
@@ -8709,6 +9194,7 @@ body.cif-all-steps .ms-audio-bar {
       var imClearSky = document.getElementById('msS03ClearSky');
 
       var c0Copy = document.getElementById('msS03C0Copy');
+      var c1bCopy = document.getElementById('msS03C1bCopy');
       var c1Copy = document.getElementById('msS03C1Copy');
       var footEl = document.getElementById('msS03Foot');
 
@@ -8847,16 +9333,39 @@ body.cif-all-steps .ms-audio-bar {
           deskG.addColorStop(1.0, 'rgba(220, 130, 42, 0.0)');
           ctx.fillStyle = deskG; ctx.fillRect(40, 420, 660, 440);
 
-          // Glistening rain droplets trickling strictly across the right-hand leaded stern window glass!
-          ctx.strokeStyle = 'rgba(210, 232, 248, 0.28)';
-          ctx.lineWidth = 1.3;
-          for (var rd = 0; rd < 34; rd++) {
-            var rx = 670 + ((rd * 139) % 860);
-            var rp = ((clk * (0.15 + (rd % 5) * 0.028) + rd * 0.23) % 1.0);
-            var ry = 175 + rp * 450;
-            var rlen = 18 + (rd % 4) * 9;
-            ctx.beginPath(); ctx.moveTo(rx, ry); ctx.lineTo(rx - 2.2, ry + rlen); ctx.stroke();
+          // Glistening rain droplets & lamp-lit rivulets trickling strictly across the right-hand leaded stern window glass!
+          ctx.lineWidth = 1.5;
+          for (var rd = 0; rd < 52; rd++) {
+            var rx = 640 + ((rd * 139) % 890);
+            var rp = ((clk * (0.16 + (rd % 5) * 0.032) + rd * 0.23) % 1.0);
+            var ry = 155 + rp * 485;
+            var rlen = 22 + (rd % 4) * 11;
+            var isWarm = (rd % 4 === 0 && rx < 1050);
+            ctx.strokeStyle = isWarm
+              ? ('rgba(255, 218, 152, ' + (0.28 * flick).toFixed(3) + ')')
+              : 'rgba(210, 232, 248, 0.34)';
+            ctx.beginPath(); ctx.moveTo(rx, ry); ctx.lineTo(rx - 2.4, ry + rlen); ctx.stroke();
           }
+          ctx.restore();
+        }
+
+        // Subtle diegetic top flashback ribbon (◀ EARLIER VOYAGE · BEFORE 1883) so flashback timeline is unmistakable at a glance!
+        var flA = rm ? 1.0 : easeOutCubic(seg(tEff, 0.35, 1.25));
+        if (flA > 0.02) {
+          ctx.save();
+          ctx.globalAlpha = 0.88 * flA;
+          var rx0 = 560, ry0 = 36, rw = 480, rh = 38;
+          ctx.fillStyle = 'rgba(7, 15, 26, 0.72)';
+          ctx.beginPath();
+          ctx.roundRect ? ctx.roundRect(rx0, ry0, rw, rh, 19) : ctx.rect(rx0, ry0, rw, rh);
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(232, 199, 140, 0.48)';
+          ctx.lineWidth = 1.2;
+          ctx.stroke();
+          ctx.font = '700 17px "IBM Plex Sans", sans-serif';
+          ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          ctx.fillStyle = '#F2D59B';
+          ctx.fillText('◀  FLASHBACK · EARLIER VOYAGE (BEFORE 1883)', 800, ry0 + rh * 0.5);
           ctx.restore();
         }
 
@@ -8915,8 +9424,15 @@ body.cif-all-steps .ms-audio-bar {
         var tiltP = rm ? 1.0 : easeInOutCubic(seg(tEff, 0.15, 2.00));
         var drift = rm ? 0 : Math.sin(clk * 0.10) * 6;
 
-        // Exact horizon-locked brooding North Sea overcast sky (s08-overcast-closed.jpg — 100% seamless organic clouds, ZERO horizontal clip seam!)
+        // Exact horizon-locked brooding North Sea overcast sky + slow multi-layer living cloud drift!
         drawCover(imOvercast, lerp(1.06, 1.02, tiltP), 800 - drift * 0.6, 450, 1.0);
+        if (!rm && ready(imStratus)) {
+          ctx.save();
+          ctx.globalCompositeOperation = 'multiply';
+          var stOff = ((clk * 14) % 320) - 160;
+          drawCover(imStratus, 1.24, 800 + stOff, 290, 0.34);
+          ctx.restore();
+        }
 
         // Restrained unified atmospheric mood (never splitting sky from sea!)
         var darkMood = ctx.createLinearGradient(0, 0, 0, 900);
@@ -8952,12 +9468,30 @@ body.cif-all-steps .ms-audio-bar {
         var zoomSteady = rm ? 1.015 : (lerp(1.020, 1.010, partP) + Math.sin(clk * 0.16) * 0.002);
         var driftX = rm ? 0 : Math.sin(clk * 0.11) * 5;
 
-        // 1. Act A -> Act B: Horizon-locked seamless North Sea storm clouds opening organically into s08-grey-opening.jpg (ZERO clipped stratus seam!)
+        // 1. Act A -> Act B: Horizon-locked seamless North Sea storm clouds + PHYSICAL PARTING CLOUD CURTAINS!
         if (partP < 0.996 && ready(imOvercast)) {
           drawCover(imOvercast, zoomSteady, 800 - driftX * 0.5, 450, 1.0);
         }
         if (partP > 0.004 && ready(imClearSky)) {
           drawCover(imClearSky, zoomSteady, 800 - driftX * 0.5, 450, partP);
+        }
+        // Soft feathered dark cloud curtains physically parting left & right around (800, 320)!
+        if (!rm && partP < 0.98) {
+          var curtainA = (1.0 - smoothstep(0.15, 0.98, partP)) * 0.62;
+          if (curtainA > 0.01) {
+            var spreadX = lerp(40, 420, partP);
+            ctx.save();
+            [-1, 1].forEach(function (side) {
+              var ccx = CX + side * spreadX;
+              var cg = ctx.createRadialGradient(ccx, CY, 30, ccx, CY, 340);
+              cg.addColorStop(0.0, 'rgba(7, 13, 22, ' + curtainA.toFixed(3) + ')');
+              cg.addColorStop(0.55, 'rgba(10, 18, 28, ' + (curtainA * 0.55).toFixed(3) + ')');
+              cg.addColorStop(1.0, 'rgba(10, 18, 28, 0.0)');
+              ctx.fillStyle = cg;
+              ctx.beginPath(); ctx.arc(ccx, CY, 340, 0, Math.PI * 2); ctx.fill();
+            });
+            ctx.restore();
+          }
         }
 
         // Restrained natural ambient twilight shift when clouds open (unified sky & sea, ZERO harsh horizon band!)
@@ -8969,13 +9503,34 @@ body.cif-all-steps .ms-audio-bar {
         ctx.fillStyle = atmGrad;
         ctx.fillRect(0, 0, 1600, 900);
 
-        // 2. Act C: Restrained local sky luminance + luminous natural astronomical evening star at (800, 320)!
+        // 2. Act C: Volumetric Silver-Blue Starlight Shafts + Natural Astronomical Evening Star at (800, 320)!
         if (starEmerg > 0.005) {
           var scint = rm ? 1.0 : (0.93 + 0.045 * Math.sin(clk * 1.95) + 0.025 * Math.cos(clk * 3.4));
           var sVal = starEmerg * scint;
 
           ctx.save();
           ctx.globalCompositeOperation = 'screen';
+
+          // Delicate volumetric twilight starlight shafts fanning softly downward toward the sea swells!
+          for (var sh = -2; sh <= 2; sh++) {
+            var shAng = Math.PI * 0.5 + sh * 0.22 + (rm ? 0 : Math.sin(clk * 0.35 + sh) * 0.02);
+            var shLen = 420 - Math.abs(sh) * 45;
+            var shW = 36 + Math.abs(sh) * 14;
+            var ex = CX + Math.cos(shAng) * shLen;
+            var ey = CY + Math.sin(shAng) * shLen;
+            var shG = ctx.createLinearGradient(CX, CY, ex, ey);
+            shG.addColorStop(0.00, 'rgba(206, 232, 255, ' + ((0.11 - Math.abs(sh) * 0.018) * sVal).toFixed(3) + ')');
+            shG.addColorStop(0.55, 'rgba(154, 198, 238, ' + ((0.045 - Math.abs(sh) * 0.008) * sVal).toFixed(3) + ')');
+            shG.addColorStop(1.00, 'rgba(120, 170, 220, 0.0)');
+            ctx.fillStyle = shG;
+            ctx.beginPath();
+            ctx.moveTo(CX - 5, CY);
+            ctx.lineTo(CX + 5, CY);
+            ctx.lineTo(ex + shW, ey);
+            ctx.lineTo(ex - shW, ey);
+            ctx.closePath();
+            ctx.fill();
+          }
 
           // Soft atmospheric blue-indigo lift inside the cloud pocket & kissing surrounding cloud edges
           var pocketG = ctx.createRadialGradient(CX, CY, 6, CX, CY, 210);
@@ -9050,11 +9605,12 @@ body.cif-all-steps .ms-audio-bar {
         if (sIdx === 0) {
           var t0 = rm ? 2.4 : t;
           renderCue04Cabin(t0, rm ? 0 : clk, rm);
+          if (c1bCopy) c1bCopy.style.opacity = '0';
           c1Copy.style.opacity = '0';
           var op0 = rm ? 1.0 : easeOutQuart(seg(t0, 0.45, 1.45));
           c0Copy.style.opacity = op0.toFixed(3);
           c0Copy.style.transform = op0 < 0.995 ? ('translate3d(0,' + lerp(16, 0, op0).toFixed(1) + 'px,0)') : 'none';
-          footEl.textContent = 'Artistic reconstruction · Overcast North Sea voyage (illustrative perspective)';
+          footEl.textContent = 'Artistic reconstruction · Overcast North Sea voyage (undated personal memory from an earlier voyage)';
           footEl.style.opacity = (rm ? 1.0 : smoothstep(0.75, 1.60, t0)).toFixed(3);
           if (activeCtx && typeof activeCtx.reportProgress === 'function' && !rm) {
             activeCtx.reportProgress(clamp01(t0 / 2.20), t0 < 1.2 ? 'cabin' : 'settled', Number(t0.toFixed(2)));
@@ -9065,7 +9621,12 @@ body.cif-all-steps .ms-audio-bar {
           renderBeat08Prayer(t1, rm ? 0 : clk, rm);
           c0Copy.style.opacity = '0';
           c1Copy.style.opacity = '0';
-          footEl.textContent = 'Artistic reconstruction · Overcast North Sea sky';
+          var op1b = rm ? 1.0 : easeOutQuart(seg(t1, 1.05, 1.95));
+          if (c1bCopy) {
+            c1bCopy.style.opacity = op1b.toFixed(3);
+            c1bCopy.style.transform = op1b < 0.995 ? ('translate3d(0,' + lerp(14, 0, op1b).toFixed(1) + 'px,0)') : 'none';
+          }
+          footEl.textContent = 'Artistic reconstruction · Overcast North Sea sky (based on Peter Mærsk Møller’s 6 October 1886 letter to Anna)';
           footEl.style.opacity = (rm ? 1.0 : smoothstep(0.60, 1.40, t1)).toFixed(3);
           if (activeCtx && typeof activeCtx.reportProgress === 'function' && !rm) {
             activeCtx.reportProgress(clamp01(t1 / 2.00), t1 < 1.1 ? 'tilt' : 'settled', Number(t1.toFixed(2)));
@@ -9075,6 +9636,7 @@ body.cif-all-steps .ms-audio-bar {
           var t2 = rm ? 4.2 : t;
           renderBeat09StarOfHope(t2, rm ? 0 : clk, rm);
           c0Copy.style.opacity = '0';
+          if (c1bCopy) c1bCopy.style.opacity = '0';
           // Act D: Quiet emotional conclusion — "A Star of Hope" arrives gently once the natural star has settled in the break
           var op2 = rm ? 1.0 : easeOutQuart(seg(t2, 2.75, 4.05));
           c1Copy.style.opacity = op2.toFixed(3);
@@ -9275,29 +9837,29 @@ body.cif-all-steps .ms-audio-bar {
       position: absolute;
       left: 84px;
       right: 84px;
-      bottom: 106px;
+      bottom: 128px;
       z-index: 8;
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      gap: 48px;
+      gap: 42px;
       pointer-events: none;
       opacity: 0;
     }
     .ms-s04-kicker {
-      margin: 0 0 10px;
+      margin: 0 0 8px;
       font-family: var(--s04-sans);
-      font-size: 34px;
-      font-weight: 600;
-      letter-spacing: 0.01em;
-      text-transform: none;
-      color: #F2D79B;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #F3D99F;
       text-shadow: 0 3px 18px rgba(3, 10, 18, 0.98);
     }
     .ms-s04-h1 {
       margin: 0;
       font-family: var(--s04-serif);
-      font-size: 82px;
+      font-size: 72px;
       font-weight: 400;
       line-height: 1.00;
       letter-spacing: -0.022em;
@@ -9305,25 +9867,50 @@ body.cif-all-steps .ms-audio-bar {
       white-space: nowrap;
       text-shadow: 0 10px 36px rgba(3, 10, 18, 0.98);
     }
+    .ms-s04-ship-fact {
+      margin: 10px 0 0;
+      font-family: var(--s04-sans);
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.28;
+      color: #E3EFF8;
+      white-space: nowrap;
+      text-shadow: 0 4px 18px rgba(3, 10, 18, 0.98);
+    }
+    .ms-s04-c0-right {
+      text-align: right;
+      padding-left: 24px;
+    }
     .ms-s04-sub {
-      margin: 0 0 10px;
+      margin: 0;
       font-family: var(--s04-editorial);
       font-style: italic;
-      font-size: 42px;
+      font-size: 34px;
       font-weight: 400;
       line-height: 1.22;
-      color: #F4F9FD;
+      color: #F8FBFE;
       text-align: right;
       white-space: nowrap;
       text-shadow: 0 4px 22px rgba(3, 10, 18, 0.98);
     }
+    .ms-s04-letter-ref {
+      margin: 10px 0 0;
+      font-family: var(--s04-sans);
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.24;
+      color: #EBC988;
+      text-align: right;
+      white-space: nowrap;
+      text-shadow: 0 4px 18px rgba(3, 10, 18, 0.98);
+    }
 
-    /* Beat 11: Archival Silver-Gelatin Documentary Composition (Stage-Readable) */
+    /* Beat 11: Archival 1904 Steamship Harbour — Top-Left Monument Title Above Visual Father+Son Partnership Diagram */
     .ms-s04-c1-copy {
       position: absolute;
-      left: 408px;
-      top: 176px;
-      width: 780px;
+      left: 84px;
+      top: 76px;
+      width: 740px;
       z-index: 9;
       pointer-events: none;
       opacity: 0;
@@ -9331,7 +9918,7 @@ body.cif-all-steps .ms-audio-bar {
     .ms-s04-c1-year {
       margin: 0;
       font-family: var(--s04-serif);
-      font-size: 136px;
+      font-size: 124px;
       font-weight: 400;
       line-height: 0.94;
       letter-spacing: -0.03em;
@@ -9340,53 +9927,101 @@ body.cif-all-steps .ms-audio-bar {
       text-shadow: 0 12px 38px rgba(4, 7, 10, 0.94);
     }
     .ms-s04-c1-h2 {
-      margin: 18px 0 0;
+      margin: 14px 0 0;
       font-family: var(--s04-serif);
-      font-size: 64px;
+      font-size: 56px;
       font-weight: 400;
       line-height: 1.12;
       letter-spacing: -0.02em;
       color: #FBF8F1;
       text-shadow: 0 8px 28px rgba(4, 7, 10, 0.96);
     }
-    .ms-s04-c1-founders-line {
-      margin: 18px 0 0;
-      font-family: var(--s04-sans);
-      font-size: 36px;
-      font-weight: 500;
-      line-height: 1.32;
-      color: #F2ECE0;
+    .ms-s04-c1-precursor {
+      margin: 8px 0 0;
+      font-family: var(--s04-editorial);
+      font-style: italic;
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 1.24;
+      color: #E3D7BF;
       text-shadow: 0 4px 18px rgba(4, 7, 10, 0.96);
     }
+    .ms-s04-c1-roles {
+      margin: 24px 0 0;
+      padding-top: 20px;
+      border-top: 1.5px solid rgba(232, 200, 140, 0.36);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .ms-s04-c1-roles-kicker {
+      margin: 0 0 6px;
+      font-family: var(--s04-sans);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #EBC988;
+      text-shadow: 0 3px 14px rgba(4, 7, 10, 0.96);
+    }
+    .ms-s04-c1-role-row {
+      margin: 0;
+      font-family: var(--s04-sans);
+      font-size: 27px;
+      font-weight: 500;
+      line-height: 1.32;
+      color: #F4EFE4;
+      text-shadow: 0 4px 18px rgba(4, 7, 10, 0.98);
+    }
+    .ms-s04-c1-role-row strong {
+      color: #F6DA9D;
+      font-weight: 700;
+    }
+    .ms-s04-c1-role-desc {
+      color: #D7E5F0;
+      font-weight: 400;
+    }
 
-    /* Beat 12: Authoritative Coastal Flag Editorial Statement */
+    /* Beat 12: Authoritative Coastal Flag Editorial Statement + 4-Step Identity Trail */
     .ms-s04-c2-copy {
       position: absolute;
-      left: 88px;
-      top: 210px;
+      left: 84px;
+      top: 184px;
       width: 600px;
       z-index: 9;
       pointer-events: none;
       opacity: 0;
     }
     .ms-s04-c2-kicker {
-      margin: 0 0 16px;
+      margin: 0 0 14px;
       font-family: var(--s04-sans);
-      font-size: 34px;
-      font-weight: 600;
-      letter-spacing: 0.01em;
-      text-transform: none;
-      color: #103A58;
-      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.52);
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #0D3A59;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.62);
     }
     .ms-s04-c2-h2 {
       margin: 0;
       font-family: var(--s04-serif);
-      font-size: 74px;
+      font-size: 66px;
       font-weight: 400;
-      line-height: 1.10;
+      line-height: 1.08;
       letter-spacing: -0.024em;
       color: #071828;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.62);
+    }
+    .ms-s04-c2-trail {
+      margin: 26px 0 0;
+      padding-top: 16px;
+      border-top: 1.5px solid rgba(10, 38, 62, 0.30);
+      font-family: var(--s04-sans);
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.48;
+      letter-spacing: 0.01em;
+      color: #0D2F4A;
       text-shadow: 0 1px 0 rgba(255, 255, 255, 0.56);
     }
 
@@ -9417,7 +10052,7 @@ body.cif-all-steps .ms-audio-bar {
       <img id="msS04BlankFunnel" src="assets/ch04/v9-s09-funnel-band-blank.jpg" alt="" />
       <img id="msS04Macro" src="assets/ch04/s10-laura-funnel-macro.jpg" alt="" />
       <img id="msS04Wide" src="assets/ch04/s10-laura-1886-master.jpg" alt="" />
-      <img id="msS04Harbour1900" src="assets/ch04/svendborg-harbour-1900.jpg" alt="" />
+      <img id="msS04Harbour1900" src="assets/ch04/b11-svendborg-steamship-harbour-1904.jpg" alt="" />
       <img id="msS04PeterArchival" src="assets/ch04/peter-maersk-moller-archival-1914.jpg" alt="" />
       <img id="msS04CoastalBg" src="assets/ch04/s12-svendborg-coastal-mast-bg.jpg" alt="" />
       <img id="msS04FgBoat" src="assets/ch04/s12-svendborg-fg-boat.png" alt="" />
@@ -9483,26 +10118,30 @@ body.cif-all-steps .ms-audio-bar {
     <img class="ms-s04-fg-ship" id="msS04FgShip" src="assets/ch04/s10-laura-fg-matte.png" alt="" aria-hidden="true" />
     <div class="ms-s04-c0-scrim" id="msS04C0Scrim" aria-hidden="true"></div>
 
-    <!-- Beat 10 Settled Typography: Physical Blue-Band Emblem on Close Midship Steamship LAURA -->
+    <!-- Beat 10 Settled Typography: Clearly Separates Ship LAURA from Wife Anna -->
     <div class="ms-s04-c0-copy" id="msS04C0Copy" data-bg-scrim="dark">
       <div>
-        <p class="ms-s04-kicker" data-cif-role="annotation"><span data-cif-bind="laura_letter_date">6 October 1886</span></p>
+        <p class="ms-s04-kicker" data-cif-role="annotation">1886 · PETER’S FIRST STEAMSHIP</p>
         <h1 class="ms-s04-h1" data-cif-role="opening-headline">Steamship <em data-cif-bind="laura_name">LAURA</em></h1>
+        <p class="ms-s04-ship-fact" data-cif-role="body">Bought in Britain (formerly <em>Roll Call</em>)</p>
       </div>
-      <p class="ms-s04-sub" data-cif-role="body">In Anna’s honour.</p>
+      <div class="ms-s04-c0-right">
+        <p class="ms-s04-sub" data-cif-role="body">White 7-point star placed in Anna’s honour.</p>
+        <p class="ms-s04-letter-ref" data-cif-role="annotation">Letter to Anna · <span data-cif-bind="laura_letter_date">6 October 1886</span></p>
+      </div>
     </div>
 
-    <!-- Beat 11: Archival Silver-Gelatin Documentary Plate (1904 Founding) -->
+    <!-- Beat 11: Archival 1904 Steamship Harbour Title (Visual Father+Son Partnership Diagram Rendered on Canvas Below) -->
     <div class="ms-s04-c1-copy" id="msS04C1Copy" data-bg-scrim="dark">
       <p class="ms-s04-c1-year cif-num" data-cif-role="hero-metric" data-cif-bind="year_svendborg">1904</p>
       <h2 class="ms-s04-c1-h2" data-cif-role="standard-headline" data-cif-bind="svendborg_company">Steamship Company Svendborg</h2>
-      <p class="ms-s04-c1-founders-line" data-cif-role="body">Peter Mærsk Møller &amp; A.P.&nbsp;Møller</p>
+      <p class="ms-s04-c1-precursor" data-cif-role="body">Precursor to A.P. Møller – Mærsk · Founded by Father &amp; Son</p>
     </div>
 
-    <!-- Beat 12: Clean Coastal Flag Editorial Lockup -->
+    <!-- Beat 12: Clean Coastal Flag Editorial Lockup (Live 4-Stage Visual Icon Lineage Rendered Below on Canvas!) -->
     <div class="ms-s04-c2-copy" id="msS04C2Copy" data-bg-scrim="light">
-      <p class="ms-s04-c2-kicker" data-cif-role="annotation">1904 · Company House Flag</p>
-      <h2 class="ms-s04-c2-h2" data-cif-role="standard-headline">From personal memory to shared identity.</h2>
+      <p class="ms-s04-c2-kicker" data-cif-role="annotation">1904 · OFFICIAL COMPANY HOUSE FLAG</p>
+      <h2 class="ms-s04-c2-h2" data-cif-role="standard-headline">From personal hope to company identity.</h2>
     </div>
 
     <p class="ms-solo-disclosure" id="msS04Foot" data-cif-role="metadata" data-bg-scrim="dark">Artistic reconstruction · Steamship Laura (1886)</p>
@@ -9624,7 +10263,7 @@ body.cif-all-steps .ms-audio-bar {
           groupId: 'G07',
           chapterLabel: 'Chapter IV · From Memory to Identity',
           scriptModes: ['A', 'B'],
-          label: 'Beat 12 — Memory Becomes Company Identity (Woven Wool Flag)',
+          label: 'Beat 12 — From Personal Hope to Company Identity (Woven Wool Flag)',
           narration: '...turning a personal memory into a company identity.',
           narrationB: '...making that memory a company identity.',
           triggerPhrase: '...turning a personal memory...',
@@ -10399,6 +11038,45 @@ body.cif-all-steps .ms-audio-bar {
           lCrad.addColorStop(0.45, 'rgba(4, 11, 20, 0.56)');
           lCrad.addColorStop(1.0, 'rgba(4, 11, 20, 0.86)');
           ctx.fillStyle = lCrad; ctx.fillRect(0, 620, 1600, 280);
+
+          // Documentary brass callout leader anchored directly to the painted 7-point funnel star -> separates Ship LAURA from Wife Anna!
+          var ptrP = rm ? 1.0 : easeOutCubic(seg(tEff, 4.10, 4.95));
+          if (ptrP > 0.02) {
+            ctx.save();
+            ctx.globalAlpha = ptrP;
+            var p0x = 858, p0y = 338, p1x = 964, p1y = 266, p2x = 1236;
+            ctx.strokeStyle = 'rgba(246, 214, 146, 0.88)';
+            ctx.lineWidth = 1.8;
+            ctx.beginPath();
+            ctx.moveTo(p0x, p0y);
+            ctx.lineTo(lerp(p0x, p1x, Math.min(1, ptrP * 1.6)), lerp(p0y, p1y, Math.min(1, ptrP * 1.6)));
+            if (ptrP > 0.55) {
+              var hU = clamp01((ptrP - 0.55) / 0.45);
+              ctx.lineTo(lerp(p1x, p2x, hU), p1y);
+            }
+            ctx.stroke();
+            ctx.fillStyle = '#FCE2A6';
+            ctx.beginPath(); ctx.arc(p0x, p0y, 4.2, 0, Math.PI * 2); ctx.fill();
+            if (ptrP > 0.65) {
+              var lblA = clamp01((ptrP - 0.65) / 0.35);
+              ctx.globalAlpha = lblA;
+              var bx = p1x + 4, by = p1y - 34, bw = 414, bh = 66;
+              ctx.fillStyle = 'rgba(7, 16, 26, 0.78)';
+              ctx.beginPath();
+              ctx.roundRect ? ctx.roundRect(bx, by, bw, bh, 6) : ctx.rect(bx, by, bw, bh);
+              ctx.fill();
+              ctx.fillStyle = '#F6D692';
+              ctx.fillRect(bx, by + 6, 3.5, bh - 12);
+              ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+              ctx.font = '700 18px "IBM Plex Sans", sans-serif';
+              ctx.fillStyle = '#FCE2A6';
+              ctx.fillText('STAR FOR ANNA (SYMBOL OF HOPE)', bx + 16, by + 27);
+              ctx.font = '500 16px "IBM Plex Sans", sans-serif';
+              ctx.fillStyle = '#E6F2FC';
+              ctx.fillText('Funnel emblem · Distinct from ship name LAURA', bx + 16, by + 51);
+            }
+            ctx.restore();
+          }
         }
 
         c0Scrim.style.opacity = smoothstep(3.55, 4.35, tEff).toFixed(3);
@@ -10431,74 +11109,162 @@ body.cif-all-steps .ms-audio-bar {
         c0Copy.style.opacity = '0';
         c2Copy.style.opacity = '0';
 
-        // Warm deep museum archival charcoal-sepia stage (film-documentary unity!)
-        ctx.fillStyle = '#141210';
+        ctx.fillStyle = '#12100E';
         ctx.fillRect(0, 0, 1600, 900);
 
-        // Authentic Public Domain Svendborg Harbour (c. 1900) panoramic archival plate across right two-thirds
-        // Scale >= 1.24 ensures left photo border stays strictly off-screen (< 0) with ZERO vertical seam!
-        var hbZoom = rm ? 1.04 : lerp(1.10, 1.04, easeOutQuart(seg(tEff, 0.0, 2.50)));
-        var hbShift = rm ? 0 : Math.sin(clk * 0.20) * 4;
+        // Authentic 1904 Svendborg Steamship Harbour (Two real early iron cargo steamships moored along brick Danish quay!)
+        var hbZoom = rm ? 1.02 : lerp(1.07, 1.02, easeOutQuart(seg(tEff, 0.0, 2.50)));
+        var hbShift = rm ? 0 : Math.sin(clk * 0.18) * 5;
         if (ready(imHarbour1900)) {
+          drawCover(imHarbour1900, hbZoom, 835 + hbShift, 450, 0.98);
+        }
+
+        // Living chimney coal-smoke rising softly from both 1904 iron steamship funnels + subtle calm harbour shimmer!
+        if (!rm) {
           ctx.save();
-          ctx.filter = 'sepia(0.28) contrast(1.06) brightness(0.76)';
-          drawCover(imHarbour1900, Math.max(1.24, hbZoom + 0.18), 920 + hbShift, 456, 0.94);
+          ctx.globalCompositeOperation = 'screen';
+          var funnels = [[868, 306, 1.0], [608, 396, 0.72]];
+          funnels.forEach(function (fn, fIdx) {
+            for (var s = 0; s < 5; s++) {
+              var u = ((clk * 0.18 + s * 0.20 + fIdx * 0.35) % 1.0);
+              var sx = fn[0] - u * 135 * fn[2] + Math.sin(clk * 1.1 + s) * 8;
+              var sy = fn[1] - u * 85 * fn[2];
+              var sr = lerp(14, 58, u) * fn[2];
+              var sa = Math.sin(u * Math.PI) * 0.14;
+              var sg = ctx.createRadialGradient(sx, sy, 3, sx, sy, sr);
+              sg.addColorStop(0.0, 'rgba(218, 206, 188, ' + sa.toFixed(3) + ')');
+              sg.addColorStop(1.0, 'rgba(180, 168, 152, 0.0)');
+              ctx.fillStyle = sg; ctx.beginPath(); ctx.arc(sx, sy, sr, 0, Math.PI * 2); ctx.fill();
+            }
+          });
+          // Gentle silver-sepia water glints in the harbour basin
+          for (var wg = 0; wg < 10; wg++) {
+            var wph = 0.4 + 0.6 * Math.sin(clk * 1.4 + wg * 1.2);
+            var wx = 540 + ((wg * 97) % 620);
+            var wy = 690 + (wg % 4) * 32;
+            ctx.fillStyle = 'rgba(226, 214, 192, ' + (0.09 * wph).toFixed(3) + ')';
+            ctx.fillRect(wx, wy, 36 + (wg % 3) * 18, 1.5);
+          }
           ctx.restore();
         }
 
-        // Seamless dark silver-gelatin documentary gradient ending smoothly at 0.00 alpha (ZERO vertical line across sail!)
-        var docGrad = ctx.createLinearGradient(0, 0, 1360, 0);
-        docGrad.addColorStop(0.00, 'rgba(20, 18, 15, 0.98)');
-        docGrad.addColorStop(0.42, 'rgba(20, 18, 15, 0.92)');
-        docGrad.addColorStop(0.74, 'rgba(20, 18, 15, 0.44)');
-        docGrad.addColorStop(1.00, 'rgba(20, 18, 15, 0.00)');
+        // Atmospheric left editorial cradle leaving BOTH 1904 iron steamships & Danish brick quay crisp on right half!
+        var docGrad = ctx.createLinearGradient(0, 0, 1020, 0);
+        docGrad.addColorStop(0.00, 'rgba(15, 13, 11, 0.96)');
+        docGrad.addColorStop(0.48, 'rgba(16, 14, 12, 0.86)');
+        docGrad.addColorStop(0.76, 'rgba(16, 14, 12, 0.42)');
+        docGrad.addColorStop(1.00, 'rgba(16, 14, 12, 0.00)');
         ctx.fillStyle = docGrad;
-        ctx.fillRect(0, 0, 1600, 900);
+        ctx.fillRect(0, 0, 1020, 900);
 
-        // Soft bottom filmic shadow feather
-        var botSh = ctx.createLinearGradient(0, 680, 0, 900);
-        botSh.addColorStop(0.0, 'rgba(14, 12, 10, 0.0)');
-        botSh.addColorStop(1.0, 'rgba(14, 12, 10, 0.72)');
-        ctx.fillStyle = botSh; ctx.fillRect(0, 680, 1600, 220);
+        // ANIMATED VISUAL PARTNERSHIP DIAGRAM: Father (Capt. Peter) + Son (A.P. Moller) -> 1904 Company!
+        var p1 = rm ? 1.0 : easeOutQuart(seg(tEff, 0.48, 1.38));
+        var pJoin = rm ? 1.0 : easeInOutCubic(seg(tEff, 1.05, 1.85));
+        var p2 = rm ? 1.0 : easeOutQuart(seg(tEff, 1.35, 2.25));
 
-        // Dignified museum-mounted archival portrait plate of Captain Peter Mærsk Møller (c. 1914)
-        var portP = rm ? 1.0 : easeOutQuart(seg(tEff, 0.42, 1.52));
-        if (portP > 0.01 && ready(imPeterArchival)) {
+        if (p1 > 0.01) {
           ctx.save();
-          ctx.globalAlpha = portP;
-          var px = 92, py = 166 + lerp(16, 0, portP), pw = 268, ph = 336;
-          // Deep recessed museum mount shadow
-          ctx.shadowColor = 'rgba(0, 0, 0, 0.72)'; ctx.shadowBlur = 32; ctx.shadowOffsetY = 14;
+          // --- NODE 1: FATHER — Capt. Peter Mærsk Møller (Archival Portrait Plate) ---
+          var fx = 88, fy = 456 + lerp(16, 0, p1), fw = 176, fh = 216;
+          ctx.globalAlpha = p1;
+          ctx.shadowColor = 'rgba(0, 0, 0, 0.72)'; ctx.shadowBlur = 26; ctx.shadowOffsetY = 10;
           ctx.fillStyle = '#1E1A16';
-          ctx.fillRect(px - 2, py - 2, pw + 4, ph + 4);
+          ctx.fillRect(fx - 2, fy - 2, fw + 4, fh + 4);
           ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
 
-          // Silver-gelatin archival tonal portrait rendering
-          ctx.save();
-          ctx.beginPath(); ctx.rect(px, py, pw, ph); ctx.clip();
-          ctx.filter = 'sepia(0.22) contrast(1.04) brightness(0.95)';
-          var psc = Math.max(pw / imPeterArchival.naturalWidth, ph / imPeterArchival.naturalHeight) * 1.03;
-          var pdw = imPeterArchival.naturalWidth * psc, pdh = imPeterArchival.naturalHeight * psc;
-          ctx.drawImage(imPeterArchival, px + (pw - pdw) * 0.5, py + (ph - pdh) * 0.22, pdw, pdh);
-          ctx.restore();
+          if (ready(imPeterArchival)) {
+            ctx.save();
+            ctx.beginPath(); ctx.rect(fx, fy, fw, fh); ctx.clip();
+            ctx.filter = 'sepia(0.24) contrast(1.05) brightness(0.95)';
+            var psc = Math.max(fw / imPeterArchival.naturalWidth, fh / imPeterArchival.naturalHeight) * 1.04;
+            var pdw = imPeterArchival.naturalWidth * psc, pdh = imPeterArchival.naturalHeight * psc;
+            ctx.drawImage(imPeterArchival, fx + (fw - pdw) * 0.5, fy + (fh - pdh) * 0.22, pdw, pdh);
+            ctx.restore();
+          }
+          ctx.strokeStyle = 'rgba(232, 200, 140, 0.62)';
+          ctx.lineWidth = 1.6;
+          ctx.strokeRect(fx, fy, fw, fh);
 
-          // Warm inner portrait vignette & hairline brass documentary rule (ZERO white pill border!)
-          var pVig = ctx.createRadialGradient(px + pw * 0.5, py + ph * 0.42, 60, px + pw * 0.5, py + ph * 0.5, 220);
-          pVig.addColorStop(0.0, 'rgba(18, 15, 12, 0.0)');
-          pVig.addColorStop(1.0, 'rgba(18, 15, 12, 0.42)');
-          ctx.fillStyle = pVig; ctx.fillRect(px, py, pw, ph);
-          ctx.strokeStyle = 'rgba(226, 198, 143, 0.52)';
-          ctx.lineWidth = 1.4;
-          ctx.strokeRect(px, py, pw, ph);
-
-          // Clean stage-readable archival portrait label directly below plate
-          ctx.font = '600 22px "IBM Plex Sans", sans-serif';
           ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
-          ctx.fillStyle = '#F2DBA5';
-          ctx.fillText('Peter Mærsk Møller', px, py + ph + 32);
-          ctx.font = '500 20px "IBM Plex Sans", sans-serif';
-          ctx.fillStyle = 'rgba(232, 224, 210, 0.88)';
-          ctx.fillText('Archival · c. 1914', px, py + ph + 58);
+          ctx.font = '700 16px "IBM Plex Sans", sans-serif';
+          ctx.fillStyle = '#EBC988';
+          ctx.fillText('FATHER · SEA EXPERIENCE', fx, fy + fh + 26);
+          ctx.font = '600 22px "IBM Plex Sans", sans-serif';
+          ctx.fillStyle = '#FBF8F1';
+          ctx.fillText('Capt. Peter Mærsk Møller', fx, fy + fh + 52);
+          ctx.font = '400 18px "IBM Plex Sans", sans-serif';
+          ctx.fillStyle = 'rgba(220, 232, 242, 0.86)';
+          ctx.fillText('Decades of sail & steam mastery', fx, fy + fh + 76);
+
+          // --- ANIMATED GOLDEN CONVERGENCE CONNECTOR ('+') ---
+          if (pJoin > 0.01) {
+            var cxMid = 342, cyMid = fy + fh * 0.5;
+            ctx.globalAlpha = pJoin;
+            ctx.strokeStyle = 'rgba(244, 208, 134, 0.85)';
+            ctx.lineWidth = 2.4;
+            ctx.beginPath();
+            ctx.moveTo(fx + fw + 12, cyMid);
+            ctx.lineTo(lerp(fx + fw + 12, cxMid - 24, pJoin), cyMid);
+            ctx.moveTo(cxMid + 24, cyMid);
+            ctx.lineTo(lerp(cxMid + 24, 412, pJoin), cyMid);
+            ctx.stroke();
+
+            // Forged brass '+' partnership medallion
+            var medG = ctx.createRadialGradient(cxMid - 4, cyMid - 4, 2, cxMid, cyMid, 22);
+            medG.addColorStop(0.0, '#382B19');
+            medG.addColorStop(1.0, '#17130E');
+            ctx.fillStyle = medG;
+            ctx.beginPath(); ctx.arc(cxMid, cyMid, 22, 0, Math.PI * 2); ctx.fill();
+            ctx.strokeStyle = '#F2D28E';
+            ctx.lineWidth = 2.0;
+            ctx.stroke();
+            ctx.font = '700 26px "IBM Plex Sans", sans-serif';
+            ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+            ctx.fillStyle = '#FCE2A6';
+            ctx.fillText('+', cxMid, cyMid + 1);
+          }
+
+          // --- NODE 2: SON — A.P. Møller (Archival Brass Founder Monogram Emblem — ZERO fake AI portrait!) ---
+          if (p2 > 0.01) {
+            var sx = 418, sy = 456 + lerp(16, 0, p2), sw = 176, sh = 216;
+            ctx.globalAlpha = p2;
+            ctx.shadowColor = 'rgba(0, 0, 0, 0.72)'; ctx.shadowBlur = 26; ctx.shadowOffsetY = 10;
+            var cardG = ctx.createLinearGradient(sx, sy, sx + sw, sy + sh);
+            cardG.addColorStop(0.0, '#1D2530');
+            cardG.addColorStop(1.0, '#0F151D');
+            ctx.fillStyle = cardG;
+            ctx.fillRect(sx, sy, sw, sh);
+            ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+            ctx.strokeStyle = 'rgba(148, 214, 246, 0.58)';
+            ctx.lineWidth = 1.6;
+            ctx.strokeRect(sx, sy, sw, sh);
+
+            // Refined brass-and-cyan maritime enterprise compass/monogram crest
+            var mcx = sx + sw * 0.5, mcy = sy + sh * 0.46;
+            ctx.strokeStyle = 'rgba(236, 204, 138, 0.55)';
+            ctx.lineWidth = 1.5;
+            ctx.beginPath(); ctx.arc(mcx, mcy, 52, 0, Math.PI * 2); ctx.stroke();
+            ctx.strokeStyle = 'rgba(138, 214, 246, 0.35)';
+            ctx.beginPath(); ctx.arc(mcx, mcy, 44, 0, Math.PI * 2); ctx.stroke();
+            ctx.font = '600 44px "Source Serif 4", Georgia, serif';
+            ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+            ctx.fillStyle = '#F6DFA8';
+            ctx.fillText('A.P.', mcx, mcy - 2);
+            ctx.font = '600 13px "IBM Plex Sans", sans-serif';
+            ctx.fillStyle = '#A8DEFA';
+            ctx.fillText('EST. 1904', mcx, mcy + 32);
+
+            ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+            ctx.font = '700 16px "IBM Plex Sans", sans-serif';
+            ctx.fillStyle = '#9CE0FA';
+            ctx.fillText('SON · BUSINESS VISION', sx, sy + sh + 26);
+            ctx.font = '600 22px "IBM Plex Sans", sans-serif';
+            ctx.fillStyle = '#FBF8F1';
+            ctx.fillText('A.P. Møller', sx, sy + sh + 52);
+            ctx.font = '400 18px "IBM Plex Sans", sans-serif';
+            ctx.fillStyle = 'rgba(220, 232, 242, 0.86)';
+            ctx.fillText('Modern company builder', sx, sy + sh + 76);
+          }
           ctx.restore();
         }
 
@@ -10507,12 +11273,12 @@ body.cif-all-steps .ms-audio-bar {
           drawCover(ready(imMidship) ? imMidship : imWide, 1.01, 800, 450, 1.0 - smoothstep(0.0, 0.60, tEff));
         }
 
-        var c1Op = rm ? 1.0 : easeOutQuart(seg(tEff, 0.55, 1.78));
+        var c1Op = rm ? 1.0 : easeOutQuart(seg(tEff, 0.35, 1.35));
         c1Copy.style.opacity = c1Op.toFixed(3);
         c1Copy.style.transform = c1Op < 0.995 ? ('translate3d(0,' + lerp(16, 0, c1Op).toFixed(1) + 'px,0)') : 'none';
 
-        footEl.textContent = 'Archival photographs: Svendborg Harbour c. 1900 (Peter Elfelt, Public Domain) & Peter Mærsk Møller (c. 1914, Maersk Archive)';
-        footEl.style.opacity = (rm ? 1.0 : smoothstep(0.75, 1.65, tEff)).toFixed(3);
+        footEl.textContent = 'Archival portrait: Peter Mærsk Møller (c. 1914, Maersk Archive) · Artistic historical reconstruction: 1904 Svendborg steamship harbour';
+        footEl.style.opacity = (rm ? 1.0 : smoothstep(0.65, 1.45, tEff)).toFixed(3);
       }
 
       /* ==========================================================================
@@ -10579,9 +11345,118 @@ body.cif-all-steps .ms-audio-bar {
         }
 
         // Open cool pale Danish overcast sky on left 44% frames dark Prussian ink typography cleanly (ZERO fake white wash!)
-        var c2Op = rm ? 1.0 : easeOutQuart(seg(tEff, 2.05, 2.95));
+        var c2Op = rm ? 1.0 : easeOutQuart(seg(tEff, 1.85, 2.75));
         c2Copy.style.opacity = c2Op.toFixed(3);
         c2Copy.style.transform = c2Op < 0.995 ? ('translate3d(0,' + lerp(14, 0, c2Op).toFixed(1) + 'px,0)') : 'none';
+
+        // LIVE SEQUENTIAL 4-STAGE VISUAL STAR-EVOLUTION ICON STRIP (Sky Star -> 1886 LAURA Funnel -> 1904 Flag -> Maersk!)
+        var stripBaseOp = rm ? 1.0 : easeOutCubic(seg(tEff, 2.10, 2.65));
+        if (stripBaseOp > 0.01) {
+          function drawCanonicalStar7(cx, cy, rOut, fillCol) {
+            var rIn = rOut * 0.358625;
+            ctx.beginPath();
+            for (var i = 0; i < 14; i++) {
+              var a = -Math.PI * 0.5 + (i * Math.PI) / 7;
+              var rr = (i % 2 === 0) ? rOut : rIn;
+              var sx = cx + Math.cos(a) * rr, sy = cy + Math.sin(a) * rr;
+              if (i === 0) ctx.moveTo(sx, sy); else ctx.lineTo(sx, sy);
+            }
+            ctx.closePath();
+            ctx.fillStyle = fillCol;
+            ctx.fill();
+          }
+
+          var stages = [
+            { x: 142, t0: 2.15, lbl: 'Sky Star',    sub: 'Personal Hope' },
+            { x: 292, t0: 2.45, lbl: '1886 LAURA',  sub: 'Funnel Band' },
+            { x: 442, t0: 2.75, lbl: '1904 Flag',   sub: 'Svendborg' },
+            { x: 592, t0: 3.05, lbl: 'Maersk',      sub: 'Global Identity' }
+          ];
+          var cyIcon = 548;
+
+          ctx.save();
+          // Connecting progression line segments drawing sequentially left -> right
+          for (var li = 0; li < 3; li++) {
+            var lp = rm ? 1.0 : easeOutCubic(seg(tEff, stages[li].t0 + 0.14, stages[li + 1].t0 + 0.08));
+            if (lp > 0.01) {
+              var lx0 = stages[li].x + 42, lx1 = stages[li + 1].x - 42;
+              var curX = lerp(lx0, lx1, lp);
+              ctx.strokeStyle = 'rgba(13, 52, 82, ' + (0.72 * lp).toFixed(3) + ')';
+              ctx.lineWidth = 2.4;
+              ctx.beginPath(); ctx.moveTo(lx0, cyIcon); ctx.lineTo(curX, cyIcon); ctx.stroke();
+              if (lp > 0.8) {
+                ctx.fillStyle = '#0D3452';
+                ctx.beginPath();
+                ctx.moveTo(lx1 + 2, cyIcon); ctx.lineTo(lx1 - 7, cyIcon - 5); ctx.lineTo(lx1 - 7, cyIcon + 5); ctx.closePath(); ctx.fill();
+              }
+            }
+          }
+
+          stages.forEach(function (st, idx) {
+            var sp = rm ? 1.0 : easeOutQuart(seg(tEff, st.t0, st.t0 + 0.45));
+            if (sp <= 0.01) return;
+            var ix = st.x, iy = cyIcon + lerp(12, 0, sp);
+            ctx.save();
+            ctx.globalAlpha = sp;
+
+            // Tactile ceramic-navy circular/rounded medallion framing each authentic visual state
+            ctx.shadowColor = 'rgba(7, 24, 40, 0.24)'; ctx.shadowBlur = 16; ctx.shadowOffsetY = 6;
+            ctx.fillStyle = idx === 3 ? '#1F6A96' : '#0B1E30';
+            ctx.beginPath(); ctx.arc(ix, iy, 36, 0, Math.PI * 2); ctx.fill();
+            ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+            ctx.strokeStyle = idx === 3 ? '#082034' : 'rgba(255, 255, 255, 0.78)';
+            ctx.lineWidth = 2.2;
+            ctx.stroke();
+
+            if (idx === 0) {
+              // 1. Natural Astronomical Pinpoint Star in Twilight Clouds
+              var g0 = ctx.createRadialGradient(ix, iy, 1, ix, iy, 22);
+              g0.addColorStop(0.0, '#FFFFFF');
+              g0.addColorStop(0.35, 'rgba(176, 218, 255, 0.72)');
+              g0.addColorStop(1.0, 'rgba(16, 40, 68, 0.0)');
+              ctx.fillStyle = g0; ctx.beginPath(); ctx.arc(ix, iy, 22, 0, Math.PI * 2); ctx.fill();
+              ctx.strokeStyle = 'rgba(255,255,255,0.85)'; ctx.lineWidth = 1.6;
+              ctx.beginPath();
+              ctx.moveTo(ix - 15, iy); ctx.lineTo(ix + 15, iy);
+              ctx.moveTo(ix, iy - 15); ctx.lineTo(ix, iy + 15);
+              ctx.stroke();
+              ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.arc(ix, iy, 3.8, 0, Math.PI * 2); ctx.fill();
+            } else if (idx === 1) {
+              // 2. 1886 Steamship LAURA Black Funnel + Light-Blue Band + White 7-Point Star
+              ctx.fillStyle = '#1B2228';
+              ctx.fillRect(ix - 14, iy - 24, 28, 48);
+              ctx.fillStyle = '#5CA8D6';
+              ctx.fillRect(ix - 14, iy - 11, 28, 22);
+              drawCanonicalStar7(ix, iy, 9.5, '#FFFFFF');
+            } else if (idx === 2) {
+              // 3. 1904 Svendborg Hoisted Blue House Flag + 7-Point Star
+              ctx.strokeStyle = '#DFC18A'; ctx.lineWidth = 2.6;
+              ctx.beginPath(); ctx.moveTo(ix - 17, iy - 20); ctx.lineTo(ix - 17, iy + 22); ctx.stroke();
+              ctx.fillStyle = '#3B7EA8';
+              ctx.beginPath();
+              ctx.moveTo(ix - 15, iy - 17);
+              ctx.quadraticCurveTo(ix + 2, iy - 21, ix + 19, iy - 15);
+              ctx.lineTo(ix + 19, iy + 9);
+              ctx.quadraticCurveTo(ix + 2, iy + 4, ix - 15, iy + 9);
+              ctx.closePath(); ctx.fill();
+              drawCanonicalStar7(ix + 2, iy - 4, 10.5, '#FFFFFF');
+            } else {
+              // 4. Modern Iconic Maersk 7-Point Star Identity
+              drawCanonicalStar7(ix, iy, 23, '#FFFFFF');
+            }
+
+            // Crisp dark Prussian labels beneath each visual badge (projector-clear against pale sky!)
+            ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+            ctx.font = '700 18px "IBM Plex Sans", sans-serif';
+            ctx.fillStyle = '#071B2D';
+            ctx.fillText(st.lbl, ix, iy + 62);
+            ctx.font = '600 14px "IBM Plex Sans", sans-serif';
+            ctx.fillStyle = '#1D4666';
+            ctx.fillText(st.sub, ix, iy + 82);
+            ctx.restore();
+          });
+          ctx.restore();
+        }
 
         footEl.textContent = 'Artistic reconstruction · 1904 Steamship Company Svendborg woven marine-wool house flag over Svendborg Harbour';
         footEl.style.opacity = (rm ? 1.0 : smoothstep(1.50, 2.40, tEff)).toFixed(3);
@@ -11530,7 +12405,7 @@ body.cif-all-steps .ms-audio-bar {
           beatNumber: 13,
           chapterHeader: 'CHAPTER V — CHANGING WITH THE WORLD',
           groupId: 'GRP-08',
-          scriptModes: ['A'],
+          scriptModes: ['A', 'B'],
           title: 'Beat 13 — Demand-Driven Shipping',
           label: 'Beat 13 — Demand-Driven Shipping',
           narration: 'As global trade grew, shipping had to evolve.',
@@ -11652,7 +12527,7 @@ body.cif-all-steps .ms-audio-bar {
           beatNumber: 18,
           chapterHeader: 'CHAPTER V — CHANGING WITH THE WORLD',
           groupId: 'GRP-09',
-          scriptModes: ['A'],
+          scriptModes: ['A', 'B'],
           title: 'Beat 17 — 385 Containers (Immediate 3D Spatial Transformation)',
           label: 'Beat 17 — 385 Containers',
           narration: '...departing with 385 containers.',
@@ -15862,7 +16737,7 @@ body.cif-all-steps .ms-audio-bar {
   "quality_contract": "rc7",
   "title": "The Story Behind the Maersk Star",
   "subtitle": "One star. Many generations.",
-  "author": "English for Logistics — CIF Slides Final Cinematic Remaster (3m45s)",
+  "author": "English for Logistics — CIF Slides Educational Cinematic Edition (Classroom 3m50s / Workshop 5m20s)",
   "language": "en",
   "profile": "FLAGSHIP",
   "workflow_gate": "GATE_7_HUMAN_ACCEPTANCE",
@@ -15874,10 +16749,10 @@ body.cif-all-steps .ms-audio-bar {
   "presentation_hierarchy": {
     "chapters": 6,
     "semantic_groups": 11,
-    "presentation_beats_version_a": 25,
-    "presentation_beats_version_b": 23
+    "presentation_beats_version_a": 26,
+    "presentation_beats_version_b": 26
   },
-  "narrative_pattern": "Six-Chapter CIF Slides Flagship Interactive Documentary (3m45s · 11 Groups · 25 Speaker Beats)",
+  "narrative_pattern": "Six-Chapter CIF Slides Educational Cinematic Documentary (26 Speaker Beats · Classroom Compact & Workshop Extended)",
   "active_direction_id": "dir-scandinavian-maritime-flagship",
   "art_direction_archetype": "Scandinavian Maritime Documentary Editorial (Flagship Showcase)",
   "fonts": {
@@ -15924,12 +16799,12 @@ body.cif-all-steps .ms-audio-bar {
     {
       "scene_id": "scn-02-courage-to-change",
       "file": "scenes/scn-02-courage-to-change.html",
-      "chapter": "Chapter II · The Courage to Change (00:19–00:53)",
+      "chapter": "Chapter II · The Courage to Change (00:19–01:04)",
       "title": "02 — The Courage to Change",
-      "narrative_role": "1883 Layered Rag-Paper Tear-Off Stop, Storm Loss, Shaded Dual-Cylinder Steam Causality & Age 50 (Beats 03–06)",
-      "main_message": "After losing his sailing vessel Valkyrien in 1883, Peter Mærsk Møller studied steam engineering and qualified as a steamship master at age 50.",
+      "narrative_role": "1883 Tear-Off Calendar, Valkyrien Storm Loss, Consequence & Decision (Beat 04B), Sequential Sail-vs-Steam Causality & Age 50 Master (Beats 03–06)",
+      "main_message": "After Valkyrien was wrecked off Scotland in 1883, Peter lost his ship and livelihood; instead of giving up, he studied steam engineering and qualified as a steamship master at age 50.",
       "pattern": "editorial_split",
-      "duration_sec": 34,
+      "duration_sec": 45,
       "locked": false,
       "speaker_notes": "CHAPTER II | BEATS 03–06 (00:19–00:53)\n[PRONUNCIATION]: Mærsk Møller (/mɛərsk ˈmɜːlər/), Valkyrien (/vælˈkɪəriən/).\n[BEAT 03 — Layered-Thickness Physical Tear-Off Calendar Arrival (2026→1975→1928→HARD STOP at 1883 → Organic Copperplate Ink-to-Sea Bloom & Captain Peter Mærsk Møller)]:\n\"In 1883, Danish captain Peter Mærsk Møller...\"\n[→ CLICK NEXT → BEAT 04 — Scottish Gale Surge & Valkyrien]:\n\"...lost his sailing ship, Valkyrien, in a storm off Scotland.\"\n[→ CLICK NEXT → BEAT 05 — Shaded Dual-Cylinder Mechanical Steam Causality (01 Boiler → 02 Pistons & Crank → 03 Bronze Propeller; Zero Age 50 yet!)]:\n\"Instead of giving up, he studied steam engineering...\"\n[→ CLICK NEXT → BEAT 06 — Pressurized Steam Surge → Full-Bleed 1880s Plain-Funnel Steamship Underway & AGE 50 / From Sail to Steam.]:\n\"...and qualified as a steamship captain at the age of fifty.\"",
       "sources": [
@@ -15943,7 +16818,7 @@ body.cif-all-steps .ms-audio-bar {
       "file": "scenes/scn-03-star-of-hope.html",
       "chapter": "Chapter III · A Star of Hope (00:53–01:31.5)",
       "title": "03 — A Star of Hope",
-      "narrative_role": "Quiet Flashback, Prayer Under Overcast Clouds & Celestial Star (Beats 07–09)",
+      "narrative_role": "Earlier Voyage Before 1883: Wife Anna Seriously Ill, Prayer Under Dark Clouds & Star of Hope (Beats 07–09)",
       "main_message": "During an earlier voyage when Anna fell seriously ill, Peter prayed and saw a single natural star break through dark clouds—a lasting memory of hope.",
       "pattern": "quiet_sanctuary",
       "duration_sec": 38.5,
@@ -15959,7 +16834,7 @@ body.cif-all-steps .ms-audio-bar {
       "file": "scenes/scn-04-memory-to-identity.html",
       "chapter": "Chapter IV · From Memory to Identity (01:31.5–02:04)",
       "title": "04 — From Memory to Identity",
-      "narrative_role": "1886 LAURA Funnel, 1904 Svendborg Founding & Woven Wool Flag (Beats 10–12)",
+      "narrative_role": "1886 Steamship LAURA (Honouring Anna), 1904 Father & Son Svendborg Founding & Official House Flag (Beats 10–12)",
       "main_message": "In 1886 Peter placed the white seven-pointed star on steamship Laura's blue funnel band; in 1904 Peter and A.P. Møller founded Steamship Company Svendborg.",
       "pattern": "monument_pullback",
       "duration_sec": 32.5,
@@ -16045,7 +16920,7 @@ body.cif-all-steps .ms-audio-bar {
 
   const params = new URLSearchParams(window.location.search);
   const isConsoleRole = params.get("role") === "presenter-console";
-  const isDualAudience = params.get("dual") === "audience" || params.get("role") === "audience";
+  const isDualAudience = params.get("dual") === "audience" || params.get("role") === "audience" || params.get("role") === "audience-stage";
   const isWebProtocol = window.location.protocol === "http:" || window.location.protocol === "https:";
   const revealAllSteps = params.get("allSteps") === "1";
   const earlyAdvanceImmediate = manifest.early_advance_policy === "immediate-next-beat";
@@ -16065,7 +16940,7 @@ body.cif-all-steps .ms-audio-bar {
     return "A";
   })();
   const forceHiddenChrome =
-    params.get("chrome") === "0" || params.get("audience") === "1" || isDualAudience;
+    params.get("chrome") === "0" || params.get("chrome") === "hidden" || params.get("audience") === "1" || isDualAudience;
   const startPresenterChrome =
     params.get("chrome") === "1" ||
     params.get("presenter") === "1" ||
@@ -16083,6 +16958,7 @@ body.cif-all-steps .ms-audio-bar {
   if (revealAllSteps) document.body.classList.add("cif-all-steps");
   if (reducedMotion) document.body.classList.add("cif-reduced-motion");
   if (isConsoleRole) document.body.setAttribute("data-cif-role", "presenter-console");
+  else if (isDualAudience || forceHiddenChrome) document.body.setAttribute("data-cif-role", "audience-stage");
   document.body.setAttribute("data-cif-interactive", interactiveEnabled ? "on" : "off");
   if (window.CIFInteract && typeof window.CIFInteract.setEnabled === "function") {
     window.CIFInteract.setEnabled(interactiveEnabled);
@@ -18209,7 +19085,7 @@ body.cif-all-steps .ms-audio-bar {
     if (resumePromptData && orch.mode !== "auto") {
       resumeBanner.classList.add("is-open");
     }
-    if (!onboardDismissed && orch.mode === "presenter" && !reducedMotion && !revealAllSteps && window.innerWidth > 1180) {
+    if (!onboardDismissed && !forceHiddenChrome && !isDualAudience && orch.mode === "presenter" && !reducedMotion && !revealAllSteps && window.innerWidth > 1180) {
       onboardPill.querySelector("[data-onboard-text]").innerHTML = t("onboardText");
       onboardPill.classList.add("is-open");
     }
@@ -22016,8 +22892,8 @@ body.cif-all-steps .ms-audio-bar {
 })();
 
   </script>
-  <script id="cif-mobile-profile" src="runtime/mobile/cif-mobile-profile.js"></script>
-  <script id="cif-mobile-shell" src="runtime/mobile/cif-mobile-shell.js"></script>
+  <script id="cif-mobile-profile" src="runtime/mobile/cif-mobile-profile.js?v=a5e21b0"></script>
+  <script id="cif-mobile-shell" src="runtime/mobile/cif-mobile-shell.js?v=a5e21b0"></script>
   <script id="cif-presenter-loader">
     (function(){
       if (new URLSearchParams(location.search).get("role") !== "presenter-console") return;
